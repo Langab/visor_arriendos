@@ -190,21 +190,21 @@
     serieDorm: "Con 3+ dormitorios",
     vacio: "Prueba con el plan B (2 dormitorios), sube el total máximo o quita algún filtro.",
   };
-  // Mi depto: living + 2 piezas · tope $600.000 total · ideal Lastarria o Diagonal Paraguay
+  // Mi depto: living + 1 pieza o más · tope $600.000 total · ideal Lastarria (08-12-2026)
   const MIO = {
     ls: "midepto_",
     match: "match",
     presupuesto: META.presupuesto_max || 600000,
     nivel: (l) => (l.dentro_presupuesto && l.dos_piezas ? "good" : l.dentro_presupuesto ? "mid" : "bad"),
     enRango: (l) => !!(l.dentro_presupuesto && l.dos_piezas),
-    rangoTxt: "dentro de presupuesto y con 2+ dormitorios",
+    rangoTxt: "dentro de presupuesto y con living + 1 pieza o más",
     specs(l) {
       const s = [];
       const d = l.dormitorios;
       if (l.tipologias_dudosas) s.push(["tag-warn", `${dormTxt(l) || "?"} · dormitorios dudosos`]);
-      else if (d != null) s.push(d >= 2 ? ["tag-ok", d + "D ✓"] : ["tag-no", fmtDorm(d)]);
+      else if (l.sin_living) s.push(["tag-no", (d != null ? d + "D · " : "") + "studio / loft"]);
+      else if (d != null) s.push(d >= 1 ? ["tag-ok", d + "D ✓"] : ["tag-no", fmtDorm(d)]);
       if (l.parecido_ejemplo) s.push(["tag-zona", "★ como el ejemplo"]);
-      if (l.sin_living) s.push(["tag-warn", "¿sin living?"]);
       if (l.banos) s.push(["", l.banos + "B"]);
       if (l.rango_tipologias && !l.tipologias_dudosas) s.push(["tag-warn", "precio «desde»"]);
       if (l.zona_dist_m != null) {
@@ -225,18 +225,18 @@
       return [
         [L.length, "avisos totales"],
         [a.length, `≤ ${clp(this.presupuesto)} total`],
-        [b.length, "y con living + 2 piezas"],
+        [b.length, "y con living + 1 pieza o más (30+ m²)"],
         [c.length, "y en los barrios de siempre"],
-        [d.length, "y a ≤ 600 m de Lastarria o Diag. Paraguay = match", "hl"],
+        [d.length, "y a ≤ 600 m de calle Lastarria = match", "hl"],
       ];
     },
     kpis(L) {
       const m = L.filter((x) => x.match_perfecto);
       return [
-        [m.length, "Match (Lastarria o Diag. Paraguay)", "hl"],
+        [m.length, "Match (Lastarria)", "hl"],
         [L.filter((x) => x.plan_b).length, "Plan B (otros barrios de siempre)"],
         [m.filter((x) => x.zona_dist_m <= 300).length, "Match a ≤ 300 m"],
-        [m.filter((x) => x.parecido_ejemplo).length, "Como el ejemplo (2B · 45+ m²)"],
+        [m.filter((x) => x.parecido_ejemplo).length, "Como el ejemplo (a ≤ 400 m de él)"],
         [META.nuevos_desde_anterior || 0, "Nuevas desde la última actualización"],
         [L.filter((x) => x.admite_mascotas === true).length, "Admiten mascotas"],
       ];
@@ -250,9 +250,9 @@
         ["600 m–1,2 km", conZona.filter((x) => x.zona_dist_m > 600 && x.zona_dist_m <= 1200).length],
         ["> 1,2 km", conZona.filter((x) => x.zona_dist_m > 1200).length],
       ];
-      return [barras("Distancia a Lastarria o Diag. Paraguay (2D, ≤ $600.000)", porZona)];
+      return [barras("Distancia a calle Lastarria (living + pieza, ≤ $600.000)", porZona)];
     },
-    serieDorm: "Con 2+ dormitorios",
+    serieDorm: "Con living + 1 pieza o más",
     vacio: "Prueba con el plan B (otros barrios), sube el total máximo o quita algún filtro.",
   };
   const CFG = MODO === "roomies" ? ROOMIES : MODO === "mio" ? MIO : SOLO;
@@ -328,6 +328,7 @@
       if (F.gcMax < Infinity && tot != null && arr != null && tot - arr > F.gcMax) return false;
       const d = l.dormitorios;
       if (F.dorm === "solo1" && !(d == null || d <= 1)) return false;
+      if (F.dorm === "1mas" && !(d >= 1 && !l.sin_living)) return false;
       if (F.dorm === "2mas" && !(d >= 2)) return false;
       if (F.dorm === "2" && d !== 2) return false;
       if (F.dorm === "34" && !(d >= 3 && d <= 4)) return false;
@@ -550,6 +551,13 @@
         L.marker(punta, { interactive: false, keyboard: false, zIndexOffset: 2000,
           icon: L.divIcon({ className: "", html: `<span class="zona-label">${esc(nombre)}</span>`, iconSize: null }) }).addTo(map);
       });
+    }
+    // el aviso de referencia (Mi depto)
+    const ej = META.ejemplo;
+    if (ej && ej.lat != null) {
+      L.circle([ej.lat, ej.lng], { radius: 400, color: "#141417", weight: 1, opacity: .5, fill: false, dashArray: "4 6" }).addTo(map);
+      L.marker([ej.lat, ej.lng], { interactive: false, keyboard: false, zIndexOffset: 2000,
+        icon: L.divIcon({ className: "", html: `<span class="zona-label">★ ejemplo</span>`, iconSize: null }) }).addTo(map);
     }
     capa = L.layerGroup().addTo(map);
     return true;

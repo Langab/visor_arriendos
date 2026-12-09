@@ -18,10 +18,15 @@ Traducido a criterios:
     depto de 2D lo tiene salvo rarezas (loft, «2 ambientes»), así que se
     exige 2D y se avisa en la tarjeta si el título dice loft/sin living.
   - amoblado: no se pidió, no se filtra (el visor tiene el filtro a mano)
+  - (08-12-2026) nuevo ejemplo: «estoy buscando algo así con esos márgenes
+    de precios y por esa ubicación» → Portal Inmobiliario MLC-4653480650,
+    Padre Luis de Valdivia 346 (Lastarria): 1D, 1B, 35 m², piso 5,
+    $500.000 + GC $75.000. Se baja a 1 dormitorio CON living (studios y
+    lofts no) de 30 m² o más, y la zona ideal pasa a ser solo Lastarria.
 
-Match  = 2+ dormitorios, ≤ $600.000 total y a ≤ 600 m de Lastarria o
-         Diagonal Paraguay.
-Plan B = 2+ dormitorios, ≤ $600.000 total, en otro de los barrios de siempre.
+Match  = living + 1 pieza o más (30+ m²), ≤ $600.000 total y a ≤ 600 m de
+         calle Lastarria.
+Plan B = lo mismo en otro de los barrios de siempre.
 
 El pipeline completo se comparte con la raíz del proyecto (../scrapers,
 ../consolidate.py, etc.): run_all.py de esta carpeta lo importa con ESTE
@@ -68,11 +73,13 @@ PRECIO_MAX_SCRAPE_CLP = 650_000
 # Arriendos sobre esto se descartan al consolidar (aliviana el visor).
 PRECIO_DESCARTE_CLP = 800_000
 
-DORMITORIOS_MIN = 2          # living + dos piezas
-DORMITORIOS_OBJETIVO = 2
+DORMITORIOS_MIN = 1          # living + 1 pieza (08-12: antes 2)
+DORMITORIOS_OBJETIVO = 1
+SUPERFICIE_MIN_M2 = 30       # menos que esto es un studio aunque diga 1D
 
-# Gastos comunes estimados cuando el aviso no los publica (2D en la zona).
-GASTOS_COMUNES_ESTIMADO_CLP = 100_000
+# Gastos comunes estimados cuando el aviso no los publica (1D en la zona;
+# el ejemplo paga $75.000).
+GASTOS_COMUNES_ESTIMADO_CLP = 80_000
 
 # ---------------------------------------------------------------------------
 # Zona ideal: calle Lastarria y Diagonal Paraguay
@@ -86,6 +93,9 @@ ZONA_IDEAL = {
         (-33.43902, -70.64115), (-33.43823, -70.64108), (-33.43751, -70.64100),
         (-33.43715, -70.64108),
     ],
+}
+# (hasta 07-12 también era zona ideal; queda de referencia)
+DIAGONAL_PARAGUAY = {
     "Diagonal Paraguay": [
         (-33.44226, -70.64391), (-33.44244, -70.64305), (-33.44267, -70.64246),
         (-33.44285, -70.64170), (-33.44300, -70.64101), (-33.44326, -70.63904),
@@ -93,12 +103,18 @@ ZONA_IDEAL = {
     ],
 }
 ZONA_IDEAL_M = 600      # "en la zona": unas 5–6 cuadras de radio
+
+# El aviso de referencia (Padre Luis de Valdivia 346)
+EJEMPLO = {"lat": -33.4392663, "lng": -70.6416372,
+           "url": "https://portalinmobiliario.com/MLC-4653480650-departamento-en-arriendo-en-pleno-centro-de-santiago-_JM"}
+EJEMPLO_RADIO_M = 400
 ZONA_CERCA_M = 1200     # "cerca": unos 15 minutos caminando
 
 META_EXTRA = {
     "zona_ideal": {k: [list(p) for p in v] for k, v in ZONA_IDEAL.items()},
     "zona_ideal_m": ZONA_IDEAL_M,
     "zona_cerca_m": ZONA_CERCA_M,
+    "ejemplo": EJEMPLO,
 }
 
 # ---------------------------------------------------------------------------
@@ -170,23 +186,32 @@ def distancia_zona_ideal(lat, lng):
     return mejor[0], int(round(mejor[1]))
 
 
-_RE_SIN_LIVING = _re.compile(r"\bloft\b|sin\s+living|2\s+ambientes", _re.I)
+_RE_SIN_LIVING = _re.compile(r"\bloft\b|sin\s+living|2\s+ambientes|\bestudio\b|\bstudio\b|"
+                            r"monoambiente|mono\s+ambiente", _re.I)
 # el título contradice los dormitorios del portal ("2D" con título "1d 1b")
 _RE_TITULO_1D = _re.compile(r"\b1\s*d\b|\b1\s*dorm|\b1\s*hab|\bestudio\b|\bstudio\b", _re.I)
 
 
-def AJUSTAR_LISTING(l: dict) -> None:
-    """Match: 2+ dormitorios, ≤ $600.000 total y a ≤ 600 m de Lastarria o
-    Diagonal Paraguay. Plan B: lo mismo en otro barrio de siempre.
+def _dist_m(lat1, lng1, lat2, lng2) -> float:
+    k = 111_320.0
+    return _math.hypot((lng2 - lng1) * k * _math.cos(_math.radians(lat1)), (lat2 - lat1) * k)
 
-    «Parecido al ejemplo» (el que mandó como referencia: Ismael Valdés
-    Vergara 514 — 2D, 2B, 50 m², $470.000 + GC $60.000, frente a Bellas
-    Artes): match con 2+ baños y 45 m² o más."""
+
+def AJUSTAR_LISTING(l: dict) -> None:
+    """Match: living + 1 pieza o más (30+ m²), ≤ $600.000 total y a ≤ 600 m
+    de calle Lastarria. Plan B: lo mismo en otro barrio de siempre.
+
+    «Como el ejemplo» (Padre Luis de Valdivia 346: 1D, 1B, 35 m², $500.000
+    + GC $75.000): match a ≤ 400 m de ese edificio."""
     ref, dist = distancia_zona_ideal(l.get("lat"), l.get("lng"))
+    d_ej = None
+    if l.get("lat") is not None and l.get("lng") is not None:
+        d_ej = int(round(_dist_m(l["lat"], l["lng"], EJEMPLO["lat"], EJEMPLO["lng"])))
     if l.get("ubicacion_aprox"):
-        ref, dist = None, None      # pin en el centro de la comuna: no sirve
+        ref, dist, d_ej = None, None, None   # pin en el centro de la comuna: no sirve
     l["zona_ref"] = ref
     l["zona_dist_m"] = dist
+    l["ejemplo_dist_m"] = d_ej
     l["zona_ideal"] = dist is not None and dist <= ZONA_IDEAL_M
     l["zona_cerca"] = dist is not None and dist <= ZONA_CERCA_M
     l["en_sector"] = bool(l.get("en_barrio_objetivo") or l["zona_cerca"])
@@ -196,30 +221,35 @@ def AJUSTAR_LISTING(l: dict) -> None:
     dorm = l.get("dormitorios")
     if l.get("rango_tipologias"):
         dorm = l.get("dormitorios_min", dorm)
-    # un 2D en menos de 30 m² no existe: es el "desde" de un edificio con studios
     sup = l.get("superficie_m2")
-    raro = bool(sup and dorm == 2 and sup < 30)
-    if dorm is not None and dorm >= 2 and _RE_TITULO_1D.search(l.get("titulo") or ""):
+    titulo = l.get("titulo") or ""
+    # un 2D en menos de 30 m² no existe: es el "desde" de un edificio con studios
+    raro = bool(sup and dorm and dorm >= 2 and sup < 30)
+    if dorm is not None and dorm >= 2 and _RE_TITULO_1D.search(titulo):
         raro = True
     l["tipologias_dudosas"] = raro or bool(l.get("rango_tipologias") and dorm != l.get("dormitorios"))
 
-    l["sin_living"] = bool(_RE_SIN_LIVING.search(l.get("titulo") or ""))
-    l["dos_piezas"] = (not l["tipologias_dudosas"] and dorm is not None
-                       and dorm >= DORMITORIOS_MIN and not l["sin_living"])
+    # studio / loft: por título o por tamaño (un 1D de menos de 30 m² es un studio)
+    l["sin_living"] = bool(_RE_SIN_LIVING.search(titulo)) or bool(
+        sup and dorm == 1 and sup < SUPERFICIE_MIN_M2)
+    # "tipo_ok": living + al menos una pieza. Se guarda también en
+    # dos_piezas (nombre histórico que lee el visor).
+    tipo_ok = (dorm is not None and dorm >= DORMITORIOS_MIN and not l["sin_living"]
+               and not (dorm >= 2 and l["tipologias_dudosas"]))
+    l["tipo_ok"] = tipo_ok
+    l["dos_piezas"] = tipo_ok
 
     pres = bool(l.get("dentro_presupuesto"))
-    base = pres and l["dos_piezas"]
+    base = pres and tipo_ok
     l["match_perfecto"] = base and l["zona_ideal"]
     l["plan_b"] = base and not l["zona_ideal"] and l["en_sector"]
-
-    banos2 = not l["tipologias_dudosas"] and (l.get("banos") or 0) >= 2
-    grande = (sup or 0) >= 45
-    l["parecido_ejemplo"] = bool(l["match_perfecto"] and banos2 and grande)
+    l["parecido_ejemplo"] = bool(l["match_perfecto"] and d_ej is not None
+                                 and d_ej <= EJEMPLO_RADIO_M)
 
     score = 0
     if pres:
         score += 35
-    if l["dos_piezas"]:
+    if tipo_ok:
         score += 30
     if l["zona_ideal"]:
         score += 20
@@ -231,10 +261,12 @@ def AJUSTAR_LISTING(l: dict) -> None:
         score += 8
     if l.get("metro_dist_m") is not None and l["metro_dist_m"] <= 500:
         score += 3
-    if banos2:
-        score += 3
-    if grande:
+    if tipo_ok and dorm and dorm >= 2:
+        score += 3          # una pieza extra dentro del tope, mejor
+    if (sup or 0) >= 40:
         score += 3
     if l["match_perfecto"]:
         score += 8
+    if l["parecido_ejemplo"]:
+        score += 4
     l["relevancia"] = min(score, 100)

@@ -86062,5 +86062,161 @@
     "superficie_util_m2": 33,
     "superficie_total_m2": 34,
     "corredor": true
+  },
+  "6f1081cc397ff55e": {
+    "cp_revisado": true,
+    "gastos_comunes_clp": 80000
+  },
+  "36278ea9c1d604fe": {
+    "cp_revisado": true,
+    "piso": 4
+  },
+  "14c4191a046c2a50": {
+    "cp_revisado": true
+  },
+  "1d6c7792d38820a6": {
+    "cp_revisado": true,
+    "gastos_comunes_clp": 40000
+  },
+  "9726f665740a15d5": {
+    "cp_revisado": true,
+    "gastos_comunes_clp": 70000,
+    "piso": 13
+  },
+  "00aefb391d2d96c1": {
+    "cp_revisado": true,
+    "gastos_comunes_clp": 80000
+  },
+  "f56da4a83120a8d0": {
+    "cp_revisado": true
+  },
+  "46578b718b0e8f3c": {
+    "cp_revisado": true
+  },
+  "8fbcd617e2ddbf7c": {
+    "cp_revisado": true,
+    "gastos_comunes_clp": 62000,
+    "piso": 4
+  },
+  "2ed676c4f8b68be9": {
+    "cp_revisado": true
+  },
+  "34de34d0508792f2": {
+    "cp_revisado": true
+  },
+  "6a3d6b406771760d": {
+    "cp_revisado": true
+  },
+  "fa0c379dc582875d": {
+    "cp_revisado": true,
+    "gastos_comunes_clp": 40000
+  },
+  "f5017df8ead67204": {
+    "cp_revisado": true,
+    "gastos_comunes_clp": 60000
+  },
+  "41d62dbf6d48a619": {
+    "cp_revisado": true
+  },
+  "f8a0823cdeb01dea": {
+    "cp_revisado": true
+  },
+  "5ca48b99bdd48799": {
+    "cp_revisado": true,
+    "piso": 5
+  },
+  "005b55b59ee6acc3": {
+    "cp_revisado": true
+  },
+  "ceb719a2ca16b778": {
+    "cp_revisado": true,
+    "gastos_comunes_clp": 65000
+  },
+  "cb3666933279893a": {
+    "cp_revisado": true
+  },
+  "f25903ac046a6f44": {
+    "cp_revisado": true
+  },
+  "3b8e8390c6f97e83": {
+    "cp_revisado": true
+  },
+  "adca848ec3478c39": {
+    "cp_revisado": true
+  },
+  "c500974837173d35": {
+    "cp_revisado": true
+  },
+  "935b01412ea93edd": {
+    "cp_revisado": true
+  },
+  "74c4b0e80bbe5c4a": {
+    "cp_revisado": true,
+    "gastos_comunes_clp": 78000
+  },
+  "27a56a472a0d3646": {
+    "cp_revisado": true
+  },
+  "0ae29722d15a2f99": {
+    "cp_revisado": true
+  },
+  "739e83eb28fe0cc3": {
+    "cp_revisado": true
+  },
+  "4fd590a3ff6b085f": {
+    "cp_revisado": true,
+    "gastos_comunes_clp": 86000
+  },
+  "6ec786a95026c8ec": {
+    "cp_revisado": true,
+    "gastos_comunes_clp": 60000
+  },
+  "81e5d2a52f2bebca": {
+    "cp_revisado": true
+  },
+  "0c5ee1b4e118cd36": {
+    "cp_revisado": true,
+    "gastos_comunes_clp": 70000
+  },
+  "b25a7a61802c77f5": {
+    "cp_revisado": true
+  },
+  "d6737507e0f6b9f5": {
+    "cp_revisado": true
+  },
+  "8b3ce9d26c7e7dfa": {
+    "cp_revisado": true
+  },
+  "0fe543990dc570b4": {
+    "cp_revisado": true,
+    "gastos_comunes_clp": 70000
+  },
+  "f7d9a27b648c7f80": {
+    "cp_revisado": true
+  },
+  "60e57c37352c9e1b": {
+    "cp_revisado": true,
+    "gastos_comunes_clp": 85000
+  },
+  "9da83afd58d5c3ba": {
+    "cp_revisado": true
+  },
+  "231661cf36a9bfe1": {
+    "cp_revisado": true,
+    "gastos_comunes_clp": 100000
+  },
+  "c8bc2c52acd85703": {
+    "cp_revisado": true,
+    "gastos_comunes_clp": 95000
+  },
+  "7526be96796df776": {
+    "cp_revisado": true
+  },
+  "42b2fd784919922e": {
+    "cp_revisado": true,
+    "gastos_comunes_clp": 90000
+  },
+  "04330898a59a3e73": {
+    "cp_revisado": true
   }
 }
