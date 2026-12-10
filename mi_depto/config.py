@@ -24,7 +24,10 @@ Traducido a criterios:
     $500.000 + GC $75.000. Se baja a 1 dormitorio CON living (studios y
     lofts no) de 30 m² o más, y la zona ideal pasa a ser solo Lastarria.
 
-Match  = living + 1 pieza o más (30+ m²), ≤ $600.000 total y a ≤ 600 m de
+  - (10-12-2026) «necesito que la búsqueda tenga como mínimo dos piezas y
+    un baño» → vuelve a 2+ dormitorios y 1+ baño (se mantiene Lastarria).
+
+Match  = 2+ dormitorios y 1+ baño, ≤ $600.000 total y a ≤ 600 m de
          calle Lastarria.
 Plan B = lo mismo en otro de los barrios de siempre.
 
@@ -73,13 +76,13 @@ PRECIO_MAX_SCRAPE_CLP = 650_000
 # Arriendos sobre esto se descartan al consolidar (aliviana el visor).
 PRECIO_DESCARTE_CLP = 800_000
 
-DORMITORIOS_MIN = 1          # living + 1 pieza (08-12: antes 2)
-DORMITORIOS_OBJETIVO = 1
+DORMITORIOS_MIN = 2          # «como mínimo dos piezas y un baño» (10-12)
+DORMITORIOS_OBJETIVO = 2
+BANOS_MIN = 1
 SUPERFICIE_MIN_M2 = 30       # menos que esto es un studio aunque diga 1D
 
-# Gastos comunes estimados cuando el aviso no los publica (1D en la zona;
-# el ejemplo paga $75.000).
-GASTOS_COMUNES_ESTIMADO_CLP = 80_000
+# Gastos comunes estimados cuando el aviso no los publica (2D en la zona).
+GASTOS_COMUNES_ESTIMADO_CLP = 100_000
 
 # ---------------------------------------------------------------------------
 # Zona ideal: calle Lastarria y Diagonal Paraguay
@@ -220,8 +223,8 @@ def _dist_m(lat1, lng1, lat2, lng2) -> float:
 
 
 def AJUSTAR_LISTING(l: dict) -> None:
-    """Match: living + 1 pieza o más (30+ m²), ≤ $600.000 total y a ≤ 600 m
-    de calle Lastarria. Plan B: lo mismo en otro barrio de siempre.
+    """Match: 2+ dormitorios y 1+ baño, ≤ $600.000 total y a ≤ 600 m de
+    calle Lastarria. Plan B: lo mismo en otro barrio de siempre.
 
     «Como el ejemplo» (Padre Luis de Valdivia 346: 1D, 1B, 35 m², $500.000
     + GC $75.000): match a ≤ 400 m de ese edificio."""
@@ -260,8 +263,10 @@ def AJUSTAR_LISTING(l: dict) -> None:
         sup and dorm == 1 and sup < SUPERFICIE_MIN_M2)
     # "tipo_ok": living + al menos una pieza. Se guarda también en
     # dos_piezas (nombre histórico que lee el visor).
+    banos = l.get("banos")
     tipo_ok = (dorm is not None and dorm >= DORMITORIOS_MIN and not l["sin_living"]
-               and not (dorm >= 2 and l["tipologias_dudosas"]))
+               and not l["tipologias_dudosas"]
+               and (banos is None or banos >= BANOS_MIN))
     l["tipo_ok"] = tipo_ok
     l["dos_piezas"] = tipo_ok
 
@@ -287,9 +292,7 @@ def AJUSTAR_LISTING(l: dict) -> None:
         score += 8
     if l.get("metro_dist_m") is not None and l["metro_dist_m"] <= 500:
         score += 3
-    if tipo_ok and dorm and dorm >= 2:
-        score += 3          # una pieza extra dentro del tope, mejor
-    if (sup or 0) >= 40:
+    if (sup or 0) >= 45:
         score += 3
     if l["match_perfecto"]:
         score += 8

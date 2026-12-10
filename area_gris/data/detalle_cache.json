@@ -52647,5 +52647,31 @@
     "superficie_util_m2": 40,
     "superficie_total_m2": 42,
     "corredor": true
+  },
+  "fb44f1fadb036d43": {
+    "gastos_comunes_clp": 50000,
+    "antiguedad_anios": 11,
+    "admite_mascotas": true,
+    "amoblado": false,
+    "estacionamientos": 0,
+    "bodegas": 0,
+    "piso": 14,
+    "orientacion": "P",
+    "superficie_util_m2": 25,
+    "superficie_total_m2": 25,
+    "corredor": true
+  },
+  "4397f63da80bf071": {
+    "gastos_comunes_clp": 30000,
+    "antiguedad_anios": 36,
+    "admite_mascotas": true,
+    "amoblado": false,
+    "estacionamientos": 0,
+    "bodegas": 0,
+    "piso": 2,
+    "orientacion": "NO",
+    "superficie_util_m2": 17,
+    "superficie_total_m2": 17,
+    "corredor": true
   }
 }

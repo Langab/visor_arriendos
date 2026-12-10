@@ -190,20 +190,20 @@
     serieDorm: "Con 3+ dormitorios",
     vacio: "Prueba con el plan B (2 dormitorios), sube el total máximo o quita algún filtro.",
   };
-  // Mi depto: living + 1 pieza o más · tope $600.000 total · ideal Lastarria (08-12-2026)
+  // Mi depto: 2+ piezas y 1+ baño · tope $600.000 total · ideal Lastarria (10-12-2026)
   const MIO = {
     ls: "midepto_",
     match: "match",
     presupuesto: META.presupuesto_max || 600000,
     nivel: (l) => (l.dentro_presupuesto && l.dos_piezas ? "good" : l.dentro_presupuesto ? "mid" : "bad"),
     enRango: (l) => !!(l.dentro_presupuesto && l.dos_piezas),
-    rangoTxt: "dentro de presupuesto y con living + 1 pieza o más",
+    rangoTxt: "dentro de presupuesto y con 2+ dormitorios",
     specs(l) {
       const s = [];
       const d = l.dormitorios;
       if (l.tipologias_dudosas) s.push(["tag-warn", `${dormTxt(l) || "?"} · dormitorios dudosos`]);
       else if (l.sin_living) s.push(["tag-no", (d != null ? d + "D · " : "") + "studio / loft"]);
-      else if (d != null) s.push(d >= 1 ? ["tag-ok", d + "D ✓"] : ["tag-no", fmtDorm(d)]);
+      else if (d != null) s.push(d >= 2 ? ["tag-ok", d + "D ✓"] : ["tag-no", fmtDorm(d)]);
       if (l.parecido_ejemplo) s.push(["tag-zona", "★ como el ejemplo"]);
       if (l.torre_san_borja) s.push(["tag-zona", "▲ Torre San Borja"]);
       if (l.banos) s.push(["", l.banos + "B"]);
@@ -226,7 +226,7 @@
       return [
         [L.length, "avisos totales"],
         [a.length, `≤ ${clp(this.presupuesto)} total`],
-        [b.length, "y con living + 1 pieza o más (30+ m²)"],
+        [b.length, "y con 2+ dormitorios y 1+ baño"],
         [c.length, "y en los barrios de siempre"],
         [d.length, "y a ≤ 600 m de calle Lastarria = match", "hl"],
       ];
@@ -252,9 +252,9 @@
         ["600 m–1,2 km", conZona.filter((x) => x.zona_dist_m > 600 && x.zona_dist_m <= 1200).length],
         ["> 1,2 km", conZona.filter((x) => x.zona_dist_m > 1200).length],
       ];
-      return [barras("Distancia a calle Lastarria (living + pieza, ≤ $600.000)", porZona)];
+      return [barras("Distancia a calle Lastarria (2D+, ≤ $600.000)", porZona)];
     },
-    serieDorm: "Con living + 1 pieza o más",
+    serieDorm: "Con 2+ dormitorios",
     vacio: "Prueba con el plan B (otros barrios), sube el total máximo o quita algún filtro.",
   };
   const CFG = MODO === "roomies" ? ROOMIES : MODO === "mio" ? MIO : SOLO;

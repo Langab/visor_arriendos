@@ -4,7 +4,7 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
   <title>Mi depto · Lastarria</title>
-  <meta name="description" content="Departamentos con living y al menos una pieza en Lastarria: hasta $600.000 con gastos comunes, actualizado todos los días." />
+  <meta name="description" content="Departamentos de 2 dormitorios o más en Lastarria: hasta $600.000 con gastos comunes, actualizado todos los días." />
   <meta name="theme-color" content="#ebe7e3" />
   <meta name="referrer" content="strict-origin-when-cross-origin" />
   <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect x='4' y='4' width='56' height='56' rx='14' fill='%233a2b25'/%3E%3Crect x='20' y='18' width='24' height='28' rx='6' fill='%23c9a89a'/%3E%3C/svg%3E" />
@@ -13,11 +13,11 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="style.css?v=5" />
+  <link rel="stylesheet" href="style.css?v=6" />
   <script defer src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"
           integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo=" crossorigin="anonymous"></script>
   <script defer src="data.js"></script>
-  <script defer src="app.js?v=5"></script>
+  <script defer src="app.js?v=6"></script>
 </head>
 <body data-modo="mio">
   <svg class="sprite" aria-hidden="true" focusable="false">
@@ -44,7 +44,7 @@
       <div class="logo" aria-hidden="true"></div>
       <div>
         <h1>MI DEPTO</h1>
-        <p class="sub">living + 1 pieza o más · hasta $600.000 con GC · ideal Lastarria</p>
+        <p class="sub">2+ piezas y 1+ baño · hasta $600.000 con GC · ideal Lastarria</p>
       </div>
     </div>
     <div class="stats" id="stats" aria-label="Resumen"></div>
@@ -80,7 +80,7 @@
             <span class="match-emoji" aria-hidden="true"></span>
             <span class="match-txt">
               <b>Match</b>
-              <small>living + 1 pieza o más (30+ m²) · hasta $600.000 total · a 600 m o menos de calle Lastarria</small>
+              <small>2+ dormitorios y 1+ baño · hasta $600.000 total · a 600 m o menos de calle Lastarria</small>
             </span>
             <span class="match-count" id="match-count">0</span>
           </button>
@@ -88,7 +88,7 @@
             <span class="match-emoji" aria-hidden="true"></span>
             <span class="match-txt">
               <b>Plan B · otros barrios</b>
-              <small>living + 1 pieza o más · hasta $600.000 en los barrios de siempre (Diag. Paraguay, Bustamante, B. Italia…)</small>
+              <small>2+ dormitorios · hasta $600.000 en los barrios de siempre (Diag. Paraguay, Bustamante, B. Italia…)</small>
             </span>
             <span class="match-count" id="planb-count">0</span>
           </button>
@@ -131,11 +131,11 @@
           <fieldset class="field">
             <legend>Dormitorios</legend>
             <div class="seg" id="f-dorm">
-              <button type="button" data-v="1mas" aria-pressed="true" data-default>1 o más</button>
-              <button type="button" data-v="2mas" aria-pressed="false">2 o más</button>
+              <button type="button" data-v="2mas" aria-pressed="true" data-default>2 o más</button>
+              <button type="button" data-v="1mas" aria-pressed="false">1 o más</button>
               <button type="button" data-v="" aria-pressed="false">Todos</button>
             </div>
-            <small class="hint">Living + al menos una pieza: «1 o más» deja fuera studios, lofts y 1D de menos de 30 m².</small>
+            <small class="hint">Mínimo dos piezas y un baño: parte en «2 o más». Studios y lofts quedan marcados.</small>
           </fieldset>
           <fieldset class="field">
             <legend>Baños</legend>
@@ -260,9 +260,9 @@
         <span class="met-tag">cómo se arma</span>
         <h3>Qué busco y cómo se tradujo</h3>
         <ul class="met">
-          <li><b>Living y al menos una pieza</b> → 1 dormitorio o más (hasta el 07-12 eran 2). El living no viene
-            como dato en los portales: si el título dice studio, estudio, loft o monoambiente, o es un 1D de menos de
-            30 m², se marca «studio / loft» y no es match. Un 2D dentro del tope suma puntos extra.</li>
+          <li><b>Como mínimo dos piezas y un baño</b> (10-12) → 2 dormitorios o más y 1 baño o más. Entre el 08 y
+            el 10-12 bastaba 1 dormitorio. Si el título dice studio, loft o «1D» pero el portal dice 2D, se marca
+            como dudoso y no es match.</li>
           <li><b>Máximo $600.000 con gastos comunes</b> → el tope se compara contra arriendo + gastos comunes.</li>
           <li><b>Por la ubicación del ejemplo</b> → se mide la distancia de cada depto a la calle Lastarria; a
             600 m o menos es match. Diagonal Paraguay pasó al plan B.</li>
@@ -297,12 +297,12 @@
       </div>
       <div class="metric-card">
         <h3>2 · El match y el semáforo</h3>
-        <div class="met-formula">living + 1 pieza (30+ m²) · total ≤ $600.000 · a ≤ 600 m de calle Lastarria</div>
+        <div class="met-formula">2+ dormitorios · 1+ baño · total ≤ $600.000 · a ≤ 600 m de calle Lastarria</div>
         <p class="met"><b>Plan B</b> = lo mismo en otro de los barrios de siempre (o a ≤ 1,2 km).
-          <b>Calza</b> = dentro del tope pero lejos · <b>parcial</b> = dentro del tope pero studio o loft ·
+          <b>Calza</b> = dentro del tope pero lejos · <b>parcial</b> = dentro del tope con menos de 2 dormitorios ·
           <b>fuera</b> = se pasa del tope.</p>
-        <p class="met">«Lo que más calza» ordena por puntaje: presupuesto (35), living + pieza (30), zona ideal (20, +4 si es a
-          ≤ 300 m; cerca, 12; otro barrio, 8), 2D (3), 40+ m² (3), metro a ≤ 500 m (3), match (8) y como el ejemplo (4).</p>
+        <p class="met">«Lo que más calza» ordena por puntaje: presupuesto (35), 2+ dormitorios (30), zona ideal (20, +4 si es a
+          ≤ 300 m; cerca, 12; otro barrio, 8), 45+ m² (3), metro a ≤ 500 m (3), match (8), como el ejemplo (4) y Torre San Borja (4).</p>
         <p class="met">Ojo con los edificios de renta que publican «1 a 3 dormitorios, desde $X»: ese precio es el
           de la unidad más chica (la tarjeta dice «precio desde»).</p>
       </div>
@@ -310,7 +310,7 @@
         <h3>3 · Fuentes y gastos comunes</h3>
         <p class="met">Usa lo que scrapea el visor principal (Portal Inmobiliario con MercadoLibre y
           Chilepropiedades, arriendos de hasta $850.000). En Chilepropiedades se leen de la descripción de la ficha. Cuando no aparecen en ningún lado se estiman en
-          <b>$80.000</b> (típico de un 1D en la zona) y la tarjeta dice «GC estimado». UF del día: <b data-meta="uf_valor"></b>.</p>
+          <b>$100.000</b> (típico de un 2D en la zona) y la tarjeta dice «GC estimado». UF del día: <b data-meta="uf_valor"></b>.</p>
       </div>
       <div class="metric-card wide">
         <h3>4 · Ofertas: cuándo algo «está barato»</h3>
