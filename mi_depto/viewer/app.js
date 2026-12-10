@@ -205,6 +205,7 @@
       else if (l.sin_living) s.push(["tag-no", (d != null ? d + "D · " : "") + "studio / loft"]);
       else if (d != null) s.push(d >= 1 ? ["tag-ok", d + "D ✓"] : ["tag-no", fmtDorm(d)]);
       if (l.parecido_ejemplo) s.push(["tag-zona", "★ como el ejemplo"]);
+      if (l.torre_san_borja) s.push(["tag-zona", "▲ Torre San Borja"]);
       if (l.banos) s.push(["", l.banos + "B"]);
       if (l.rango_tipologias && !l.tipologias_dudosas) s.push(["tag-warn", "precio «desde»"]);
       if (l.zona_dist_m != null) {
@@ -237,6 +238,7 @@
         [L.filter((x) => x.plan_b).length, "Plan B (otros barrios de siempre)"],
         [m.filter((x) => x.zona_dist_m <= 300).length, "Match a ≤ 300 m"],
         [m.filter((x) => x.parecido_ejemplo).length, "Como el ejemplo (a ≤ 400 m de él)"],
+        [L.filter((x) => x.torre_san_borja).length, "En las Torres San Borja (cualquier precio)"],
         [META.nuevos_desde_anterior || 0, "Nuevas desde la última actualización"],
         [L.filter((x) => x.admite_mascotas === true).length, "Admiten mascotas"],
       ];
@@ -559,6 +561,8 @@
       L.marker([ej.lat, ej.lng], { interactive: false, keyboard: false, zIndexOffset: 2000,
         icon: L.divIcon({ className: "", html: `<span class="zona-label">★ ejemplo</span>`, iconSize: null }) }).addTo(map);
     }
+    (META.torres_san_borja || []).forEach((p) =>
+      L.circleMarker(p, { radius: 5, color: "#141417", weight: 1, fillOpacity: .15, interactive: false }).addTo(map));
     capa = L.layerGroup().addTo(map);
     return true;
   }

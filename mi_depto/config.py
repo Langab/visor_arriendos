@@ -108,6 +108,26 @@ ZONA_IDEAL_M = 600      # "en la zona": unas 5–6 cuadras de radio
 EJEMPLO = {"lat": -33.4392663, "lng": -70.6416372,
            "url": "https://portalinmobiliario.com/MLC-4653480650-departamento-en-arriendo-en-pleno-centro-de-santiago-_JM"}
 EJEMPLO_RADIO_M = 400
+
+# Torres San Borja (Remodelación San Borja, años 70): «puede ser cualquier
+# torre San Borja» (10-12-2026). Centros de las torres de 19+ pisos que
+# OpenStreetMap tiene al sur de la Alameda entre Lira y Vicuña Mackenna.
+# OSM no las tiene todas: el título/dirección «Torres San Borja» también marca.
+TORRES_SAN_BORJA = [
+    (-33.44276, -70.64072),  # Torre 11
+    (-33.44349, -70.64060),  # Torre 14 Diagonal Paraguay 390
+    (-33.44290, -70.63990),  # Torre 10 Diagonal Paraguay 361
+    (-33.44375, -70.63979),  # Torre 25 Diagonal Paraguay
+    (-33.44229, -70.63961),  # Torre 9 Marcoleta
+    (-33.44026, -70.63931),  # Torre 3
+    (-33.44053, -70.63879),  # Torre 4
+    (-33.44098, -70.63875),  # Torre 5
+    (-33.44139, -70.63869),  # Torre 6
+    (-33.44251, -70.63864),  # Torre 7
+    (-33.44291, -70.63860),  # Torre 8 Avenida Portugal 87
+    (-33.44196, -70.63489),  # Diagonal Paraguay 55
+]
+TORRE_RADIO_M = 45
 ZONA_CERCA_M = 1200     # "cerca": unos 15 minutos caminando
 
 META_EXTRA = {
@@ -115,6 +135,7 @@ META_EXTRA = {
     "zona_ideal_m": ZONA_IDEAL_M,
     "zona_cerca_m": ZONA_CERCA_M,
     "ejemplo": EJEMPLO,
+    "torres_san_borja": [list(p) for p in TORRES_SAN_BORJA],
 }
 
 # ---------------------------------------------------------------------------
@@ -189,6 +210,7 @@ def distancia_zona_ideal(lat, lng):
 _RE_SIN_LIVING = _re.compile(r"\bloft\b|sin\s+living|2\s+ambientes|\bestudio\b|\bstudio\b|"
                             r"monoambiente|mono\s+ambiente", _re.I)
 # el título contradice los dormitorios del portal ("2D" con título "1d 1b")
+_RE_SAN_BORJA = _re.compile(r"san\s*borja", _re.I)   # «Torres San Borja», «San Borja, 3 dorm»…
 _RE_TITULO_1D = _re.compile(r"\b1\s*d\b|\b1\s*dorm|\b1\s*hab|\bestudio\b|\bstudio\b", _re.I)
 
 
@@ -209,6 +231,10 @@ def AJUSTAR_LISTING(l: dict) -> None:
         d_ej = int(round(_dist_m(l["lat"], l["lng"], EJEMPLO["lat"], EJEMPLO["lng"])))
     if l.get("ubicacion_aprox"):
         ref, dist, d_ej = None, None, None   # pin en el centro de la comuna: no sirve
+    torre = bool(_RE_SAN_BORJA.search((l.get("titulo") or "") + " " + (l.get("direccion") or "")))
+    if not torre and d_ej is not None:
+        torre = any(_dist_m(l["lat"], l["lng"], a, b) <= TORRE_RADIO_M for a, b in TORRES_SAN_BORJA)
+    l["torre_san_borja"] = torre
     l["zona_ref"] = ref
     l["zona_dist_m"] = dist
     l["ejemplo_dist_m"] = d_ej
@@ -269,4 +295,6 @@ def AJUSTAR_LISTING(l: dict) -> None:
         score += 8
     if l["parecido_ejemplo"]:
         score += 4
+    if torre:
+        score += 4          # «como en el que vivo»
     l["relevancia"] = min(score, 100)
