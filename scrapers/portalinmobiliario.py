@@ -28,14 +28,27 @@ BASE_URL = "https://www.portalinmobiliario.com"
 # Cuando eso pasa, el resto de la corrida se hace con Scrapling/Camoufox
 # (mismo navegador sigiloso que usa yapo.py): más lento, pero pasa.
 _USAR_SCRAPLING = False
+_FALLOS_SEGUIDOS = 0          # páginas seguidas que Camoufox no pudo abrir
+_PAUSA_TRAS_FALLOS_S = 600    # tras 2 fallos seguidos: 10 min de respiro, una vez
+_MAX_FALLOS_SEGUIDOS = 4      # tras 4: se deja PI por esta corrida (no colgar 1 h)
+_YA_PAUSO = False
 
 
 def _es_muro(r) -> bool:
     """¿La respuesta es el muro anti-bot y no la página de resultados?"""
     if "account-verification" in (r.url or ""):
         return True
-    # challenge liviano: página chica con script que redirige solo
-    return len(r.text) < 30_000 and "poly-card" not in r.text
+    t = r.text or ""
+    if "poly-card" in t:
+        return False
+    # 10-12-2026: desde el 09-12 ML manda una página de ~60 KB «Estamos haciendo
+    # una revisión de seguridad» (reCAPTCHA) con status 200. Antes solo se
+    # reconocía el muro si pesaba < 30 KB, así que esa página pasaba como
+    # "sin resultados" y la corrida cortaba todas las secciones en silencio.
+    if "revisión de seguridad" in t or "recaptcha" in t.lower():
+        return True
+    # sin tarjetas ni el aviso de "no hay resultados" (rescue): no es un listado
+    return "rescue" not in t
 
 
 def _html_scrapling(url: str) -> str | None:
@@ -50,6 +63,13 @@ def _html_scrapling(url: str) -> str | None:
     - El selector también acepta la página "sin resultados" (rescue) para que
       el final de una sección no parezca un timeout.
     """
+    global _FALLOS_SEGUIDOS, _YA_PAUSO
+    if _FALLOS_SEGUIDOS >= _MAX_FALLOS_SEGUIDOS:
+        return None
+    if _FALLOS_SEGUIDOS >= 2 and not _YA_PAUSO:
+        log(f"  ⏸ PI no responde: pausa de {_PAUSA_TRAS_FALLOS_S // 60} min antes de seguir")
+        time.sleep(_PAUSA_TRAS_FALLOS_S)
+        _YA_PAUSO = True
     from scrapling.fetchers import StealthyFetcher
     perfil = os.path.join(config.DATA_DIR, "camoufox_profile")
     for intento in (1, 2):
@@ -62,11 +82,15 @@ def _html_scrapling(url: str) -> str | None:
             )
             html = page.html_content if hasattr(page, "html_content") else str(page.body)
             time.sleep(2.5)  # cortesía extra: ML rate-limitea si lo apuramos
+            _FALLOS_SEGUIDOS = 0
             return html
         except Exception as e:
             log(f"  Scrapling intento {intento}: {e.__class__.__name__}: {str(e)[:70]}")
             # un challenge colgado suele soltarse al reintentar con la cookie
             # ya puesta; si el 2º intento también falla, la sección se corta
+    _FALLOS_SEGUIDOS += 1
+    if _FALLOS_SEGUIDOS == _MAX_FALLOS_SEGUIDOS:
+        log("  ✖ PI sigue bloqueado: se deja para la próxima corrida")
     return None
 
 
