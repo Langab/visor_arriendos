@@ -87184,5 +87184,108 @@
     "superficie_util_m2": 50,
     "superficie_total_m2": 50,
     "corredor": true
+  },
+  "fce9652eacf67944": {
+    "gastos_comunes_clp": 130000,
+    "admite_mascotas": false,
+    "amoblado": true,
+    "estacionamientos": 0,
+    "bodegas": 0,
+    "piso": 18,
+    "orientacion": "N",
+    "superficie_util_m2": 72,
+    "superficie_total_m2": 75,
+    "corredor": true
+  },
+  "34707ee5fa1b3828": {
+    "cp_revisado": true
+  },
+  "9d4b30f06484f000": {
+    "cp_revisado": true,
+    "gastos_comunes_clp": 153587
+  },
+  "3c3e9ca2c67bc77b": {
+    "cp_revisado": true,
+    "gastos_comunes_clp": 153587
+  },
+  "2e495da26ea0cf6a": {
+    "cp_revisado": true,
+    "gastos_comunes_clp": 153587
+  },
+  "14904ac4d981e73d": {
+    "cp_revisado": true,
+    "gastos_comunes_clp": 153587
+  },
+  "4671128c0bb6aad9": {
+    "cp_revisado": true,
+    "gastos_comunes_clp": 153587
+  },
+  "3658da718c337ece": {
+    "cp_revisado": true,
+    "gastos_comunes_clp": 153587
+  },
+  "cd5dde525af92e87": {
+    "cp_revisado": true,
+    "gastos_comunes_clp": 153587
+  },
+  "6e0d635d6ef31a6b": {
+    "cp_revisado": true,
+    "gastos_comunes_clp": 153587
+  },
+  "c06db838d8e578ab": {
+    "cp_revisado": true,
+    "gastos_comunes_clp": 153587
+  },
+  "4c7c3af3fa4c6f91": {
+    "cp_revisado": true,
+    "gastos_comunes_clp": 153587
+  },
+  "f84a58a96d438bb4": {
+    "cp_revisado": true,
+    "gastos_comunes_clp": 153587
+  },
+  "71ae79e2a8b7973f": {
+    "cp_revisado": true,
+    "gastos_comunes_clp": 153587
+  },
+  "89aa7fde1761e916": {
+    "cp_revisado": true,
+    "gastos_comunes_clp": 153587
+  },
+  "8fc72eab742be214": {
+    "cp_revisado": true,
+    "gastos_comunes_clp": 153587
+  },
+  "510cc317d0869fa7": {
+    "cp_revisado": true,
+    "gastos_comunes_clp": 153587
+  },
+  "67cd8d12e71533ad": {
+    "cp_revisado": true,
+    "gastos_comunes_clp": 153587
+  },
+  "157edd575a789cb8": {
+    "cp_revisado": true,
+    "gastos_comunes_clp": 153587
+  },
+  "f8bcb50183335aec": {
+    "cp_revisado": true,
+    "gastos_comunes_clp": 153587
+  },
+  "f114c9534953a638": {
+    "cp_revisado": true,
+    "gastos_comunes_clp": 153587
+  },
+  "ad895b01fca1ca94": {
+    "cp_revisado": true,
+    "gastos_comunes_clp": 153587
+  },
+  "e7afd148da6dce5c": {
+    "cp_revisado": true,
+    "gastos_comunes_clp": 153587
+  },
+  "d01679c59c5a6d2f": {
+    "cp_revisado": true,
+    "gastos_comunes_clp": 153587
   }
 }

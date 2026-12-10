@@ -49516,5 +49516,17 @@
     "superficie_util_m2": 60,
     "superficie_total_m2": 60,
     "corredor": true
+  },
+  "fce9652eacf67944": {
+    "gastos_comunes_clp": 130000,
+    "admite_mascotas": false,
+    "amoblado": true,
+    "estacionamientos": 0,
+    "bodegas": 0,
+    "piso": 18,
+    "orientacion": "N",
+    "superficie_util_m2": 72,
+    "superficie_total_m2": 75,
+    "corredor": true
   }
 }
