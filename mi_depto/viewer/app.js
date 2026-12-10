@@ -206,6 +206,7 @@
       else if (d != null) s.push(d >= 2 ? ["tag-ok", d + "D ✓"] : ["tag-no", fmtDorm(d)]);
       if (l.parecido_ejemplo) s.push(["tag-zona", "★ como el ejemplo"]);
       if (l.torre_san_borja) s.push(["tag-zona", "▲ Torre San Borja"]);
+      if (l.arrastrado) s.push(["tag-warn", `no salió hoy (portal bloqueó) · visto ${l.visto_ult || "antes"}`]);
       if (l.banos) s.push(["", l.banos + "B"]);
       if (l.rango_tipologias && !l.tipologias_dudosas) s.push(["tag-warn", "precio «desde»"]);
       if (l.zona_dist_m != null) {

@@ -16,6 +16,7 @@ from __future__ import annotations
 import csv
 import glob
 import json
+from datetime import datetime
 import os
 import re
 import statistics
@@ -381,6 +382,52 @@ def _fuente_colapsada(listings: list[dict]) -> bool:
     return False
 
 
+# Bloqueo PARCIAL: PI trae bastante menos que ayer, pero no tan poco como para
+# descartar el día (eso lo ataja _fuente_colapsada). Sin esto, los avisos que
+# quedaron en las páginas bloqueadas "desaparecen" aunque sigan publicados.
+RESCATE_UMBRAL = 0.9      # PI trae < 90% de lo de ayer → rescatar
+RESCATE_MAX_DIAS = 4      # un aviso no visto en 4 días se da por desaparecido
+
+
+def _rescatar_pi_parcial(listings: list[dict]) -> list[dict]:
+    """Marca visto_ult = hoy en lo que llegó y, si PI vino incompleto, suma los
+    avisos de PI del master anterior que hoy no aparecieron (vistos hace
+    ≤ RESCATE_MAX_DIAS días) con arrastrado=True. Al día siguiente sin bloqueo,
+    los que de verdad se fueron desaparecen normalmente."""
+    hoy = datetime.now().date()
+    for l in listings:
+        l["visto_ult"] = hoy.isoformat()
+        l.pop("arrastrado", None)
+    if not os.path.exists(config.MASTER_JSON):
+        return listings
+    try:
+        prev = json.load(open(config.MASTER_JSON, encoding="utf-8"))
+    except Exception:
+        return listings
+    prev_pi = [l for l in prev if l.get("fuente") == "portalinmobiliario"]
+    ahora_pi = sum(1 for l in listings if l.get("fuente") == "portalinmobiliario")
+    if len(prev_pi) < 50 or ahora_pi >= len(prev_pi) * RESCATE_UMBRAL:
+        return listings
+    ids = {l.get("id") for l in listings}
+    rescatados = []
+    for l in prev_pi:
+        if l.get("id") in ids:
+            continue
+        visto = l.get("visto_ult") or (l.get("extraido_en") or "")[:10]
+        try:
+            dias = (hoy - datetime.fromisoformat(visto).date()).days
+        except ValueError:
+            continue
+        if dias > RESCATE_MAX_DIAS:
+            continue
+        l = dict(l, arrastrado=True, visto_ult=visto)
+        rescatados.append(l)
+    print(f"⚠ Portal Inmobiliario trajo {ahora_pi} avisos (ayer {len(prev_pi)}): bloqueo parcial.")
+    print(f"  Conservo {len(rescatados)} avisos de PI vistos hace ≤ {RESCATE_MAX_DIAS} días "
+          f"que hoy no aparecieron (marcados «arrastrado»).")
+    return deduplicar(listings + rescatados)
+
+
 def consolidar(geo: bool = True, snapshot: bool = True):
     print("\n=== Consolidando fuentes ===")
     listings = cargar_raw()
@@ -390,6 +437,7 @@ def consolidar(geo: bool = True, snapshot: bool = True):
     print(f"Tras deduplicar: {len(listings)}")
     if _fuente_colapsada(listings):
         return []
+    listings = _rescatar_pi_parcial(listings)
     if geo:
         listings = geocode.geocodificar(listings)
     listings = enriquecer(listings)
