@@ -52778,5 +52778,44 @@
     "estacionamientos": 0,
     "bodegas": 0,
     "corredor": true
+  },
+  "323a3e80e28aeb5a": {
+    "gastos_comunes_clp": 30000,
+    "antiguedad_anios": 36,
+    "admite_mascotas": true,
+    "amoblado": false,
+    "estacionamientos": 0,
+    "bodegas": 0,
+    "piso": 2,
+    "orientacion": "NO",
+    "superficie_util_m2": 17,
+    "superficie_total_m2": 17,
+    "corredor": true
+  },
+  "f0f94b5980fcf538": {
+    "gastos_comunes_clp": 30000,
+    "antiguedad_anios": 82,
+    "admite_mascotas": false,
+    "amoblado": false,
+    "estacionamientos": 0,
+    "bodegas": 0,
+    "piso": 1,
+    "orientacion": "N",
+    "superficie_util_m2": 14,
+    "superficie_total_m2": 14,
+    "corredor": true
+  },
+  "8abb7d2d5f73c794": {
+    "gastos_comunes_clp": 60000,
+    "antiguedad_anios": 9,
+    "admite_mascotas": true,
+    "amoblado": false,
+    "estacionamientos": 0,
+    "bodegas": 0,
+    "piso": 4,
+    "orientacion": "P",
+    "superficie_util_m2": 26,
+    "superficie_total_m2": 28,
+    "corredor": true
   }
 }

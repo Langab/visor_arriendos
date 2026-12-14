@@ -50575,5 +50575,68 @@
     "superficie_util_m2": 69,
     "superficie_total_m2": 75,
     "corredor": true
+  },
+  "024110d329c6565a": {
+    "gastos_comunes_clp": 25000,
+    "antiguedad_anios": 20,
+    "admite_mascotas": true,
+    "amoblado": false,
+    "estacionamientos": 0,
+    "bodegas": 0,
+    "piso": 1,
+    "orientacion": "N",
+    "superficie_util_m2": 70,
+    "superficie_total_m2": 70,
+    "corredor": true
+  },
+  "f27fa6d202034178": {
+    "gastos_comunes_clp": 110000,
+    "antiguedad_anios": 20,
+    "admite_mascotas": false,
+    "amoblado": false,
+    "estacionamientos": 0,
+    "bodegas": 0,
+    "piso": 6,
+    "orientacion": "N",
+    "superficie_util_m2": 45,
+    "superficie_total_m2": 45,
+    "corredor": true
+  },
+  "423f7bb9da9073fe": {
+    "gastos_comunes_clp": 95000,
+    "antiguedad_anios": 21,
+    "admite_mascotas": true,
+    "amoblado": false,
+    "estacionamientos": 0,
+    "bodegas": 0,
+    "piso": 9,
+    "orientacion": "N",
+    "superficie_util_m2": 54,
+    "superficie_total_m2": 54,
+    "corredor": true
+  },
+  "e4cd78c0188f9b91": {
+    "gastos_comunes_clp": 120000,
+    "admite_mascotas": true,
+    "amoblado": false,
+    "estacionamientos": 1,
+    "bodegas": 1,
+    "piso": 19,
+    "orientacion": "N",
+    "superficie_util_m2": 45,
+    "superficie_total_m2": 47,
+    "corredor": true
+  },
+  "7dc51c69febc2856": {
+    "gastos_comunes_clp": 100000,
+    "admite_mascotas": false,
+    "amoblado": false,
+    "estacionamientos": 0,
+    "bodegas": 1,
+    "piso": 2,
+    "orientacion": "S",
+    "superficie_util_m2": 50,
+    "superficie_total_m2": 50,
+    "corredor": true
   }
 }
