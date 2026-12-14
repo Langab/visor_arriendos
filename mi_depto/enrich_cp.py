@@ -3,7 +3,7 @@ Gastos comunes REALES para los avisos de Chilepropiedades.
 
 El listado de Chilepropiedades no trae gastos comunes, así que el visor los
 estimaba en $100.000. Pero muchos los dicen en la descripción de la ficha
-("Gastos comunes $60.000 aprox."): con el tope de $600.000 TOTAL, $40.000 de
+("Gastos comunes $60.000 aprox."): con un tope TOTAL ajustado, $40.000 de
 diferencia deja afuera departamentos que sí sirven (pasó con el de
 Ismael Valdés Vergara 514, que se usó de ejemplo).
 

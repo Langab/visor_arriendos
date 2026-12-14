@@ -88303,5 +88303,33 @@
   "96c65598aaebaafb": {
     "cp_revisado": true,
     "gastos_comunes_clp": 153676
+  },
+  "9555e02b81b80245": {
+    "cp_revisado": true,
+    "gastos_comunes_clp": 150000
+  },
+  "2e2af5615086f315": {
+    "cp_revisado": true,
+    "gastos_comunes_clp": 175000
+  },
+  "7311048825638627": {
+    "cp_revisado": true,
+    "gastos_comunes_clp": 94000
+  },
+  "780145144684090f": {
+    "cp_revisado": true
+  },
+  "5b84d9ee8a9080b0": {
+    "cp_revisado": true,
+    "gastos_comunes_clp": 165000,
+    "piso": 7
+  },
+  "7b43b51bbaf2d102": {
+    "cp_revisado": true,
+    "gastos_comunes_clp": 100000
+  },
+  "6d04b7da3cb6ac63": {
+    "cp_revisado": true,
+    "gastos_comunes_clp": 110000
   }
 }

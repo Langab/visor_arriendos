@@ -190,11 +190,11 @@
     serieDorm: "Con 3+ dormitorios",
     vacio: "Prueba con el plan B (2 dormitorios), sube el total máximo o quita algún filtro.",
   };
-  // Mi depto: 2+ piezas y 1+ baño · tope $600.000 total · ideal Lastarria (10-12-2026)
+  // Mi depto: 2+ piezas y 1+ baño · tope $700.000 total · ideal Lastarria (14-12-2026)
   const MIO = {
     ls: "midepto_",
     match: "match",
-    presupuesto: META.presupuesto_max || 600000,
+    presupuesto: META.presupuesto_max || 700000,
     nivel: (l) => (l.dentro_presupuesto && l.dos_piezas ? "good" : l.dentro_presupuesto ? "mid" : "bad"),
     enRango: (l) => !!(l.dentro_presupuesto && l.dos_piezas),
     rangoTxt: "dentro de presupuesto y con 2+ dormitorios",
@@ -244,7 +244,7 @@
         [L.filter((x) => x.admite_mascotas === true).length, "Admiten mascotas"],
       ];
     },
-    bins: [450000, 525000, 600000],
+    bins: [500000, 600000, 700000],
     barrasExtra(L) {
       const conZona = L.filter((x) => x.zona_dist_m != null && x.dentro_presupuesto && x.dos_piezas);
       const porZona = [
@@ -253,7 +253,7 @@
         ["600 m–1,2 km", conZona.filter((x) => x.zona_dist_m > 600 && x.zona_dist_m <= 1200).length],
         ["> 1,2 km", conZona.filter((x) => x.zona_dist_m > 1200).length],
       ];
-      return [barras("Distancia a calle Lastarria (2D+, ≤ $600.000)", porZona)];
+      return [barras("Distancia a calle Lastarria (2D+, ≤ $700.000)", porZona)];
     },
     serieDorm: "Con 2+ dormitorios",
     vacio: "Prueba con el plan B (otros barrios), sube el total máximo o quita algún filtro.",

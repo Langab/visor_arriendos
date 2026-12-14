@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-ORQUESTADOR del visor MI DEPTO (≤ $600.000 · ideal Lastarria / Diagonal Paraguay).
+ORQUESTADOR del visor MI DEPTO (≤ $700.000 · ideal Lastarria / Diagonal Paraguay).
 
 Reusa TODO el pipeline del visor principal (../../scrapers, ../../consolidate.py,
 ../../geocode.py, ../../metro.py, ../../snapshots.py, ../../enrich_pi.py) con la
@@ -12,7 +12,7 @@ configuración de ESTA carpeta (mi_depto/config.py). Todo queda en mi_depto/.
     python run_all.py --enrich            # + ficha de detalle (Playwright)
     python run_all.py --desde-raiz        # no scrapea: usa data/raw del visor
                                           # principal si es de hoy o ayer (tope
-                                          # $850.000 ⊃ $600.000, mismas comunas)
+                                          # $850.000 ⊃ $700.000, mismas comunas)
 """
 from __future__ import annotations
 

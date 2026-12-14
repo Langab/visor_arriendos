@@ -26,8 +26,9 @@ Traducido a criterios:
 
   - (10-12-2026) «necesito que la búsqueda tenga como mínimo dos piezas y
     un baño» → vuelve a 2+ dormitorios y 1+ baño (se mantiene Lastarria).
+  - (14-12-2026) «súbele máximo a 700» → tope $700.000 TOTAL (antes 600).
 
-Match  = 2+ dormitorios y 1+ baño, ≤ $600.000 total y a ≤ 600 m de
+Match  = 2+ dormitorios y 1+ baño, ≤ $700.000 total y a ≤ 600 m de
          calle Lastarria.
 Plan B = lo mismo en otro de los barrios de siempre.
 
@@ -68,10 +69,10 @@ BARRIOS_OBJETIVO = [
 # (no aplica: el formato no es criterio en esta búsqueda)
 SUPERFICIE_MIN_2D_M2 = 999
 
-PRESUPUESTO_MAX_CLP = 600_000
+PRESUPUESTO_MAX_CLP = 700_000       # 600.000 hasta el 14-12-2026
 
 # Margen sobre el tope (los GC se suman después y el precio se negocia).
-PRECIO_MAX_SCRAPE_CLP = 650_000
+PRECIO_MAX_SCRAPE_CLP = 750_000
 
 # Arriendos sobre esto se descartan al consolidar (aliviana el visor).
 PRECIO_DESCARTE_CLP = 800_000
@@ -223,7 +224,7 @@ def _dist_m(lat1, lng1, lat2, lng2) -> float:
 
 
 def AJUSTAR_LISTING(l: dict) -> None:
-    """Match: 2+ dormitorios y 1+ baño, ≤ $600.000 total y a ≤ 600 m de
+    """Match: 2+ dormitorios y 1+ baño, ≤ $700.000 total y a ≤ 600 m de
     calle Lastarria. Plan B: lo mismo en otro barrio de siempre.
 
     «Como el ejemplo» (Padre Luis de Valdivia 346: 1D, 1B, 35 m², $500.000

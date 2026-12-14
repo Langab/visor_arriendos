@@ -34,7 +34,7 @@ python3 run_all.py --enrich >> "$LOG" 2>&1
 # 1b) Visor ÁREA GRIS (variante 1 persona / ≤$350k): mismo pipeline, otro config.
 python3 area_gris/run_all.py --enrich >> "$LOG" 2>&1
 
-# 1b') MI DEPTO (≤ $600.000 con GC · ideal Lastarria / Diagonal Paraguay).
+# 1b') MI DEPTO (≤ $700.000 con GC · ideal Lastarria).
 #      --desde-raiz reutiliza lo que el visor principal acaba de scrapear.
 python3 mi_depto/run_all.py --enrich --desde-raiz >> "$LOG" 2>&1
 
