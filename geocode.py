@@ -9,6 +9,7 @@ Geocodificación de direcciones a lat/lng usando Nominatim (OpenStreetMap).
 from __future__ import annotations
 
 import json
+import math
 import os
 import re
 import time
@@ -31,6 +32,8 @@ COMUNA_CENTROIDES = {
     "ñuñoa":       (-33.4560, -70.5980),
     "nunoa":       (-33.4560, -70.5980),
 }
+
+LEJOS_M = 5_000   # más lejos que esto del centro de su comuna = geocodificación errada
 
 # Centroides por BARRIO: fallback más preciso que la comuna cuando la dirección
 # no geocodifica pero sí menciona un barrio conocido (ej. "Barrio Lastarria").
@@ -144,6 +147,23 @@ def geocodificar(listings: list[dict]) -> list[dict]:
         if coords:
             l["lat"], l["lng"] = coords[0], coords[1]
             l["ubicacion_aprox"] = False
+
+    # (15-12-2026) Nominatim a veces devuelve una calle homónima en otra comuna
+    # (Av. San Francisco 34 «Santiago» cayó en San Bernardo, a 12 km). Si el
+    # punto queda a más de LEJOS_M del centro de la comuna del aviso, no se cree.
+    lejos = 0
+    for l in listings:
+        cen = COMUNA_CENTROIDES.get(_norm_comuna(l.get("comuna", "")))
+        if cen and l.get("lat") and not l.get("ubicacion_aprox"):
+            k = 111_320.0
+            d = math.hypot((l["lng"] - cen[1]) * k * math.cos(math.radians(cen[0])),
+                           (l["lat"] - cen[0]) * k)
+            if d > LEJOS_M:
+                l.pop("lat", None)
+                l.pop("lng", None)
+                lejos += 1
+    if lejos:
+        print(f"  {lejos} ubicaciones descartadas por quedar lejos de su comuna")
 
     # Fallback: lo que no geocodificó cae al centro de su BARRIO (si menciona uno
     # conocido) o, si no, al centro de su comuna. Siempre marcado como aproximado.

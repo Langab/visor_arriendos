@@ -27,9 +27,11 @@ Traducido a criterios:
   - (10-12-2026) «necesito que la búsqueda tenga como mínimo dos piezas y
     un baño» → vuelve a 2+ dormitorios y 1+ baño (se mantiene Lastarria).
   - (14-12-2026) «súbele máximo a 700» → tope $700.000 TOTAL (antes 600).
+  - (15-12-2026) «agrega al match parque bustamante» → la zona ideal es calle
+    Lastarria O el eje del Parque Bustamante (≤ 600 m de cualquiera).
 
 Match  = 2+ dormitorios y 1+ baño, ≤ $700.000 total y a ≤ 600 m de
-         calle Lastarria.
+         calle Lastarria o del Parque Bustamante.
 Plan B = lo mismo en otro de los barrios de siempre.
 
 El pipeline completo se comparte con la raíz del proyecto (../scrapers,
@@ -96,6 +98,13 @@ ZONA_IDEAL = {
         (-33.44021, -70.64068), (-33.43981, -70.64117), (-33.43947, -70.64119),
         (-33.43902, -70.64115), (-33.43823, -70.64108), (-33.43751, -70.64100),
         (-33.43715, -70.64108),
+    ],
+    # Eje del parque (polígono OSM way 41989182, 15-12-2026): de Av. Providencia
+    # (Metro Baquedano) al sur hasta Rancagua/Santa Isabel.
+    "Parque Bustamante": [
+        (-33.43747, -70.63325), (-33.43861, -70.63282), (-33.43975, -70.63200),
+        (-33.44088, -70.63175), (-33.44202, -70.63179), (-33.44316, -70.63143),
+        (-33.44430, -70.63110),
     ],
 }
 # (hasta 07-12 también era zona ideal; queda de referencia)
@@ -225,7 +234,7 @@ def _dist_m(lat1, lng1, lat2, lng2) -> float:
 
 def AJUSTAR_LISTING(l: dict) -> None:
     """Match: 2+ dormitorios y 1+ baño, ≤ $700.000 total y a ≤ 600 m de
-    calle Lastarria. Plan B: lo mismo en otro barrio de siempre.
+    calle Lastarria o del Parque Bustamante. Plan B: lo mismo en otro barrio de siempre.
 
     «Como el ejemplo» (Padre Luis de Valdivia 346: 1D, 1B, 35 m², $500.000
     + GC $75.000): match a ≤ 400 m de ese edificio."""

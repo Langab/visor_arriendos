@@ -7,6 +7,11 @@ estimaba en $100.000. Pero muchos los dicen en la descripción de la ficha
 diferencia deja afuera departamentos que sí sirven (pasó con el de
 Ismael Valdés Vergara 514, que se usó de ejemplo).
 
+(15-12-2026) La ficha también trae un bloque «Información Detallada» con
+«Gastos Comunes $ 170.000» y «Dirección Santiago, Mosqueto 429». Ese dato
+manda sobre la descripción, y la dirección reemplaza a la del listado, que a
+veces es solo el título del aviso («Recién Renovado, Metro Bellas Artes»).
+
 Abre la ficha solo de los avisos que podrían calzar (2+ dormitorios y
 arriendo ≤ tope), lee la descripción y guarda lo encontrado en
 data/detalle_cache.json con la misma forma que usa enrich_pi, así
@@ -26,7 +31,8 @@ import config
 
 DETALLE_CACHE = os.path.join(config.DATA_DIR, "detalle_cache.json")
 RAW_CP = os.path.join(config.RAW_DIR, "chilepropiedades.json")
-MAX_FICHAS = 80          # por corrida (cortesía con el portal)
+MAX_FICHAS = 120         # por corrida (cortesía con el portal)
+VERSION = "cp_v2"        # sube si cambia lo que se lee de la ficha (se relee todo)
 
 _RE_GC = re.compile(
     r"(?:gastos?\s+com[uú]n(?:es)?|g\.?\s?c\.?)\s*(?:de|aprox\.?|aproximad[oa]s?|:|son|\s)*"
@@ -48,6 +54,26 @@ def _descripcion(pagina: str) -> str:
         return ""
     j = t.find("Ver descripción completa", i)
     return re.sub(r"\s*\n\s*", " ", t[i + len("Descripción"):j]).strip()
+
+
+def _detalle(pagina: str) -> tuple[int | None, str | None, str | None]:
+    """(gastos comunes, calle y número, comuna) del bloque «Información Detallada»."""
+    t = re.sub(r"<script.*?</script>|<style.*?</style>", " ", pagina, flags=re.S | re.I)
+    t = re.sub(r"\s+", " ", html.unescape(re.sub(r"<[^>]+>", " ", t)))
+    i = t.find("Información Detallada")
+    if i == -1:
+        return None, None, None
+    bloque = t[i:i + 1500]
+    gc = None
+    m = re.search(r"Gastos Comunes \$ ?([\d.]+)", bloque)
+    if m:
+        n = int(m.group(1).replace(".", ""))
+        gc = n if 10_000 <= n <= 400_000 else None
+    calle = comuna = None
+    m = re.search(r"Dirección ([^,]{2,40}), (.{3,80}?) (?:Código Aviso|Código Externo|Tipo de publicación)", bloque)
+    if m:
+        comuna, calle = m.group(1).strip(), m.group(2).strip()
+    return gc, calle, comuna
 
 
 def gastos_comunes(desc: str) -> int | None:
@@ -79,7 +105,7 @@ def main():
         if a.get("id") and a.get("url", "").startswith("https://chilepropiedades.cl/")
         and (a.get("dormitorios") or 0) >= config.DORMITORIOS_MIN
         and (a.get("precio_clp") or 0) and a["precio_clp"] <= config.PRESUPUESTO_MAX_CLP
-        and "cp_revisado" not in cache.get(a["id"], {})
+        and VERSION not in cache.get(a["id"], {})
     ][:MAX_FICHAS]
     print(f"  enrich_cp: {len(candidatos)} fichas de Chilepropiedades por revisar")
 
@@ -96,7 +122,13 @@ def main():
         desc = _descripcion(r.text)
         d = dict(cache.get(a["id"], {}))
         d["cp_revisado"] = True
-        gc = gastos_comunes(desc)
+        d[VERSION] = True
+        gc_ficha, calle, comuna = _detalle(r.text)
+        if calle and re.search(r"\d", calle):     # solo si trae número: si no, no ubica mejor
+            d["direccion_ficha"] = f"{calle}, {comuna}" if comuna else calle
+            if comuna:
+                d["comuna_ficha"] = comuna
+        gc = gc_ficha or gastos_comunes(desc)
         if gc:
             d["gastos_comunes_clp"] = gc
             encontrados += 1

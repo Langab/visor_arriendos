@@ -73115,26 +73115,47 @@
   "bd3453f4d88156b2": {
     "cp_revisado": true,
     "gastos_comunes_clp": 60000,
-    "piso": 2
+    "piso": 2,
+    "cp_v2": true,
+    "direccion_ficha": "Ismael Valdés Vergara 514, Santiago",
+    "comuna_ficha": "Santiago"
   },
   "75e688c84e2d9513": {
-    "cp_revisado": true
+    "cp_revisado": true,
+    "cp_v2": true,
+    "direccion_ficha": "Lord Cochrane 309, Santiago",
+    "comuna_ficha": "Santiago",
+    "gastos_comunes_clp": 105000
   },
   "8528632acbf9c0fb": {
-    "cp_revisado": true
+    "cp_revisado": true,
+    "cp_v2": true,
+    "direccion_ficha": "Agustinas 1581, Santiago",
+    "comuna_ficha": "Santiago",
+    "gastos_comunes_clp": 105000
   },
   "4f9e840622f62aba": {
-    "cp_revisado": true
+    "cp_revisado": true,
+    "cp_v2": true,
+    "direccion_ficha": "Arturo Prat 324, Santiago",
+    "comuna_ficha": "Santiago"
   },
   "bf5a3696aa66ba97": {
     "cp_revisado": true
   },
   "7d0cdfcdf32177ce": {
-    "cp_revisado": true
+    "cp_revisado": true,
+    "cp_v2": true,
+    "direccion_ficha": "Chiloé 1295, Santiago",
+    "comuna_ficha": "Santiago",
+    "gastos_comunes_clp": 70000
   },
   "88782a39aad08ee7": {
     "cp_revisado": true,
-    "gastos_comunes_clp": 47000
+    "gastos_comunes_clp": 47000,
+    "cp_v2": true,
+    "direccion_ficha": "Avenida Ricardo Cumming 1355, Santiago",
+    "comuna_ficha": "Santiago"
   },
   "3cbab24e308c6aef": {
     "cp_revisado": true
@@ -73147,20 +73168,30 @@
   },
   "f0ebedd8a66e8a84": {
     "cp_revisado": true,
-    "piso": 1
+    "piso": 1,
+    "cp_v2": true,
+    "gastos_comunes_clp": 10000
   },
   "87f237c227f4dec4": {
-    "cp_revisado": true
+    "cp_revisado": true,
+    "cp_v2": true,
+    "direccion_ficha": "Manuel Antonio Tocornal 532, Santiago",
+    "comuna_ficha": "Santiago",
+    "gastos_comunes_clp": 175000
   },
   "3cbde62025551cb9": {
-    "cp_revisado": true
+    "cp_revisado": true,
+    "cp_v2": true,
+    "direccion_ficha": "Carmen 566, Santiago",
+    "comuna_ficha": "Santiago"
   },
   "2c584b08834b2c27": {
     "cp_revisado": true
   },
   "370b32d69b20dc3c": {
     "cp_revisado": true,
-    "gastos_comunes_clp": 70000
+    "gastos_comunes_clp": 100000,
+    "cp_v2": true
   },
   "895cbf103b3a9ff8": {
     "cp_revisado": true
@@ -73865,10 +73896,15 @@
   },
   "e66f31ecc1607e57": {
     "cp_revisado": true,
-    "gastos_comunes_clp": 105000
+    "gastos_comunes_clp": 105000,
+    "cp_v2": true,
+    "direccion_ficha": "Chiloé 1951, Santiago",
+    "comuna_ficha": "Santiago"
   },
   "abc1930677d650f1": {
-    "cp_revisado": true
+    "cp_revisado": true,
+    "cp_v2": true,
+    "gastos_comunes_clp": 65000
   },
   "a156d086378565af": {
     "cp_revisado": true,
@@ -74829,7 +74865,10 @@
   },
   "6ac795e04b6f44c4": {
     "cp_revisado": true,
-    "gastos_comunes_clp": 90000
+    "gastos_comunes_clp": 90000,
+    "cp_v2": true,
+    "direccion_ficha": "Av. Francisco de Paula 2024, Ñuñoa, Ñuñoa",
+    "comuna_ficha": "Ñuñoa"
   },
   "a2a7b20f890f4450": {
     "gastos_comunes_clp": 80000,
@@ -75874,7 +75913,11 @@
     "corredor": true
   },
   "51d4301744949404": {
-    "cp_revisado": true
+    "cp_revisado": true,
+    "cp_v2": true,
+    "direccion_ficha": "Guillermo Mann 1401, Santiago",
+    "comuna_ficha": "Santiago",
+    "gastos_comunes_clp": 90000
   },
   "adad32791846cfe8": {
     "cp_revisado": true
@@ -76135,7 +76178,11 @@
     "corredor": true
   },
   "5f04bbd5de283f89": {
-    "cp_revisado": true
+    "cp_revisado": true,
+    "cp_v2": true,
+    "direccion_ficha": "Arturo Pratt 399, Santiago",
+    "comuna_ficha": "Santiago",
+    "gastos_comunes_clp": 139998
   },
   "5b98a03187973497": {
     "cp_revisado": true,
@@ -76427,7 +76474,10 @@
   },
   "50863d54e02e55c0": {
     "cp_revisado": true,
-    "gastos_comunes_clp": 115000
+    "gastos_comunes_clp": 115000,
+    "cp_v2": true,
+    "direccion_ficha": "José Manuel Infante 919, Providencia",
+    "comuna_ficha": "Providencia"
   },
   "1d1353b4be3aea3b": {
     "cp_revisado": true
@@ -83729,13 +83779,23 @@
     "corredor": true
   },
   "9bb1f17fd1e97a75": {
-    "cp_revisado": true
+    "cp_revisado": true,
+    "cp_v2": true,
+    "direccion_ficha": "Manuel Rodriguez sur 677, Santiago",
+    "comuna_ficha": "Santiago",
+    "gastos_comunes_clp": 85000
   },
   "d0ee5b0dccf0efca": {
-    "cp_revisado": true
+    "cp_revisado": true,
+    "cp_v2": true,
+    "direccion_ficha": "Marín 80, Santiago",
+    "comuna_ficha": "Santiago",
+    "gastos_comunes_clp": 100000
   },
   "cb2e7a576af2b609": {
-    "cp_revisado": true
+    "cp_revisado": true,
+    "cp_v2": true,
+    "gastos_comunes_clp": 75000
   },
   "a1949cc4e2a3bcb9": {
     "cp_revisado": true,
@@ -85892,15 +85952,24 @@
   },
   "f734cb0ea123e062": {
     "cp_revisado": true,
-    "gastos_comunes_clp": 90000
+    "gastos_comunes_clp": 90000,
+    "cp_v2": true,
+    "direccion_ficha": "Santa Victoria 366, Santiago",
+    "comuna_ficha": "Santiago"
   },
   "3d368a1194ce2936": {
     "cp_revisado": true,
-    "gastos_comunes_clp": 130000
+    "gastos_comunes_clp": 130000,
+    "cp_v2": true,
+    "direccion_ficha": "Santa Victoria 562, Santiago",
+    "comuna_ficha": "Santiago"
   },
   "e058549fe55de164": {
     "cp_revisado": true,
-    "gastos_comunes_clp": 127000
+    "gastos_comunes_clp": 127000,
+    "cp_v2": true,
+    "direccion_ficha": "Lord Cochrane 298, Santiago",
+    "comuna_ficha": "Santiago"
   },
   "7cc80527bbe60854": {
     "cp_revisado": true
@@ -86234,7 +86303,10 @@
     "gastos_comunes_clp": 78000
   },
   "e30bbc8486cfc116": {
-    "cp_revisado": true
+    "cp_revisado": true,
+    "cp_v2": true,
+    "direccion_ficha": "Riquelme 333, Santiago",
+    "comuna_ficha": "Santiago"
   },
   "d58286a8cc3783f4": {
     "cp_revisado": true,
@@ -86519,7 +86591,11 @@
     "corredor": true
   },
   "f329cf57f8bc39a2": {
-    "cp_revisado": true
+    "cp_revisado": true,
+    "cp_v2": true,
+    "direccion_ficha": "San Pablo 1391, Santiago",
+    "comuna_ficha": "Santiago",
+    "gastos_comunes_clp": 105000
   },
   "88e515b0ccf1e43a": {
     "gastos_comunes_clp": 80000,
@@ -87198,7 +87274,11 @@
     "corredor": true
   },
   "34707ee5fa1b3828": {
-    "cp_revisado": true
+    "cp_revisado": true,
+    "cp_v2": true,
+    "direccion_ficha": "Avenida Presidente Balmaceda 2914, Santiago",
+    "comuna_ficha": "Santiago",
+    "gastos_comunes_clp": 90000
   },
   "9d4b30f06484f000": {
     "cp_revisado": true,
@@ -87361,10 +87441,18 @@
     "corredor": true
   },
   "ac7e65fe51892431": {
-    "cp_revisado": true
+    "cp_revisado": true,
+    "cp_v2": true,
+    "direccion_ficha": "Mosqueto 429, Santiago",
+    "comuna_ficha": "Santiago",
+    "gastos_comunes_clp": 170000
   },
   "15233e893df38976": {
-    "cp_revisado": true
+    "cp_revisado": true,
+    "cp_v2": true,
+    "direccion_ficha": "General Jofré 375, Santiago",
+    "comuna_ficha": "Santiago",
+    "gastos_comunes_clp": 130000
   },
   "aca20fe4b49bbb47": {
     "cp_revisado": true,
@@ -88164,10 +88252,16 @@
     "corredor": true
   },
   "137e1a997f80e987": {
-    "cp_revisado": true
+    "cp_revisado": true,
+    "cp_v2": true,
+    "gastos_comunes_clp": 150000
   },
   "85e8b8a8f4ee3939": {
-    "cp_revisado": true
+    "cp_revisado": true,
+    "cp_v2": true,
+    "direccion_ficha": "Emilia Téllez 4900, Ñuñoa",
+    "comuna_ficha": "Ñuñoa",
+    "gastos_comunes_clp": 65000
   },
   "885ffd2d7185abcf": {
     "cp_revisado": true,
@@ -88310,14 +88404,21 @@
   },
   "2e2af5615086f315": {
     "cp_revisado": true,
-    "gastos_comunes_clp": 175000
+    "gastos_comunes_clp": 175000,
+    "cp_v2": true
   },
   "7311048825638627": {
     "cp_revisado": true,
-    "gastos_comunes_clp": 94000
+    "gastos_comunes_clp": 94000,
+    "cp_v2": true,
+    "direccion_ficha": "Franklin 160, Santiago, Santiago",
+    "comuna_ficha": "Santiago"
   },
   "780145144684090f": {
-    "cp_revisado": true
+    "cp_revisado": true,
+    "cp_v2": true,
+    "direccion_ficha": "Avenida Vicuña Mackenna 1796, Ñuñoa",
+    "comuna_ficha": "Ñuñoa"
   },
   "5b84d9ee8a9080b0": {
     "cp_revisado": true,
@@ -88798,31 +88899,77 @@
     "corredor": true
   },
   "fdf7e440459e75b9": {
-    "cp_revisado": true
+    "cp_revisado": true,
+    "cp_v2": true,
+    "gastos_comunes_clp": 120000
   },
   "8974300560f63ad4": {
     "cp_revisado": true,
-    "gastos_comunes_clp": 115000
+    "gastos_comunes_clp": 115000,
+    "cp_v2": true,
+    "direccion_ficha": "Avenida Santa Rosa 634, Santiago",
+    "comuna_ficha": "Santiago"
   },
   "f2d19964e7892720": {
     "cp_revisado": true,
-    "gastos_comunes_clp": 120000
+    "gastos_comunes_clp": 120000,
+    "cp_v2": true,
+    "direccion_ficha": "San Eugenio 1209, Ñuñoa, Ñuñoa",
+    "comuna_ficha": "Ñuñoa"
   },
   "fc6912e55cd079f1": {
-    "cp_revisado": true
+    "cp_revisado": true,
+    "cp_v2": true,
+    "direccion_ficha": "Avenida José Pedro Alessandri, 61, Ñuñoa",
+    "comuna_ficha": "Ñuñoa"
   },
   "6d9a142588e364f8": {
-    "cp_revisado": true
+    "cp_revisado": true,
+    "cp_v2": true,
+    "direccion_ficha": "Las talaveras 45, Ñuñoa",
+    "comuna_ficha": "Ñuñoa",
+    "gastos_comunes_clp": 80000
   },
   "73e413f781700bb3": {
     "cp_revisado": true,
     "gastos_comunes_clp": 150000,
-    "piso": 2
+    "piso": 2,
+    "cp_v2": true,
+    "direccion_ficha": "Avenida Manuel Montt 2587, Ñuñoa",
+    "comuna_ficha": "Ñuñoa"
   },
   "35c44f0a201abe88": {
-    "cp_revisado": true
+    "cp_revisado": true,
+    "cp_v2": true,
+    "direccion_ficha": "Mujica 99, Barrio Italia, Ñuñoa, Ñuñoa",
+    "comuna_ficha": "Ñuñoa",
+    "gastos_comunes_clp": 140000
   },
   "97f07f334ddfe6b4": {
     "cp_revisado": true
+  },
+  "4a73c8ba461e0678": {
+    "cp_revisado": true,
+    "cp_v2": true,
+    "direccion_ficha": "Luminosidad y Estilo en Cada Rincón (193778), Ñuñoa",
+    "comuna_ficha": "Ñuñoa",
+    "gastos_comunes_clp": 120000
+  },
+  "fa35b05b0b8601a4": {
+    "cp_revisado": true,
+    "cp_v2": true,
+    "gastos_comunes_clp": 78000
+  },
+  "989bffee9fa774a5": {
+    "cp_revisado": true,
+    "cp_v2": true,
+    "direccion_ficha": "Comodidad y Estilo en Excelente Ubicación (193735), Ñuñoa",
+    "comuna_ficha": "Ñuñoa",
+    "gastos_comunes_clp": 110000
+  },
+  "aee8b491b529dd75": {
+    "cp_revisado": true,
+    "cp_v2": true,
+    "gastos_comunes_clp": 110000
   }
 }

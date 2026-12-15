@@ -11,6 +11,7 @@ from __future__ import annotations
 
 import re
 import time
+import unicodedata
 
 from bs4 import BeautifulSoup
 
@@ -23,6 +24,19 @@ HOME = "https://chilepropiedades.cl"
 
 # slugs de comuna en la URL de Chilepropiedades
 COMUNA_SLUG = {"providencia": "providencia", "santiago": "santiago", "nunoa": "nunoa"}
+COMUNA_NOMBRE = {"providencia": "Providencia", "santiago": "Santiago", "nunoa": "Ñuñoa"}
+# nombre normalizado (sin tildes, minúsculas) -> nombre oficial
+COMUNAS_CONOCIDAS = {
+    "providencia": "Providencia", "santiago": "Santiago", "santiago centro": "Santiago",
+    "nunoa": "Ñuñoa", "las condes": "Las Condes", "recoleta": "Recoleta",
+    "independencia": "Independencia", "estacion central": "Estación Central",
+    "san miguel": "San Miguel", "macul": "Macul", "la reina": "La Reina",
+}
+
+
+def _norm(s: str) -> str:
+    s = unicodedata.normalize("NFKD", s or "").encode("ascii", "ignore").decode()
+    return s.lower().strip()
 
 
 def _txt(el):
@@ -59,12 +73,15 @@ def _parse_card(c, comuna: str) -> Listing | None:
     # el título viene como "Comuna, Calle 123" -> lo reordenamos a "Calle 123, Comuna"
     # para que la calle quede primera (así geocodifica bien, no al centro de comuna)
     raw = _txt(c.select_one(".publication-title-list"))
-    comuna_txt = comuna.title()
+    comuna_txt = COMUNA_NOMBRE.get(comuna, comuna.title())
     direccion = raw
     if "," in raw:
         primero, resto = raw.split(",", 1)
-        comuna_txt = primero.strip()
-        direccion = f"{resto.strip()}, {comuna_txt}"
+        direccion = f"{resto.strip()}, {primero.strip()}"
+        # Muchos avisos no traen "Comuna, Calle" sino un título libre
+        # ("Metro Pedro de Valdivia, Padre Mariano 1D"): solo se toma la primera
+        # parte como comuna si de verdad es una comuna; si no, queda la buscada.
+        comuna_txt = COMUNAS_CONOCIDAS.get(_norm(primero), comuna_txt)
 
     img_el = c.select_one("img")
     imagen = ""

@@ -353,6 +353,9 @@ def escribir_salidas(listings: list[dict], temporal: dict | None = None):
     }
     if temporal:
         meta.update(temporal)
+    # datos fijos que el visor de cada proyecto dibuja (Mi Depto: trazados de la
+    # zona ideal, el aviso de ejemplo y las Torres San Borja)
+    meta.update(getattr(config, "META_EXTRA", {}) or {})
     with open(config.VIEWER_DATA_JS, "w", encoding="utf-8") as f:
         f.write("// Generado automáticamente por consolidate.py — no editar a mano.\n")
         f.write("window.META = " + json.dumps(meta, ensure_ascii=False) + ";\n")
@@ -428,6 +431,22 @@ def _rescatar_pi_parcial(listings: list[dict]) -> list[dict]:
     return deduplicar(listings + rescatados)
 
 
+def _direccion_de_ficha(listings: list[dict]) -> None:
+    """Si la ficha de detalle trae una dirección mejor que el listado (hoy solo
+    Chilepropiedades, vía mi_depto/enrich_cp.py), se usa esa para geocodificar.
+    Las coordenadas viejas se borran para que se recalculen con la nueva."""
+    detalle = _cargar_detalle()
+    for l in listings:
+        d = detalle.get(l.get("id", ""), {})
+        nueva = d.get("direccion_ficha")
+        if nueva and nueva != l.get("direccion"):
+            l["direccion"] = nueva
+            if d.get("comuna_ficha"):
+                l["comuna"] = d["comuna_ficha"]
+            for k in ("lat", "lng", "ubicacion_aprox"):
+                l.pop(k, None)
+
+
 def consolidar(geo: bool = True, snapshot: bool = True):
     print("\n=== Consolidando fuentes ===")
     listings = cargar_raw()
@@ -438,6 +457,7 @@ def consolidar(geo: bool = True, snapshot: bool = True):
     if _fuente_colapsada(listings):
         return []
     listings = _rescatar_pi_parcial(listings)
+    _direccion_de_ficha(listings)
     if geo:
         listings = geocode.geocodificar(listings)
     listings = enriquecer(listings)
