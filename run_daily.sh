@@ -31,8 +31,11 @@ git pull --ff-only origin master >> "$LOG" 2>&1 || \
 #     cache, así solo enriquece lo nuevo. Quita --enrich si prefieres más rápido.)
 python3 run_all.py --enrich >> "$LOG" 2>&1
 
-# 1b) Visor ÁREA GRIS (variante 1 persona / ≤$350k): mismo pipeline, otro config.
-python3 area_gris/run_all.py --enrich >> "$LOG" 2>&1
+# 1b) Visor ÁREA GRIS — PAUSADO
+# (16-12-2026) Área Gris ya encontró departamento: se dejó de actualizar.
+#             Para volver a correrlo, quita el «#» de la línea de abajo.
+#     Visor ÁREA GRIS (variante 1 persona / ≤$350k): mismo pipeline, otro config.
+#python3 area_gris/run_all.py --enrich >> "$LOG" 2>&1
 
 # 1b') MI DEPTO (≤ $700.000 con GC · ideal Lastarria).
 #      --desde-raiz reutiliza lo que el visor principal acaba de scrapear.
