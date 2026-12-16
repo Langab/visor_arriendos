@@ -106,6 +106,17 @@ ZONA_IDEAL = {
         (-33.44088, -70.63175), (-33.44202, -70.63179), (-33.44316, -70.63143),
         (-33.44430, -70.63110),
     ],
+    # (16-12-2026) «ese sector que va desde Lastarria hacia Baquedano»: el borde
+    # del Parque Forestal, de Metro Bellas Artes a Plaza Baquedano (Nominatim).
+    "Parque Forestal": [
+        (-33.43641, -70.64424), (-33.43560, -70.64150), (-33.43590, -70.63900),
+        (-33.43630, -70.63650), (-33.43669, -70.63412),
+    ],
+    # (16-12-2026) «lo mismo por Salvador y cerca de la Clínica Santa María,
+    # hay casas atrás»: Población León XIII → clínica → Metro Salvador.
+    "Salvador / C. Santa María": [
+        (-33.43157, -70.63005), (-33.43261, -70.62868), (-33.43446, -70.62600),
+    ],
 }
 # (hasta 07-12 también era zona ideal; queda de referencia)
 DIAGONAL_PARAGUAY = {
@@ -170,6 +181,8 @@ MAX_PAGINAS_POR_BARRIO = 8
 
 BARRIOS_PI = [
     ("barrio-lastarria-santiago-santiago-metropolitana", "santiago"),
+    ("plaza-italia-providencia-santiago-metropolitana", "providencia"),
+    ("bellavista-providencia-santiago-metropolitana", "providencia"),
     ("santa-isabel-santiago-santiago-metropolitana", "santiago"),
     ("barrio-italia-providencia-santiago-metropolitana", "providencia"),
     ("pedro-de-valdivia-providencia-santiago-metropolitana", "providencia"),
@@ -234,7 +247,8 @@ def _dist_m(lat1, lng1, lat2, lng2) -> float:
 
 def AJUSTAR_LISTING(l: dict) -> None:
     """Match: 2+ dormitorios y 1+ baño, ≤ $700.000 total y a ≤ 600 m de
-    calle Lastarria o del Parque Bustamante. Plan B: lo mismo en otro barrio de siempre.
+    calle Lastarria, el Parque Forestal, el Parque Bustamante o Salvador /
+    Clínica Santa María (depto o casa). Plan B: lo mismo en otro barrio de siempre.
 
     «Como el ejemplo» (Padre Luis de Valdivia 346: 1D, 1B, 35 m², $500.000
     + GC $75.000): match a ≤ 400 m de ese edificio."""

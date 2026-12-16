@@ -158,6 +158,13 @@ def main():
     if not args.solo_consolidar:
         if not (args.desde_raiz and copiar_raw_de_la_raiz()):
             correr_scrapers()
+        # casas en la zona (los scrapers del visor principal piden solo deptos)
+        try:
+            import buscar_casas
+            buscar_casas.main()
+        except Exception:
+            print("⚠ buscar_casas falló (sigo sin casas nuevas):")
+            traceback.print_exc()
     # avisos de PI que hoy no salieron: ¿siguen publicados? (si PI bloqueó)
     try:
         import verificar_vigentes

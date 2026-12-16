@@ -115,7 +115,8 @@ def _url_paginada(seccion: str, desde: int) -> str:
     de barrio). PI pagina con el sufijo _Desde_<n> (49 por página).
     """
     precio = f"_PriceRange_0CLP-{config.PRECIO_MAX_SCRAPE_CLP}CLP"
-    base_path = f"{BASE_URL}/arriendo/departamento/{seccion}/{precio}"
+    tipo = os.environ.get("PI_TIPO", "departamento")   # mi_depto/buscar_casas.py usa "casa"
+    base_path = f"{BASE_URL}/arriendo/{tipo}/{seccion}/{precio}"
     if desde > 1:
         base_path += f"_Desde_{desde}"
     return base_path

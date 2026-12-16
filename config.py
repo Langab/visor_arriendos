@@ -72,6 +72,9 @@ MAX_PAGINAS_POR_BARRIO = 8    # páginas por barrio objetivo (cobertura fina)
 # buscar por barrio garantiza cubrir TODA tu zona. (slug, comuna)
 BARRIOS_PI = [
     ("barrio-lastarria-santiago-santiago-metropolitana", "santiago"),
+    # (16-12-2026) Lastarria → Baquedano y Salvador / Clínica Santa María
+    ("plaza-italia-providencia-santiago-metropolitana", "providencia"),
+    ("bellavista-providencia-santiago-metropolitana", "providencia"),
     ("santa-isabel-santiago-santiago-metropolitana", "santiago"),
     ("barrio-italia-providencia-santiago-metropolitana", "providencia"),
     ("pedro-de-valdivia-providencia-santiago-metropolitana", "providencia"),

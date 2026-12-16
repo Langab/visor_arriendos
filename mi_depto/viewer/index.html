@@ -3,8 +3,8 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
-  <title>Mi depto · Lastarria y P. Bustamante</title>
-  <meta name="description" content="Departamentos de 2 dormitorios o más en Lastarria y Parque Bustamante: hasta $700.000 con gastos comunes, actualizado todos los días." />
+  <title>Mi depto · Lastarria, Bustamante y Salvador</title>
+  <meta name="description" content="Departamentos y casas de 2 dormitorios o más entre Lastarria, Baquedano, Parque Bustamante y Salvador: hasta $700.000 con gastos comunes, actualizado todos los días." />
   <meta name="theme-color" content="#ebe7e3" />
   <meta name="referrer" content="strict-origin-when-cross-origin" />
   <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect x='4' y='4' width='56' height='56' rx='14' fill='%233a2b25'/%3E%3Crect x='20' y='18' width='24' height='28' rx='6' fill='%23c9a89a'/%3E%3C/svg%3E" />
@@ -13,11 +13,11 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="style.css?v=9" />
+  <link rel="stylesheet" href="style.css?v=10" />
   <script defer src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"
           integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo=" crossorigin="anonymous"></script>
   <script defer src="data.js"></script>
-  <script defer src="app.js?v=9"></script>
+  <script defer src="app.js?v=10"></script>
 </head>
 <body data-modo="mio">
   <svg class="sprite" aria-hidden="true" focusable="false">
@@ -44,7 +44,7 @@
       <div class="logo" aria-hidden="true"></div>
       <div>
         <h1>MI DEPTO</h1>
-        <p class="sub">2+ piezas y 1+ baño · hasta $700.000 con GC · ideal Lastarria o P. Bustamante</p>
+        <p class="sub">2+ piezas y 1+ baño · hasta $700.000 con GC · ideal Lastarria→Baquedano, P. Bustamante o Salvador</p>
       </div>
     </div>
     <div class="stats" id="stats" aria-label="Resumen"></div>
@@ -80,7 +80,7 @@
             <span class="match-emoji" aria-hidden="true"></span>
             <span class="match-txt">
               <b>Match</b>
-              <small>2+ dormitorios y 1+ baño · hasta $700.000 total · a 600 m o menos de calle Lastarria o del Parque Bustamante</small>
+              <small>2+ dormitorios y 1+ baño · hasta $700.000 total · a 600 m o menos de Lastarria, el Parque Forestal, el Parque Bustamante o Salvador / Clínica Santa María</small>
             </span>
             <span class="match-count" id="match-count">0</span>
           </button>
@@ -169,9 +169,9 @@
         <p class="grupo-titulo">Ubicación</p>
         <div class="grupo-filtros">
           <label class="field">
-            <span>Distancia máx. a Lastarria o P. Bustamante: <strong class="val" id="f-zona-val"></strong></span>
+            <span>Distancia máx. a la zona ideal: <strong class="val" id="f-zona-val"></strong></span>
             <input type="range" id="f-zona" min="100" max="3000" step="100" value="3000" />
-            <small class="hint">En línea recta a calle Lastarria o al eje del Parque Bustamante (lo más cercano). 600 m ≈ 5 cuadras.</small>
+            <small class="hint">En línea recta al trazado más cercano: calle Lastarria, Parque Forestal, Parque Bustamante o Salvador / Clínica Santa María. 600 m ≈ 5 cuadras.</small>
           </label>
           <div class="switches">
             <label class="switch"><input type="checkbox" id="f-sector" /><span>Solo en el sector (barrio objetivo o a 1,2 km o menos)</span></label>
@@ -209,7 +209,7 @@
             <option value="relevancia" selected>Lo que más calza</option>
             <option value="ejemplo">Parecidos al ejemplo primero</option>
             <option value="precio-asc">Total: menor a mayor</option>
-            <option value="zona-asc">Más cerca de Lastarria o P. Bustamante</option>
+            <option value="zona-asc">Más cerca de la zona ideal</option>
             <option value="nuevas">Nuevas primero</option>
             <option value="oferta-asc">Más baratas que sus similares</option>
             <option value="metro-asc">Más cerca del metro</option>
@@ -268,6 +268,10 @@
             600 m o menos es match. Diagonal Paraguay pasó al plan B.</li>
           <li><b>«Agrega al match Parque Bustamante»</b> (15-12) → también es match lo que queda a 600 m o menos
             del eje del Parque Bustamante.</li>
+          <li><b>«Ese sector que va desde Lastarria hacia Baquedano… lo mismo por Salvador y cerca de la Clínica
+            Santa María, hay casas atrás»</b> (16-12) → se suman el borde del Parque Forestal (Bellas Artes → Plaza
+            Baquedano) y Salvador / Clínica Santa María (Población León XIII → Metro Salvador). Además se buscan
+            <b>casas</b>, no solo departamentos, en esos barrios.</li>
           <li><b>Los mismos barrios de los otros visores</b> → todo lo demás dentro del tope y en esos barrios
             (Diagonal Paraguay, Bellas Artes, Santa Isabel, Portugal, Barrio Italia, Salvador, Manuel Montt, Pedro de
             Valdivia, Los Leones) es «Plan B».</li>
@@ -295,7 +299,8 @@
         <h3>1 · La zona ideal</h3>
         <p class="met">Del mapa de OpenStreetMap se sacaron dos trazados: la <b>calle Lastarria</b>, desde la Alameda
           (Metro U. Católica) hasta el Parque Forestal, y el eje del <b>Parque Bustamante</b>, desde el Metro
-          Baquedano hasta Rancagua. Se usa el más cercano. Para cada departamento se calcula la distancia en línea recta:</p>
+          Baquedano hasta Rancagua. Desde el 16-12 también el borde del <b>Parque Forestal</b> (Bellas Artes → Plaza
+          Baquedano) y <b>Salvador / Clínica Santa María</b> (Población León XIII → Metro Salvador). Se usa el más cercano. Para cada departamento se calcula la distancia en línea recta:</p>
         <ul class="met">
           <li><b>hasta 600 m</b>: en la zona (etiqueta oscura) · <b>hasta 1,2 km</b>: cerca (unos 15 minutos a pie).</li>
           <li>En el mapa, las líneas punteadas son la calle y el parque, y el círculo marca 400 m alrededor del ejemplo.</li>
@@ -304,7 +309,7 @@
       </div>
       <div class="metric-card">
         <h3>2 · El match y el semáforo</h3>
-        <div class="met-formula">2+ dormitorios · 1+ baño · total ≤ $700.000 · a ≤ 600 m de calle Lastarria o del Parque Bustamante</div>
+        <div class="met-formula">2+ dormitorios · 1+ baño · total ≤ $700.000 · a ≤ 600 m de Lastarria, P. Forestal, P. Bustamante o Salvador</div>
         <p class="met"><b>Plan B</b> = lo mismo en otro de los barrios de siempre (o a ≤ 1,2 km).
           <b>Calza</b> = dentro del tope pero lejos · <b>parcial</b> = dentro del tope con menos de 2 dormitorios ·
           <b>fuera</b> = se pasa del tope.</p>

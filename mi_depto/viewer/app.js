@@ -54,7 +54,8 @@
   // Lo que cambia entre "solo" y "con roomie"
   // ===================================================================
   const ZONA_CORTA = { "Av. Portugal": "Av. Portugal", "Parque Bustamante": "P. Bustamante",
-    "Lastarria": "Lastarria", "Diagonal Paraguay": "Diag. Paraguay" };
+    "Lastarria": "Lastarria", "Diagonal Paraguay": "Diag. Paraguay",
+    "Parque Forestal": "P. Forestal", "Salvador / C. Santa María": "Salvador" };
 
   const SOLO = {
     ls: "areagris_",
@@ -190,7 +191,7 @@
     serieDorm: "Con 3+ dormitorios",
     vacio: "Prueba con el plan B (2 dormitorios), sube el total máximo o quita algún filtro.",
   };
-  // Mi depto: 2+ piezas y 1+ baño · tope $700.000 total · ideal Lastarria o P. Bustamante (15-12-2026)
+  // Mi depto: 2+ piezas y 1+ baño · tope $700.000 total · ideal Lastarria→Baquedano, P. Bustamante o Salvador (16-12-2026)
   const MIO = {
     ls: "midepto_",
     match: "match",
@@ -229,13 +230,13 @@
         [a.length, `≤ ${clp(this.presupuesto)} total`],
         [b.length, "y con 2+ dormitorios y 1+ baño"],
         [c.length, "y en los barrios de siempre"],
-        [d.length, "y a ≤ 600 m de Lastarria o P. Bustamante = match", "hl"],
+        [d.length, "y a ≤ 600 m de la zona ideal = match", "hl"],
       ];
     },
     kpis(L) {
       const m = L.filter((x) => x.match_perfecto);
       return [
-        [m.length, "Match (Lastarria o P. Bustamante)", "hl"],
+        [m.length, "Match (zona ideal)", "hl"],
         [L.filter((x) => x.plan_b).length, "Plan B (otros barrios de siempre)"],
         [m.filter((x) => x.zona_dist_m <= 300).length, "Match a ≤ 300 m"],
         [m.filter((x) => x.parecido_ejemplo).length, "Como el ejemplo (a ≤ 400 m de él)"],
@@ -253,7 +254,7 @@
         ["600 m–1,2 km", conZona.filter((x) => x.zona_dist_m > 600 && x.zona_dist_m <= 1200).length],
         ["> 1,2 km", conZona.filter((x) => x.zona_dist_m > 1200).length],
       ];
-      return [barras("Distancia a Lastarria o P. Bustamante (2D+, ≤ $700.000)", porZona)];
+      return [barras("Distancia a la zona ideal (2D+, ≤ $700.000)", porZona)];
     },
     serieDorm: "Con 2+ dormitorios",
     vacio: "Prueba con el plan B (otros barrios), sube el total máximo o quita algún filtro.",

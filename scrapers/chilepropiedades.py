@@ -9,6 +9,7 @@ Uso:  python scrapers/chilepropiedades.py
 """
 from __future__ import annotations
 
+import os
 import re
 import time
 import unicodedata
@@ -106,7 +107,8 @@ def scrape() -> list[Listing]:
         slug = COMUNA_SLUG.get(comuna, comuna)
         log(f"\n› Chilepropiedades — {slug}")
         for pagina in range(0, config.MAX_PAGINAS_POR_COMUNA):
-            url = f"{HOME}/propiedades/arriendo-mensual/departamento/{slug}/{pagina}"
+            tipo = os.environ.get("CP_TIPO", "departamento")   # buscar_casas.py usa "casa"
+            url = f"{HOME}/propiedades/arriendo-mensual/{tipo}/{slug}/{pagina}"
             r = get(url)
             if not r:
                 break
