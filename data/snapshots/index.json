@@ -1284,15 +1284,15 @@
     "subieron_precio": 9
   },
   {
-    "fecha": "2026-12-16_1107",
-    "total": 1437,
-    "match_perfecto": 20,
-    "dentro_presupuesto": 1135,
-    "tres_dorms": 69,
+    "fecha": "2026-12-16_1423",
+    "total": 1436,
+    "match_perfecto": 21,
+    "dentro_presupuesto": 1136,
+    "tres_dorms": 70,
     "en_barrio": 850,
-    "precio_mediano": 615000,
-    "nuevos": 89,
-    "bajaron_precio": 14,
+    "precio_mediano": 616000,
+    "nuevos": 102,
+    "bajaron_precio": 21,
     "subieron_precio": 14
   }
 ]
