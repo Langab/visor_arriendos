@@ -11,6 +11,7 @@ el resto y AJUSTAR_LISTING las evalúa igual (2D+, 1B+, ≤ $700.000, zona).
 from __future__ import annotations
 
 import os
+import re
 import sys
 
 import config
@@ -52,6 +53,13 @@ def main():
         print("\n=== Casas: Chilepropiedades ===")
         try:
             cp = chilepropiedades.scrape()
+            # la búsqueda por comuna de Chilepropiedades cuela casas de otras
+            # comunas («Canadá 9399, La Florida»): solo las que dicen la comuna
+            cp = [c for c in cp if re.search(r"providencia|santiago",
+                  f"{c.direccion or ''} {c.titulo or ''}", re.I)
+                  and not re.search(r"la florida|maip[uú]|puente alto|la reina|las condes|"
+                                    r"[ñn]u[ñn]oa|macul|pe[ñn]alol[eé]n|vitacura|san miguel",
+                                    c.direccion or "", re.I)]
             if cp:
                 base.guardar("chilepropiedades_casas", cp)
         except Exception as e:
