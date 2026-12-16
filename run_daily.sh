@@ -26,10 +26,22 @@ echo "========== $(date '+%Y-%m-%d %H:%M:%S') ==========" >> "$LOG"
 git pull --ff-only origin master >> "$LOG" 2>&1 || \
     echo "(pull falló o hay divergencia: sigo con lo local)" >> "$LOG"
 
+# 0b) Modo reintento (run_daily.sh --reintento, en la tarde): solo si en la
+#     mañana PI vino incompleto. Vuelve a recorrer PI, suma lo nuevo a lo de la
+#     mañana y reconsolida (la foto del día se reemplaza, no se duplica).
+if [ "${1:-}" = "--reintento" ]; then
+    echo "--- reintento de la tarde ---" >> "$LOG"
+    if ! python3 reintento_pi.py >> "$LOG" 2>&1; then
+        echo "Fin (sin reintento): $(date '+%H:%M:%S')" >> "$LOG"
+        exit 0
+    fi
+    python3 run_all.py --solo-consolidar --enrich >> "$LOG" 2>&1
+else
 # 1) Pipeline: PI + Chilepropiedades + Yapo, consolida y saca la foto del día.
 #    (--enrich agrega gastos comunes/antigüedad reales a los avisos nuevos; usa
 #     cache, así solo enriquece lo nuevo. Quita --enrich si prefieres más rápido.)
 python3 run_all.py --enrich >> "$LOG" 2>&1
+fi
 
 # 1b) Visor ÁREA GRIS — PAUSADO
 # (16-12-2026) Área Gris ya encontró departamento: se dejó de actualizar.

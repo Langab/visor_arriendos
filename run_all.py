@@ -62,6 +62,13 @@ def main():
     t0 = time.time()
     if not args.solo_consolidar:
         correr_scrapers()
+    # avisos de PI que hoy no salieron: ¿siguen publicados? (si PI bloqueó)
+    try:
+        import verificar_vigentes
+        verificar_vigentes.main()
+    except Exception:
+        print("⚠ verificar_vigentes falló (sigo sin él):")
+        traceback.print_exc()
     # Primera consolidación (necesaria para que enrich_pi elija los relevantes).
     # Sin snapshot: la foto del día se saca en la consolidación final ya enriquecida.
     consolidate.consolidar(geo=not args.sin_geo, snapshot=not args.enrich)

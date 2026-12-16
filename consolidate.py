@@ -389,7 +389,25 @@ def _fuente_colapsada(listings: list[dict]) -> bool:
 # descartar el día (eso lo ataja _fuente_colapsada). Sin esto, los avisos que
 # quedaron en las páginas bloqueadas "desaparecen" aunque sigan publicados.
 RESCATE_UMBRAL = 0.9      # PI trae < 90% de lo de ayer → rescatar
-RESCATE_MAX_DIAS = 4      # un aviso no visto en 4 días se da por desaparecido
+RESCATE_MAX_DIAS = 3      # un aviso no visto en 3 días se da por desaparecido (4 hasta el 16-12)
+
+
+def _guardar_estado_pi(listings: list[dict]) -> None:
+    """Anota cuántos avisos trajo PI hoy vs el master anterior. run_daily.sh
+    --reintento lo lee en la tarde para decidir si vale la pena reintentar."""
+    try:
+        prev = json.load(open(config.MASTER_JSON, encoding="utf-8")) \
+            if os.path.exists(config.MASTER_JSON) else []
+    except Exception:
+        prev = []
+    # el master anterior puede traer arrastrados: se comparan solo los vistos
+    prev_pi = sum(1 for l in prev if l.get("fuente") == "portalinmobiliario"
+                  and not l.get("arrastrado"))
+    ahora_pi = sum(1 for l in listings if l.get("fuente") == "portalinmobiliario")
+    estado = {"fecha": datetime.now().date().isoformat(), "pi_hoy": ahora_pi,
+              "pi_antes": prev_pi,
+              "parcial": bool(prev_pi >= 50 and ahora_pi < prev_pi * RESCATE_UMBRAL)}
+    json.dump(estado, open(os.path.join(config.DATA_DIR, "estado_pi.json"), "w"), indent=1)
 
 
 def _rescatar_pi_parcial(listings: list[dict]) -> list[dict]:
@@ -412,9 +430,19 @@ def _rescatar_pi_parcial(listings: list[dict]) -> list[dict]:
     if len(prev_pi) < 50 or ahora_pi >= len(prev_pi) * RESCATE_UMBRAL:
         return listings
     ids = {l.get("id") for l in listings}
+    # verificar_vigentes.py revisó la ficha: si dice finalizada/pausada, se va ya
+    try:
+        import verificar_vigentes
+        vig = verificar_vigentes.cargar_vigencia()
+    except Exception:
+        vig = {}
     rescatados = []
+    se_fueron = 0
     for l in prev_pi:
         if l.get("id") in ids:
+            continue
+        if vig.get(l.get("id"), {}).get("estado") == "finalizada":
+            se_fueron += 1
             continue
         visto = l.get("visto_ult") or (l.get("extraido_en") or "")[:10]
         try:
@@ -428,6 +456,8 @@ def _rescatar_pi_parcial(listings: list[dict]) -> list[dict]:
     print(f"⚠ Portal Inmobiliario trajo {ahora_pi} avisos (ayer {len(prev_pi)}): bloqueo parcial.")
     print(f"  Conservo {len(rescatados)} avisos de PI vistos hace ≤ {RESCATE_MAX_DIAS} días "
           f"que hoy no aparecieron (marcados «arrastrado»).")
+    if se_fueron:
+        print(f"  {se_fueron} no se conservan: su ficha dice publicación finalizada o pausada.")
     return deduplicar(listings + rescatados)
 
 
@@ -454,6 +484,7 @@ def consolidar(geo: bool = True, snapshot: bool = True):
     listings = filtrar_invalidos(listings)
     listings = deduplicar(listings)
     print(f"Tras deduplicar: {len(listings)}")
+    _guardar_estado_pi(listings)
     if _fuente_colapsada(listings):
         return []
     listings = _rescatar_pi_parcial(listings)

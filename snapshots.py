@@ -102,6 +102,16 @@ def procesar(listings: list[dict]) -> dict:
     actualiza el índice. Devuelve un resumen temporal para el META del visor.
     """
     os.makedirs(SNAP_DIR, exist_ok=True)
+    # (16-12-2026) Una foto por día: si hoy ya hubo una (p. ej. el reintento de
+    # la tarde), se reemplaza y la comparación sigue siendo contra el día
+    # anterior, así «nuevos» y los cambios de precio no se pierden.
+    hoy = time.strftime("%Y-%m-%d")
+    for p in glob.glob(os.path.join(SNAP_DIR, f"{hoy}_*.json")):
+        os.remove(p)
+    _indice = _cargar_indice()
+    if any(e.get("fecha", "").startswith(hoy) for e in _indice):
+        json.dump([e for e in _indice if not e.get("fecha", "").startswith(hoy)],
+                  open(INDICE, "w", encoding="utf-8"), ensure_ascii=False, indent=2)
     fecha_prev, prev = _ultima_foto()
     ahora = time.strftime("%Y-%m-%d_%H%M")
 

@@ -158,6 +158,13 @@ def main():
     if not args.solo_consolidar:
         if not (args.desde_raiz and copiar_raw_de_la_raiz()):
             correr_scrapers()
+    # avisos de PI que hoy no salieron: ¿siguen publicados? (si PI bloqueó)
+    try:
+        import verificar_vigentes
+        verificar_vigentes.main()
+    except Exception:
+        print("⚠ verificar_vigentes falló (sigo sin él):")
+        traceback.print_exc()
     # gastos comunes reales de Chilepropiedades (los dice la descripción)
     try:
         import enrich_cp
