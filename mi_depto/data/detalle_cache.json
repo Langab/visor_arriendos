@@ -88269,7 +88269,10 @@
   },
   "f375f2917efa0aa6": {
     "cp_revisado": true,
-    "gastos_comunes_clp": 100000
+    "gastos_comunes_clp": 100000,
+    "cp_v2": true,
+    "direccion_ficha": "Guillermo Mann 997, Ñuñoa",
+    "comuna_ficha": "Ñuñoa"
   },
   "f9635360c50ad665": {
     "cp_revisado": true
@@ -88968,6 +88971,48 @@
     "gastos_comunes_clp": 110000
   },
   "aee8b491b529dd75": {
+    "cp_revisado": true,
+    "cp_v2": true,
+    "gastos_comunes_clp": 110000
+  },
+  "61af2729071c4518": {
+    "cp_revisado": true,
+    "cp_v2": true,
+    "direccion_ficha": "Maipú 1204, Santiago",
+    "comuna_ficha": "Santiago",
+    "gastos_comunes_clp": 35000
+  },
+  "b3c6b683b881dae5": {
+    "cp_revisado": true,
+    "cp_v2": true,
+    "direccion_ficha": "Departamento Ñuñoa a pasos del Metro (193814), Ñuñoa",
+    "comuna_ficha": "Ñuñoa",
+    "gastos_comunes_clp": 130000
+  },
+  "b485b22844003413": {
+    "cp_revisado": true,
+    "cp_v2": true,
+    "gastos_comunes_clp": 140000
+  },
+  "001c16a1295ba756": {
+    "cp_revisado": true,
+    "cp_v2": true,
+    "direccion_ficha": "Avenida Rodrigo de Araya 1600, Ñuñoa",
+    "comuna_ficha": "Ñuñoa"
+  },
+  "1d880307d67036ab": {
+    "cp_revisado": true,
+    "cp_v2": true,
+    "direccion_ficha": "Tucapel 233, Ñuñoa",
+    "comuna_ficha": "Ñuñoa",
+    "gastos_comunes_clp": 130000
+  },
+  "56987e0878b74ff5": {
+    "cp_revisado": true,
+    "cp_v2": true,
+    "gastos_comunes_clp": 95000
+  },
+  "98c5988599557371": {
     "cp_revisado": true,
     "cp_v2": true,
     "gastos_comunes_clp": 110000
