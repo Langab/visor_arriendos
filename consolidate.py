@@ -404,10 +404,19 @@ def _guardar_estado_pi(listings: list[dict]) -> None:
     prev_pi = sum(1 for l in prev if l.get("fuente") == "portalinmobiliario"
                   and not l.get("arrastrado"))
     ahora_pi = sum(1 for l in listings if l.get("fuente") == "portalinmobiliario")
-    estado = {"fecha": datetime.now().date().isoformat(), "pi_hoy": ahora_pi,
-              "pi_antes": prev_pi,
+    hoy = datetime.now().date().isoformat()
+    ruta = os.path.join(config.DATA_DIR, "estado_pi.json")
+    # la 2ª consolidación del día (tras --enrich) compara contra la 1ª: se
+    # conserva la referencia del día anterior, que es la que importa
+    try:
+        previo = json.load(open(ruta))
+        if previo.get("fecha") == hoy:
+            prev_pi = max(prev_pi, previo.get("pi_antes") or 0)
+    except Exception:
+        pass
+    estado = {"fecha": hoy, "pi_hoy": ahora_pi, "pi_antes": prev_pi,
               "parcial": bool(prev_pi >= 50 and ahora_pi < prev_pi * RESCATE_UMBRAL)}
-    json.dump(estado, open(os.path.join(config.DATA_DIR, "estado_pi.json"), "w"), indent=1)
+    json.dump(estado, open(ruta, "w"), indent=1)
 
 
 def _rescatar_pi_parcial(listings: list[dict]) -> list[dict]:

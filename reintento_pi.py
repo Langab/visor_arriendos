@@ -47,6 +47,7 @@ def main() -> int:
     print(f"Reintento: en la mañana PI trajo {estado.get('pi_hoy')} de "
           f"~{estado.get('pi_antes')}. Vuelvo a recorrerlo.")
     sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), "scrapers"))
+    os.environ.setdefault("PI_ORDEN", "inverso")   # empieza por lo que la mañana no alcanzó
     import portalinmobiliario
     try:
         portalinmobiliario.main()

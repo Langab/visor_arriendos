@@ -11,6 +11,7 @@ Uso:
 from __future__ import annotations
 
 import os
+import random
 import re
 import time
 
@@ -208,19 +209,28 @@ def _recorrer(seccion: str, comuna: str, max_pag: int, resultados: dict) -> None
         log(f"  +{nuevos} nuevas (total {len(resultados)})")
         if nuevos == 0:
             break
-        time.sleep(config.PAUSA_ENTRE_REQUESTS)
+        # (16-12-2026) PI pone el muro tras ~16 páginas seguidas a 1,5 s: más
+        # espacio y algo de azar entre páginas para estirar lo que deja pasar.
+        time.sleep(max(config.PAUSA_ENTRE_REQUESTS, random.uniform(5, 9)))
 
 
 def scrape() -> list[Listing]:
     resultados: dict[str, Listing] = {}
-    # 1) Red amplia por comuna (primeras páginas)
-    for comuna in config.COMUNAS:
-        log(f"\n› Portal Inmobiliario — comuna: {comuna}")
-        _recorrer(f"{comuna}-metropolitana", comuna, config.MAX_PAGINAS_POR_COMUNA, resultados)
-    # 2) Cobertura fina por BARRIO objetivo (para no perder el long tail de tu zona)
-    for slug, comuna in config.BARRIOS_PI:
-        log(f"\n› Portal Inmobiliario — barrio: {slug}")
-        _recorrer(slug, comuna, config.MAX_PAGINAS_POR_BARRIO, resultados)
+    # (16-12-2026) PI deja pasar unas 16 páginas y después pone el muro. Antes
+    # se gastaban en las comunas completas (15 páginas) y los BARRIOS objetivo
+    # —lo que más importa— llegaban bloqueados. Ahora van primero los barrios
+    # (cobertura fina de tu zona) y después la red amplia por comuna.
+    # El reintento de la tarde (PI_ORDEN=inverso) recorre al revés, para
+    # cubrir justo lo que la mañana no alcanzó.
+    secciones = [("barrio", slug, comuna, config.MAX_PAGINAS_POR_BARRIO)
+                 for slug, comuna in config.BARRIOS_PI]
+    secciones += [("comuna", f"{comuna}-metropolitana", comuna, config.MAX_PAGINAS_POR_COMUNA)
+                  for comuna in config.COMUNAS]
+    if os.environ.get("PI_ORDEN") == "inverso":
+        secciones.reverse()
+    for tipo, slug, comuna, max_pag in secciones:
+        log(f"\n› Portal Inmobiliario — {tipo}: {slug}")
+        _recorrer(slug, comuna, max_pag, resultados)
     return list(resultados.values())
 
 

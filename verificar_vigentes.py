@@ -38,7 +38,7 @@ VIGENCIA_RAIZ = os.path.expanduser(
     "~/Proyectos_automaticos/visor_arriendos/data/vigencia.json")
 RAW_PI = os.path.join(config.RAW_DIR, "portalinmobiliario.json")
 
-MAX_FICHAS = 60           # por corrida
+MAX_FICHAS = 30           # por corrida (solo match y plan B: lo que se ve)
 UMBRAL_PARCIAL = 0.9      # igual que consolidate.RESCATE_UMBRAL
 MUROS_SEGUIDOS_MAX = 5
 
@@ -96,7 +96,8 @@ def candidatos() -> list[dict]:
     hoy_ids = {l.get("id") for l in json.load(open(RAW_PI, encoding="utf-8"))}
     if len(prev) < 50 or len(hoy_ids) >= len(prev) * UMBRAL_PARCIAL:
         return []
-    faltan = [l for l in prev if l.get("id") not in hoy_ids]
+    faltan = [l for l in prev if l.get("id") not in hoy_ids
+              and (l.get("match_perfecto") or l.get("plan_b"))]
     # primero lo que importa: match, plan B, luego por relevancia
     faltan.sort(key=lambda l: (not l.get("match_perfecto"), not l.get("plan_b"),
                                -(l.get("relevancia") or 0)))
