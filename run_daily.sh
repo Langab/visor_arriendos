@@ -31,6 +31,11 @@ git pull --ff-only origin master >> "$LOG" 2>&1 || \
 #     mañana y reconsolida (la foto del día se reemplaza, no se duplica).
 if [ "${1:-}" = "--reintento" ]; then
     echo "--- reintento de la tarde ---" >> "$LOG"
+    # si la corrida anterior (mañana o reintento) sigue viva, no se pisa
+    if pgrep -f "run_all.py|reintento_pi.py" >/dev/null; then
+        echo "Otra corrida sigue en curso: no reintento ahora." >> "$LOG"
+        exit 0
+    fi
     if ! python3 reintento_pi.py >> "$LOG" 2>&1; then
         echo "Fin (sin reintento): $(date '+%H:%M:%S')" >> "$LOG"
         exit 0
