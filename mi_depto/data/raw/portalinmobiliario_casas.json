@@ -1,0 +1,23 @@
+[
+  {
+    "fuente": "portalinmobiliario",
+    "url": "https://portalinmobiliario.com/MLC-4756831812-arriendo-casa-2hab-1ba-providencia-_JM",
+    "titulo": "Arriendo Casa 2hab 1ba Providencia",
+    "precio_clp": 664928,
+    "precio_original": "UF 16",
+    "gastos_comunes_clp": null,
+    "dormitorios": 2,
+    "banos": 1,
+    "superficie_m2": 55.0,
+    "direccion": "Barrio Italia, S/N, Barrio Italia, Providencia",
+    "comuna": "Providencia",
+    "barrio": "",
+    "corredor": null,
+    "plazo_entrega": "",
+    "imagen": "https://http2.mlstatic.com/D_NQ_NP_2X_626213-MLC123283938153_122026-E-arriendo-casa-2hab-1ba-providencia.webp",
+    "lat": null,
+    "lng": null,
+    "id": "b506f5e431e0b4e7",
+    "extraido_en": "2026-12-16T21:40:21"
+  }
+]
