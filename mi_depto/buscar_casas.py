@@ -3,8 +3,8 @@ Casas en arriendo cerca de la zona ideal (16-12-2026).
 
 «…cerca de la Clínica Santa María, hay casas atrás que igual me
 interesarían»: los scrapers del visor principal piden solo departamentos.
-Este paso vuelve a recorrer Portal Inmobiliario y Chilepropiedades pidiendo
-CASAS (mismo tope de precio), en los barrios de la zona y en Providencia y
+Este paso vuelve a recorrer Portal Inmobiliario, Chilepropiedades y (desde
+17-12) Yapo, TocToc y GoPlaceIt pidiendo CASAS (mismo tope de precio), en los barrios de la zona y en Providencia y
 Santiago. Se guardan aparte (data/raw/*_casas.json); consolidate las junta con
 el resto y AJUSTAR_LISTING las evalúa igual (2D+, 1B+, ≤ $700.000, zona).
 """
@@ -64,6 +64,17 @@ def main():
                 base.guardar("chilepropiedades_casas", cp)
         except Exception as e:
             print(f"  ⚠ Chilepropiedades casas falló: {e.__class__.__name__}")
+        # (17-12-2026) Yapo, TocToc y GoPlaceIt vuelven a funcionar con requests
+        # y aceptan el tipo «casa» por la misma variable CP_TIPO.
+        for nombre in ("yapo", "toctoc", "goplaceit"):
+            print(f"\n=== Casas: {nombre} ===")
+            try:
+                mod = __import__(nombre)
+                res = mod.scrape()
+                if res:
+                    base.guardar(f"{nombre}_casas", res)
+            except Exception as e:
+                print(f"  ⚠ {nombre} casas falló: {e.__class__.__name__}")
     finally:
         (config.BARRIOS_PI, config.COMUNAS, config.MAX_PAGINAS_POR_COMUNA,
          config.MAX_PAGINAS_POR_BARRIO) = orig

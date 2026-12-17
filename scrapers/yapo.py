@@ -1,148 +1,141 @@
 """
-Scraper de Yapo.cl con **Scrapling** (StealthyFetcher / Camoufox).
+Scraper de Yapo.cl con `requests` (sin navegador).
 
-Yapo migró a un sitio nuevo protegido con anti-bot que bloquea `requests`
-(devuelve 5xx). Scrapling usa un navegador Firefox sigiloso (Camoufox) que sí
-carga la página; los avisos vienen renderizados en el HTML (`.d3-ad-tile`).
-
-Es más lento que Portal Inmobiliario (~40 s por página), por eso hacemos pocas
-páginas por comuna. Filtramos por comuna/barrio objetivo en el parseo.
+Yapo migró (2026) a la plataforma de Encuentra24: el listado por comuna
+(`/bienes-raices-alquiler-apartamentos/region-metropolitana-<comuna>?page=N`)
+se entrega renderizado en el servidor, 20 avisos por página, con tarjetas
+`a.item-card-link` (título, precio, gastos comunes, dormitorios, baños, m²).
+Las coordenadas vienen en el payload de React del mismo HTML
+(`"location":{..."lat":..,"lon":..}`), así que no hace falta abrir cada ficha.
 
 Uso:  python scrapers/yapo.py
 """
 from __future__ import annotations
 
+import os
 import re
 import time
-import unicodedata
+
+from bs4 import BeautifulSoup
 
 import base
-from base import Listing, log, parse_precio
+from base import Listing, get, log, parse_precio
 import config
 
 FUENTE = "yapo"
 HOME = "https://www.yapo.cl"
-CAT = "/bienes-raices-alquiler-apartamentos"
-MAX_PAGINAS = 2  # StealthyFetcher es lento; subir con cuidado
+MAX_PAGINAS = 80          # ~20 avisos por página; se corta antes si no hay más
+CATEGORIA = {"departamento": "bienes-raices-alquiler-apartamentos",
+             "casa": "bienes-raices-alquiler-casas"}
+
+# id del aviso … lat/lon, dentro del mismo objeto JSON (escapado en el HTML)
+_RE_COORD = re.compile(
+    r'\\"id\\":\\"(\d{6,})\\"(?:(?!\\"id\\":\\"\d{6,}).){0,8000}?'
+    r'\\"lat\\":(-?\d+\.\d+),\\"lon\\":(-?\d+\.\d+)', re.S)
 
 
-def _norm(s: str) -> str:
-    s = unicodedata.normalize("NFKD", s or "").encode("ascii", "ignore").decode()
-    return s.lower()
+def _txt(el) -> str:
+    return el.get_text(" ", strip=True) if el else ""
 
 
-def _fetch(url):
-    from scrapling.fetchers import StealthyFetcher
-    return StealthyFetcher.fetch(url, headless=True, network_idle=True, timeout=90000)
+def _int(texto: str, patron: str) -> int | None:
+    m = re.search(patron, texto, re.I)
+    return int(m.group(1)) if m else None
 
 
-def _txt(el):
-    try:
-        return (el.text or "").strip()
-    except Exception:
-        return ""
-
-
-def _parse_tile(t, comuna_q: str) -> Listing | None:
-    # link real del aviso (href con id numérico)
-    url = ""
-    for a in t.css("a"):
-        h = a.attrib.get("href", "")
-        if re.search(r"/\d{6,}", h):
-            url = h if h.startswith("http") else HOME + h
-            break
-    if not url:
+def _parse_card(a, comuna: str, coords: dict) -> Listing | None:
+    href = a.get("href") or ""
+    m = re.search(r"/(\d{6,})$", href)
+    if not m:
         return None
-
-    titulo = _txt(t.css_first(".d3-ad-tile__title")) if hasattr(t, "css_first") else ""
-    if not titulo:
-        el = t.css(".d3-ad-tile__title")
-        titulo = _txt(el[0]) if el else ""
-    precio_el = t.css(".d3-ad-tile__price")
-    precio_clp, precio_orig = parse_precio(_txt(precio_el[0]) if precio_el else "")
-
-    full = t.get_all_text(separator=" | ", strip=True)
-
-    # dormitorios / baños desde el título ("3D 2B", "3 dorm")
-    dorm = None
-    m = re.search(r"(\d+)\s*[dD](?:orm)?\b", titulo)
-    if m:
-        dorm = int(m.group(1))
-    banos = None
-    m = re.search(r"(\d+)\s*[bB](?:a[ñn]o)?", titulo)
-    if m:
-        banos = int(m.group(1))
-
-    # comuna/barrio: la buscamos en el texto del aviso
-    comuna = comuna_q.title()
-    barrio = ""
-    for b in config.BARRIOS_OBJETIVO:
-        if _norm(b) in _norm(full):
-            barrio = b
-            break
-
-    # imagen
-    imagen = ""
-    for img in t.css("img"):
-        src = img.attrib.get("src") or img.attrib.get("data-src") or ""
-        if src.startswith("http"):
-            imagen = src
-            break
-
+    aid = m.group(1)
+    precio, original = parse_precio(_txt(a.select_one(".card_price")))
+    if not precio:
+        return None
+    gc = None
+    gc_txt = _txt(a.select_one(".card_commonExpenses"))
+    if gc_txt:
+        gc, _ = parse_precio(gc_txt.replace("+", "").replace("Gastos comunes", ""))
+    specs = _txt(a.select_one(".card_specs"))
+    sup = None
+    ms = re.search(r"([\d.,]+)\s*m²", specs)
+    if ms:
+        try:
+            sup = float(ms.group(1).replace(".", "").replace(",", "."))
+        except ValueError:
+            pass
+    sub = _txt(a.select_one(".card_subtitle"))          # "Región Metropolitana, Providencia"
+    titulo = _txt(a.select_one(".card_title"))
+    img = a.select_one("img")
+    lat, lng = coords.get(aid, (None, None))
     lst = Listing(
-        fuente=FUENTE, url=url, titulo=titulo[:160],
-        precio_clp=precio_clp, precio_original=precio_orig,
-        dormitorios=dorm, banos=banos, direccion=comuna, comuna=comuna,
-        barrio=barrio, imagen=imagen, corredor=None,
+        fuente=FUENTE,
+        url=HOME + href if href.startswith("/") else href,
+        titulo=titulo[:160],
+        precio_clp=precio,
+        precio_original=original,
+        gastos_comunes_clp=gc,
+        dormitorios=_int(specs, r"(\d+)\s*Dormitorio"),
+        banos=_int(specs, r"(\d+)\s*Baño"),
+        superficie_m2=sup,
+        direccion=titulo[:160],
+        comuna=comuna,
+        corredor=True if _txt(a.select_one(".card_companyName")) else None,
+        imagen=(img.get("src") or "") if img else "",
+        lat=lat,
+        lng=lng,
         extraido_en=time.strftime("%Y-%m-%dT%H:%M:%S"),
     )
-    return lst.fill_id()
+    lst.id = ""
+    lst.fill_id()
+    # la comuna del aviso manda (Yapo a veces mezcla comunas vecinas)
+    if sub and comuna not in base_norm(sub):
+        return None
+    return lst
 
 
-def _relevante(full_text: str) -> bool:
-    """¿El aviso menciona una comuna o barrio objetivo?"""
-    t = _norm(full_text)
-    objetivos = [_norm(c) for c in config.COMUNAS] + [_norm(b) for b in config.BARRIOS_OBJETIVO]
-    return any(o in t for o in objetivos)
+def base_norm(s: str) -> str:
+    import unicodedata
+    s = unicodedata.normalize("NFKD", s or "").encode("ascii", "ignore").decode().lower()
+    return s.replace(" ", "")
 
 
 def scrape() -> list[Listing]:
-    log("\n› Yapo.cl (Scrapling / Camoufox — lento)")
-    try:
-        import scrapling  # noqa: F401
-    except ImportError:
-        log("  Scrapling no está instalado. `pip install scrapling && scrapling install`")
-        return []
-
+    tipo = os.environ.get("CP_TIPO", "departamento")
+    cat = CATEGORIA.get(tipo, CATEGORIA["departamento"])
     resultados: dict[str, Listing] = {}
     for comuna in config.COMUNAS:
-        q = comuna.replace("nunoa", "ñuñoa")
+        log(f"\n› Yapo — {comuna}")
+        vistos: set[str] = set()
         for pagina in range(1, MAX_PAGINAS + 1):
-            url = f"{HOME}{CAT}?q={q}" + (f"&o={pagina}" if pagina > 1 else "")
-            log(f"  {q} pág.{pagina}  ({url})")
-            try:
-                page = _fetch(url)
-            except Exception as e:
-                log(f"  error Scrapling: {e.__class__.__name__}: {str(e)[:80]}")
+            url = f"{HOME}/{cat}/region-metropolitana-{comuna}"
+            if pagina > 1:
+                url += f"?page={pagina}"
+            r = get(url)
+            if not r:
                 break
-            tiles = page.css(".d3-ad-tile")
-            if not tiles:
-                log("  sin tarjetas (¿cambió el sitio?)")
+            soup = BeautifulSoup(r.text, "html.parser")
+            cards = soup.select("a.item-card-link")
+            ids = {c.get("href") for c in cards}
+            if not cards or ids <= vistos:
+                log(f"  pág.{pagina}: sin avisos nuevos, fin")
                 break
+            vistos |= ids
+            coords = {m.group(1): (float(m.group(2)), float(m.group(3)))
+                      for m in _RE_COORD.finditer(r.text)}
             nuevos = 0
-            for t in tiles:
-                full = t.get_all_text(strip=True)
-                if not _relevante(full):
-                    continue
+            for a in cards:
                 try:
-                    lst = _parse_tile(t, q)
+                    lst = _parse_card(a, comuna, coords)
                 except Exception:
                     continue
-                if lst and lst.precio_clp and lst.id not in resultados:
+                if not lst or lst.precio_clp > config.PRECIO_MAX_SCRAPE_CLP:
+                    continue
+                if lst.id not in resultados:
                     resultados[lst.id] = lst
                     nuevos += 1
-            log(f"  +{nuevos} relevantes (total {len(resultados)})")
-            time.sleep(1)
+            log(f"  pág.{pagina}: {len(cards)} avisos, +{nuevos} bajo tope (total {len(resultados)})")
+            time.sleep(max(config.PAUSA_ENTRE_REQUESTS, 2))
     return list(resultados.values())
 
 

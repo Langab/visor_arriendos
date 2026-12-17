@@ -90,8 +90,19 @@ def deduplicar(listings: list[dict]) -> list[dict]:
         clave = f"{_norm(l.get('direccion',''))}|{l.get('precio_clp')}"
         if clave.strip("|") and clave in vistos_clave:
             continue
+        # (17-12-2026) Yapo, TocToc y GoPlaceIt traen coordenadas pero su
+        # "dirección" es el título: el mismo depto cruzado entre portales se
+        # reconoce por punto (~10 m) + precio + dormitorios.
+        clave_geo = ""
+        if l.get("lat") and l.get("lng") and l.get("precio_clp"):
+            clave_geo = (f"geo|{round(float(l['lat']), 4)}|{round(float(l['lng']), 4)}"
+                         f"|{l.get('precio_clp')}|{l.get('dormitorios')}")
+            if clave_geo in vistos_clave:
+                continue
         vistos_id[lid] = l
         vistos_clave.add(clave)
+        if clave_geo:
+            vistos_clave.add(clave_geo)
         out.append(l)
     return out
 

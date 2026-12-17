@@ -12,12 +12,12 @@
   <link rel="preload" href="fuentes/fraunces.woff2" as="font" type="font/woff2" crossorigin />
   <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"
         integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY=" crossorigin="anonymous" />
-  <link rel="stylesheet" href="style.css?v=13" />
+  <link rel="stylesheet" href="style.css?v=14" />
   <script defer src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"
           integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo=" crossorigin="anonymous"></script>
   <!-- los datos los genera consolidate.py -->
   <script defer src="data.js"></script>
-  <script defer src="app.js?v=13"></script>
+  <script defer src="app.js?v=14"></script>
 </head>
 <body>
   <svg class="sprite" aria-hidden="true" focusable="false">
@@ -249,8 +249,10 @@
             Santiago y Ñuñoa, más los barrios objetivo uno por uno. Cuando aparece su muro anti-robots, la lectura
             sigue con un navegador sigiloso.</li>
           <li><b>Chilepropiedades</b>: segunda fuente, HTML simple.</li>
-          <li><b>Yapo</b>: hoy no entrega avisos (cambió su sitio).</li>
-          <li><b>TocToc, GoPlaceIt</b>: pendientes. <b>Facebook</b>: solo a mano, por planilla.</li>
+          <li><b>Yapo</b>: listado por comuna, con coordenadas y gastos comunes (desde 17-12-2026).</li>
+          <li><b>TocToc</b>: comuna y cada uno de sus barrios, con coordenadas (desde 17-12-2026).</li>
+          <li><b>GoPlaceIt</b>: listado por comuna y ficha de cada aviso de 2+ piezas, con coordenadas (desde 17-12-2026).</li>
+          <li><b>Facebook</b>: solo a mano, por planilla.</li>
         </ul>
         <p class="met">Pausa de 1,5 s entre páginas. Se piden arriendos de hasta $850.000.</p>
       </div>
@@ -297,7 +299,7 @@
       <div class="metric-card">
         <h3>7 · Letra chica</h3>
         <ul class="met">
-          <li>No es exhaustivo: faltan Yapo, TocToc y lo que solo está en Facebook.</li>
+          <li>No es exhaustivo: falta lo que solo está en Facebook, y TocToc entrega como máximo 260 avisos por barrio.</li>
           <li>Los avisos exageran: m², fotos viejas, «luminoso».</li>
           <li>El precio publicado se negocia.</li>
           <li>Si el computador que corre el robot está apagado a las 10:00, ese día no hay foto (arriba avisa si

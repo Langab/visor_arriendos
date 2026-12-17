@@ -13,11 +13,11 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="style.css?v=10" />
+  <link rel="stylesheet" href="style.css?v=11" />
   <script defer src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"
           integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo=" crossorigin="anonymous"></script>
   <script defer src="data.js"></script>
-  <script defer src="app.js?v=10"></script>
+  <script defer src="app.js?v=11"></script>
 </head>
 <body data-modo="mio">
   <svg class="sprite" aria-hidden="true" focusable="false">
@@ -320,8 +320,9 @@
       </div>
       <div class="metric-card">
         <h3>3 · Fuentes y gastos comunes</h3>
-        <p class="met">Usa lo que scrapea el visor principal (Portal Inmobiliario con MercadoLibre y
-          Chilepropiedades, arriendos de hasta $850.000). En Chilepropiedades se leen de la descripción de la ficha. Cuando no aparecen en ningún lado se estiman en
+        <p class="met">Usa lo que scrapea el visor principal (Portal Inmobiliario con MercadoLibre,
+          Chilepropiedades y, desde el 17-12, Yapo, TocToc y GoPlaceIt; arriendos de hasta $850.000). Los gastos comunes se leen
+          del aviso cuando el portal los publica (Yapo, GoPlaceIt) o de la descripción (Chilepropiedades, TocToc). Cuando no aparecen en ningún lado se estiman en
           <b>$100.000</b> (típico de un 2D en la zona) y la tarjeta dice «GC estimado». UF del día: <b data-meta="uf_valor"></b>.</p>
       </div>
       <div class="metric-card wide">
@@ -339,7 +340,7 @@
         <h3>6 · Letra chica</h3>
         <ul class="met">
           <li>Las distancias son en línea recta, no caminando.</li>
-          <li>No es exhaustivo: faltan Yapo, TocToc y lo que solo está en Facebook.</li>
+          <li>No es exhaustivo: falta lo que solo está en Facebook, y TocToc entrega como máximo 260 avisos por barrio.</li>
           <li>Favoritas y contactadas quedan en este navegador.</li>
         </ul>
       </div>

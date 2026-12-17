@@ -26,9 +26,9 @@ import consolidate
 SCRAPERS = [
     "portalinmobiliario",   # ✅ requests (fuente principal, agrega MercadoLibre)
     "chilepropiedades",     # ✅ requests (dirección, precio, dorms, baños, m²)
-    "yapo",                 # ✅ Scrapling/Camoufox (anti-bot; lento)
-    "toctoc",               # ⚠ pendiente (reCAPTCHA + XHR)
-    "goplaceit",            # ⚠ pendiente (SPA + XHR con mapa Google)
+    "yapo",                 # ✅ requests (listado Encuentra24 con lat/lon y GC)
+    "toctoc",               # ✅ requests (__NEXT_DATA__ por comuna y barrio)
+    "goplaceit",            # ✅ requests (API pública api.goplaceit.com/api/v4)
     "facebook_marketplace", # import manual (manual/facebook_marketplace.csv)
 ]
 
