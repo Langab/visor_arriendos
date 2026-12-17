@@ -390,8 +390,6 @@ def _fuente_colapsada(listings: list[dict]) -> bool:
     if prev_pi >= 50 and ahora_pi < prev_pi * 0.3:
         print(f"⚠ Portal Inmobiliario trajo {ahora_pi} avisos y el master anterior "
               f"tenía {prev_pi}: huele a bloqueo anti-bot, no a mercado.")
-        print("  Conservo la base anterior (no escribo salidas ni foto del día). "
-              "Se reintenta en la próxima corrida.")
         return True
     return False
 
@@ -399,6 +397,7 @@ def _fuente_colapsada(listings: list[dict]) -> bool:
 # Bloqueo PARCIAL: PI trae bastante menos que ayer, pero no tan poco como para
 # descartar el día (eso lo ataja _fuente_colapsada). Sin esto, los avisos que
 # quedaron en las páginas bloqueadas "desaparecen" aunque sigan publicados.
+OTRAS_FUENTES_MIN = 1000  # bajo esto, un colapso de PI descarta el día
 RESCATE_UMBRAL = 0.9      # PI trae < 90% de lo de ayer → rescatar
 RESCATE_MAX_DIAS = 3      # un aviso no visto en 3 días se da por desaparecido (4 hasta el 16-12)
 
@@ -506,7 +505,17 @@ def consolidar(geo: bool = True, snapshot: bool = True):
     print(f"Tras deduplicar: {len(listings)}")
     _guardar_estado_pi(listings)
     if _fuente_colapsada(listings):
-        return []
+        # (17-12-2026) Con Yapo, TocToc y GoPlaceIt funcionando, un bloqueo de PI
+        # ya no deja la foto rota: el rescate conserva sus avisos de los últimos
+        # días y el resto de las fuentes llega completo. Solo se descarta el día
+        # si las otras fuentes también vinieron flacas.
+        otras = sum(1 for l in listings if l.get("fuente") != "portalinmobiliario")
+        if otras < OTRAS_FUENTES_MIN:
+            print("  Conservo la base anterior (no escribo salidas ni foto del día). "
+                  "Se reintenta en la próxima corrida.")
+            return []
+        print(f"  Igual sigo: las otras fuentes trajeron {otras} avisos; "
+              "los de PI se rescatan del master anterior.")
     listings = _rescatar_pi_parcial(listings)
     _direccion_de_ficha(listings)
     if geo:

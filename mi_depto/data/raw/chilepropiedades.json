@@ -18,7 +18,7 @@
     "lat": null,
     "lng": null,
     "id": "50863d54e02e55c0",
-    "extraido_en": "2026-12-16T10:52:22"
+    "extraido_en": "2026-12-17T13:49:57"
   },
   {
     "fuente": "chilepropiedades",
@@ -39,7 +39,7 @@
     "lat": null,
     "lng": null,
     "id": "6f1081cc397ff55e",
-    "extraido_en": "2026-12-16T10:52:22"
+    "extraido_en": "2026-12-17T13:49:57"
   },
   {
     "fuente": "chilepropiedades",
@@ -60,7 +60,7 @@
     "lat": null,
     "lng": null,
     "id": "b138ce6b591dfc19",
-    "extraido_en": "2026-12-16T10:52:22"
+    "extraido_en": "2026-12-17T13:49:57"
   },
   {
     "fuente": "chilepropiedades",
@@ -81,7 +81,7 @@
     "lat": null,
     "lng": null,
     "id": "2f52aee697f84d65",
-    "extraido_en": "2026-12-16T10:52:22"
+    "extraido_en": "2026-12-17T13:49:57"
   },
   {
     "fuente": "chilepropiedades",
@@ -102,7 +102,7 @@
     "lat": null,
     "lng": null,
     "id": "0a2b7f3c7f99a4dd",
-    "extraido_en": "2026-12-16T10:52:22"
+    "extraido_en": "2026-12-17T13:49:57"
   },
   {
     "fuente": "chilepropiedades",
@@ -123,7 +123,7 @@
     "lat": null,
     "lng": null,
     "id": "065d2dd328cc5eac",
-    "extraido_en": "2026-12-16T10:52:22"
+    "extraido_en": "2026-12-17T13:49:57"
   },
   {
     "fuente": "chilepropiedades",
@@ -144,7 +144,7 @@
     "lat": null,
     "lng": null,
     "id": "791797ca85826d3e",
-    "extraido_en": "2026-12-16T10:52:22"
+    "extraido_en": "2026-12-17T13:49:57"
   },
   {
     "fuente": "chilepropiedades",
@@ -165,7 +165,7 @@
     "lat": null,
     "lng": null,
     "id": "d9e890d6706c6128",
-    "extraido_en": "2026-12-16T10:52:22"
+    "extraido_en": "2026-12-17T13:49:57"
   },
   {
     "fuente": "chilepropiedades",
@@ -186,7 +186,301 @@
     "lat": null,
     "lng": null,
     "id": "b6979ff6ac9bc86a",
-    "extraido_en": "2026-12-16T10:52:22"
+    "extraido_en": "2026-12-17T13:49:57"
+  },
+  {
+    "fuente": "chilepropiedades",
+    "url": "https://chilepropiedades.cl/ver-publicacion/arriendo-mensual/providencia/departamento/metro-salvador/153337898",
+    "titulo": "Departamento en Arriendo en Metro Salvador",
+    "precio_clp": 550000,
+    "precio_original": "$ 550.000",
+    "gastos_comunes_clp": null,
+    "dormitorios": 1,
+    "banos": 1,
+    "superficie_m2": 35.0,
+    "direccion": "Departamento en Arriendo en Metro Salvador",
+    "comuna": "Providencia",
+    "barrio": "",
+    "corredor": null,
+    "plazo_entrega": "",
+    "imagen": "https://chilepropiedades.cl/imagenes/publicacion/0/62d6e73f-4ccb-4500-9141-db19595b0786-1797496596434.jpg",
+    "lat": null,
+    "lng": null,
+    "id": "3a53cab4d250b539",
+    "extraido_en": "2026-12-17T13:49:57"
+  },
+  {
+    "fuente": "chilepropiedades",
+    "url": "https://chilepropiedades.cl/ver-publicacion/arriendo-mensual/providencia/departamento/metro-manuel-montt/153337674",
+    "titulo": "Departamento en Arriendo en Metro Manuel Montt",
+    "precio_clp": 645000,
+    "precio_original": "$ 645.000",
+    "gastos_comunes_clp": null,
+    "dormitorios": 1,
+    "banos": 1,
+    "superficie_m2": 42.0,
+    "direccion": "Departamento en Arriendo en Metro Manuel Montt",
+    "comuna": "Providencia",
+    "barrio": "",
+    "corredor": null,
+    "plazo_entrega": "",
+    "imagen": "https://chilepropiedades.cl/imagenes/publicacion/0/13dca87f-84b7-4779-aa39-71c07074757b-1797496265903.jpg",
+    "lat": null,
+    "lng": null,
+    "id": "d267f1965ba74d1f",
+    "extraido_en": "2026-12-17T13:50:00"
+  },
+  {
+    "fuente": "chilepropiedades",
+    "url": "https://chilepropiedades.cl/ver-publicacion/arriendo-mensual/providencia/departamento/ines-de-suarez/153337644",
+    "titulo": "Departamento en Arriendo en Ines de Suarez",
+    "precio_clp": 987500,
+    "precio_original": "UF 25",
+    "gastos_comunes_clp": null,
+    "dormitorios": 2,
+    "banos": 2,
+    "superficie_m2": 63.0,
+    "direccion": "Departamento en Arriendo en Ines de Suarez",
+    "comuna": "Providencia",
+    "barrio": "",
+    "corredor": null,
+    "plazo_entrega": "",
+    "imagen": "https://chilepropiedades.cl/imagenes/publicacion/0/028a8700-db80-49e3-a953-fa671579ac66-1797496219299.jpg",
+    "lat": null,
+    "lng": null,
+    "id": "d60a18d727a56db4",
+    "extraido_en": "2026-12-17T13:50:00"
+  },
+  {
+    "fuente": "chilepropiedades",
+    "url": "https://chilepropiedades.cl/ver-publicacion/arriendo-mensual/providencia/departamento/ines-de-suarez/153337611",
+    "titulo": "Departamento en Arriendo en Ines de Suarez",
+    "precio_clp": 1303500,
+    "precio_original": "UF 33",
+    "gastos_comunes_clp": null,
+    "dormitorios": 3,
+    "banos": 2,
+    "superficie_m2": 85.0,
+    "direccion": "Departamento en Arriendo en Ines de Suarez",
+    "comuna": "Providencia",
+    "barrio": "",
+    "corredor": null,
+    "plazo_entrega": "",
+    "imagen": "https://chilepropiedades.cl/imagenes/publicacion/0/3d87e7d1-95b0-40a2-9cd3-b026ac27089d-1797496166902.jpg",
+    "lat": null,
+    "lng": null,
+    "id": "d37fdb0f9f979f50",
+    "extraido_en": "2026-12-17T13:50:00"
+  },
+  {
+    "fuente": "chilepropiedades",
+    "url": "https://chilepropiedades.cl/ver-publicacion/arriendo-mensual/providencia/departamento/metro-pedro-de-valdivia-av-proviedencia/153334500",
+    "titulo": "Departamento en Arriendo en Metro Pedro de Valdivia / Av. Provied...",
+    "precio_clp": 620000,
+    "precio_original": "$ 620.000",
+    "gastos_comunes_clp": null,
+    "dormitorios": 1,
+    "banos": 1,
+    "superficie_m2": 40.0,
+    "direccion": "Departamento en Arriendo en Metro Pedro de Valdivia / Av. Provied...",
+    "comuna": "Providencia",
+    "barrio": "",
+    "corredor": null,
+    "plazo_entrega": "",
+    "imagen": "https://chilepropiedades.cl/imagenes/publicacion/0/f92be573-f443-4bc8-a3b5-3f03dea8fd9f-1797489852059.jpg",
+    "lat": null,
+    "lng": null,
+    "id": "bc529afe4d81e645",
+    "extraido_en": "2026-12-17T13:50:00"
+  },
+  {
+    "fuente": "chilepropiedades",
+    "url": "https://chilepropiedades.cl/ver-publicacion/arriendo-mensual/providencia/departamento/avenida-manuel-montt-111-providencia-region-metropolitana-de-santiago-7500000-chile/136601845",
+    "titulo": "Avenida Manuel Montt 111, Providencia, Región Metropolitana de Santiago 7500000, Chile, Providencia",
+    "precio_clp": 550000,
+    "precio_original": "$ 550.000",
+    "gastos_comunes_clp": null,
+    "dormitorios": 1,
+    "banos": 1,
+    "superficie_m2": 39.0,
+    "direccion": "Avenida Manuel Montt 111, Providencia, Región Metropolitana de Santiago 7500000, Chile, Providencia",
+    "comuna": "Providencia",
+    "barrio": "",
+    "corredor": null,
+    "plazo_entrega": "",
+    "imagen": "https://chilepropiedades.cl/imagenes/publicacion/0/a85bea96-7db0-4d91-824d-36088b573fcc-1797484649404.jpg",
+    "lat": null,
+    "lng": null,
+    "id": "e5b7f2d097a7a2c2",
+    "extraido_en": "2026-12-17T13:50:00"
+  },
+  {
+    "fuente": "chilepropiedades",
+    "url": "https://chilepropiedades.cl/ver-publicacion/arriendo-mensual/providencia/departamento/jorge-matte-gormaz-1500/153238178",
+    "titulo": "Arriendo Departamento 1dorm 1ba Est Bo Providencia",
+    "precio_clp": 632000,
+    "precio_original": "UF 16",
+    "gastos_comunes_clp": null,
+    "dormitorios": 1,
+    "banos": 1,
+    "superficie_m2": 44.0,
+    "direccion": "Arriendo Departamento 1dorm 1ba Est Bo Providencia",
+    "comuna": "Providencia",
+    "barrio": "",
+    "corredor": null,
+    "plazo_entrega": "",
+    "imagen": "https://chilepropiedades.cl/imagenes/publicacion/0/9ddcb648-78b3-4312-b0d5-7a9361b2e8e3-1797478201646.jpg",
+    "lat": null,
+    "lng": null,
+    "id": "f5db71b379a6c9d4",
+    "extraido_en": "2026-12-17T13:50:00"
+  },
+  {
+    "fuente": "chilepropiedades",
+    "url": "https://chilepropiedades.cl/ver-publicacion/arriendo-mensual/providencia/departamento/jorge-matte-gormaz-1401/153237930",
+    "titulo": "Arriendo Departamento 2dor 2B Plaza las Lilas Providencia",
+    "precio_clp": 1300000,
+    "precio_original": "$ 1.300.000",
+    "gastos_comunes_clp": null,
+    "dormitorios": 2,
+    "banos": 2,
+    "superficie_m2": 93.0,
+    "direccion": "Arriendo Departamento 2dor 2B Plaza las Lilas Providencia",
+    "comuna": "Providencia",
+    "barrio": "",
+    "corredor": null,
+    "plazo_entrega": "",
+    "imagen": "https://chilepropiedades.cl/imagenes/publicacion/0/2bc1f516-a6e0-428a-a008-9d69c14d6a51-1797477658334.jpg",
+    "lat": null,
+    "lng": null,
+    "id": "bd225388dcbf0887",
+    "extraido_en": "2026-12-17T13:50:00"
+  },
+  {
+    "fuente": "chilepropiedades",
+    "url": "https://chilepropiedades.cl/ver-publicacion/arriendo-mensual/providencia/departamento/antonio-varas-1362/153237244",
+    "titulo": "Estac, Departamento Semiamoblado Vista Parque Inés de Suarez",
+    "precio_clp": 760000,
+    "precio_original": "$ 760.000",
+    "gastos_comunes_clp": null,
+    "dormitorios": 2,
+    "banos": 2,
+    "superficie_m2": 65.0,
+    "direccion": "Estac, Departamento Semiamoblado Vista Parque Inés de Suarez",
+    "comuna": "Providencia",
+    "barrio": "",
+    "corredor": null,
+    "plazo_entrega": "",
+    "imagen": "https://chilepropiedades.cl/imagenes/publicacion/0/9de5efca-f9d3-46e9-9dd9-8269b4f642cb-1797475906494.jpg",
+    "lat": null,
+    "lng": null,
+    "id": "d1275c6d2ce5f404",
+    "extraido_en": "2026-12-17T13:50:00"
+  },
+  {
+    "fuente": "chilepropiedades",
+    "url": "https://chilepropiedades.cl/ver-publicacion/arriendo-mensual/providencia/departamento/los-crisantemos-los-crisantemos/153235598",
+    "titulo": "Departamento 1D 1B con Bodega - Carmen Sylva 2857",
+    "precio_clp": 650000,
+    "precio_original": "$ 650.000",
+    "gastos_comunes_clp": null,
+    "dormitorios": 1,
+    "banos": 1,
+    "superficie_m2": 30.0,
+    "direccion": "Departamento 1D 1B con Bodega - Carmen Sylva 2857",
+    "comuna": "Providencia",
+    "barrio": "",
+    "corredor": null,
+    "plazo_entrega": "",
+    "imagen": "https://chilepropiedades.cl/imagenes/publicacion/0/026e7c7e-e1c5-43b3-8b5c-123b8b22de1c-1797471858659.jpg",
+    "lat": null,
+    "lng": null,
+    "id": "62624387206519bd",
+    "extraido_en": "2026-12-17T13:50:00"
+  },
+  {
+    "fuente": "chilepropiedades",
+    "url": "https://chilepropiedades.cl/ver-publicacion/arriendo-mensual/providencia/departamento/comodo-departamento-en-sector-centrico-193664/152976557",
+    "titulo": "En Providencia",
+    "precio_clp": 1106000,
+    "precio_original": "UF 28",
+    "gastos_comunes_clp": null,
+    "dormitorios": 2,
+    "banos": 2,
+    "superficie_m2": 79.0,
+    "direccion": "En Providencia",
+    "comuna": "Providencia",
+    "barrio": "",
+    "corredor": null,
+    "plazo_entrega": "",
+    "imagen": "https://chilepropiedades.cl/imagenes/publicacion/0/d1c0b448-f2c9-4471-9524-385b8717e642-1797313944910.jpg",
+    "lat": null,
+    "lng": null,
+    "id": "1996433e124330e2",
+    "extraido_en": "2026-12-17T13:50:00"
+  },
+  {
+    "fuente": "chilepropiedades",
+    "url": "https://chilepropiedades.cl/ver-publicacion/arriendo-mensual/providencia/departamento/mayflower-2480/153223639",
+    "titulo": "Metro Bilbao, Duplex 1D 1B 1e 1B",
+    "precio_clp": 770000,
+    "precio_original": "$ 770.000",
+    "gastos_comunes_clp": null,
+    "dormitorios": 1,
+    "banos": 1,
+    "superficie_m2": 56.0,
+    "direccion": "Metro Bilbao, Duplex 1D 1B 1e 1B",
+    "comuna": "Providencia",
+    "barrio": "",
+    "corredor": null,
+    "plazo_entrega": "",
+    "imagen": "https://chilepropiedades.cl/imagenes/publicacion/0/4b4fc911-47a1-4348-a5fa-66a709c66aea-1797452659510.jpg",
+    "lat": null,
+    "lng": null,
+    "id": "dc370738832d53d2",
+    "extraido_en": "2026-12-17T13:50:02"
+  },
+  {
+    "fuente": "chilepropiedades",
+    "url": "https://chilepropiedades.cl/ver-publicacion/arriendo-mensual/providencia/departamento/moderno-y-nuevo-departamento-piscina-quincho/153129237",
+    "titulo": "Moderno y nuevo departamento, piscina, quincho, Providencia",
+    "precio_clp": 1800000,
+    "precio_original": "$ 1.800.000",
+    "gastos_comunes_clp": null,
+    "dormitorios": 3,
+    "banos": 3,
+    "superficie_m2": 155.0,
+    "direccion": "Moderno y nuevo departamento, piscina, quincho, Providencia",
+    "comuna": "Providencia",
+    "barrio": "",
+    "corredor": null,
+    "plazo_entrega": "",
+    "imagen": "https://chilepropiedades.cl/imagenes/publicacion/0/e2026e0a-7871-4a1a-a062-967766a25ce5-1797432475603.jpg",
+    "lat": null,
+    "lng": null,
+    "id": "d4951f094e3915e9",
+    "extraido_en": "2026-12-17T13:50:02"
+  },
+  {
+    "fuente": "chilepropiedades",
+    "url": "https://chilepropiedades.cl/ver-publicacion/arriendo-mensual/providencia/departamento/las-dalias/153127357",
+    "titulo": "Departamento en las Lilas. 3 Dormitorios. 124 M2",
+    "precio_clp": 1100000,
+    "precio_original": "$ 1.100.000",
+    "gastos_comunes_clp": null,
+    "dormitorios": 3,
+    "banos": 3,
+    "superficie_m2": 136.0,
+    "direccion": "Departamento en las Lilas. 3 Dormitorios. 124 M2",
+    "comuna": "Providencia",
+    "barrio": "",
+    "corredor": null,
+    "plazo_entrega": "",
+    "imagen": "https://chilepropiedades.cl/imagenes/publicacion/0/57e7d0d0-a03d-471d-b2c3-1d19540b5ec9-1797429497968.jpg",
+    "lat": null,
+    "lng": null,
+    "id": "d545c4c54108e8e9",
+    "extraido_en": "2026-12-17T13:50:02"
   },
   {
     "fuente": "chilepropiedades",
@@ -207,7 +501,7 @@
     "lat": null,
     "lng": null,
     "id": "10ae1f20d54c325e",
-    "extraido_en": "2026-12-16T10:52:22"
+    "extraido_en": "2026-12-17T13:50:02"
   },
   {
     "fuente": "chilepropiedades",
@@ -228,28 +522,7 @@
     "lat": null,
     "lng": null,
     "id": "33588436df3f48d9",
-    "extraido_en": "2026-12-16T10:52:25"
-  },
-  {
-    "fuente": "chilepropiedades",
-    "url": "https://chilepropiedades.cl/ver-publicacion/arriendo-mensual/providencia/departamento/las-violetas-2336/151463050",
-    "titulo": "Lindo Duplex Cercano a Plaza Alcaldesa",
-    "precio_clp": 1145500,
-    "precio_original": "UF 29",
-    "gastos_comunes_clp": null,
-    "dormitorios": 2,
-    "banos": 2,
-    "superficie_m2": 100.0,
-    "direccion": "Lindo Duplex Cercano a Plaza Alcaldesa",
-    "comuna": "Providencia",
-    "barrio": "",
-    "corredor": null,
-    "plazo_entrega": "",
-    "imagen": "https://chilepropiedades.cl/imagenes/publicacion/0/484b5179-884c-48ce-bda3-64628e44bf0c.jpeg",
-    "lat": null,
-    "lng": null,
-    "id": "8adc7f51ab23b44a",
-    "extraido_en": "2026-12-16T10:52:25"
+    "extraido_en": "2026-12-17T13:50:02"
   },
   {
     "fuente": "chilepropiedades",
@@ -270,28 +543,7 @@
     "lat": null,
     "lng": null,
     "id": "d885c2d11901c78c",
-    "extraido_en": "2026-12-16T10:52:25"
-  },
-  {
-    "fuente": "chilepropiedades",
-    "url": "https://chilepropiedades.cl/ver-publicacion/arriendo-mensual/providencia/departamento/renato-zanelli-1317/153119287",
-    "titulo": "Renato Zanelli Prov, Depto en Primer Piso con Patio Privado",
-    "precio_clp": 553000,
-    "precio_original": "UF 14",
-    "gastos_comunes_clp": null,
-    "dormitorios": 1,
-    "banos": 1,
-    "superficie_m2": 75.0,
-    "direccion": "Renato Zanelli Prov, Depto en Primer Piso con Patio Privado",
-    "comuna": "Providencia",
-    "barrio": "",
-    "corredor": null,
-    "plazo_entrega": "",
-    "imagen": "https://chilepropiedades.cl/imagenes/publicacion/0/a086a120-1e88-41e8-94b6-97a5b0c0d767-1797416201454.jpg",
-    "lat": null,
-    "lng": null,
-    "id": "2cac8bee1db21da6",
-    "extraido_en": "2026-12-16T10:52:25"
+    "extraido_en": "2026-12-17T13:50:02"
   },
   {
     "fuente": "chilepropiedades",
@@ -312,7 +564,7 @@
     "lat": null,
     "lng": null,
     "id": "2583807b7ec8c09d",
-    "extraido_en": "2026-12-16T10:52:25"
+    "extraido_en": "2026-12-17T13:50:02"
   },
   {
     "fuente": "chilepropiedades",
@@ -333,7 +585,7 @@
     "lat": null,
     "lng": null,
     "id": "914cc446e001b78d",
-    "extraido_en": "2026-12-16T10:52:25"
+    "extraido_en": "2026-12-17T13:50:02"
   },
   {
     "fuente": "chilepropiedades",
@@ -354,7 +606,28 @@
     "lat": null,
     "lng": null,
     "id": "202a7c09c158f0b7",
-    "extraido_en": "2026-12-16T10:52:25"
+    "extraido_en": "2026-12-17T13:50:02"
+  },
+  {
+    "fuente": "chilepropiedades",
+    "url": "https://chilepropiedades.cl/ver-publicacion/arriendo-mensual/providencia/departamento/arriendo-depto-2dorm-sector-pocuro-providencia-73763/69654202",
+    "titulo": "En Providencia",
+    "precio_clp": 1461500,
+    "precio_original": "UF 37",
+    "gastos_comunes_clp": null,
+    "dormitorios": 2,
+    "banos": 3,
+    "superficie_m2": 116.0,
+    "direccion": "En Providencia",
+    "comuna": "Providencia",
+    "barrio": "",
+    "corredor": null,
+    "plazo_entrega": "",
+    "imagen": "https://chilepropiedades.cl/imagenes/publicacion/0/47873858-2dbd-4b55-9a92-d712c36bf2cd-1797431486966.jpg",
+    "lat": null,
+    "lng": null,
+    "id": "d2d811e63d502675",
+    "extraido_en": "2026-12-17T13:50:02"
   },
   {
     "fuente": "chilepropiedades",
@@ -375,7 +648,7 @@
     "lat": null,
     "lng": null,
     "id": "8b7dea26ffb4b68e",
-    "extraido_en": "2026-12-16T10:52:25"
+    "extraido_en": "2026-12-17T13:50:05"
   },
   {
     "fuente": "chilepropiedades",
@@ -396,7 +669,7 @@
     "lat": null,
     "lng": null,
     "id": "4ab7d893e892bc72",
-    "extraido_en": "2026-12-16T10:52:25"
+    "extraido_en": "2026-12-17T13:50:05"
   },
   {
     "fuente": "chilepropiedades",
@@ -417,7 +690,7 @@
     "lat": null,
     "lng": null,
     "id": "47f83107b7403149",
-    "extraido_en": "2026-12-16T10:52:25"
+    "extraido_en": "2026-12-17T13:50:05"
   },
   {
     "fuente": "chilepropiedades",
@@ -438,7 +711,7 @@
     "lat": null,
     "lng": null,
     "id": "1e8dae867f457724",
-    "extraido_en": "2026-12-16T10:52:27"
+    "extraido_en": "2026-12-17T13:50:05"
   },
   {
     "fuente": "chilepropiedades",
@@ -459,7 +732,7 @@
     "lat": null,
     "lng": null,
     "id": "f0f95d0be3f5d3e9",
-    "extraido_en": "2026-12-16T10:52:27"
+    "extraido_en": "2026-12-17T13:50:05"
   },
   {
     "fuente": "chilepropiedades",
@@ -480,14 +753,14 @@
     "lat": null,
     "lng": null,
     "id": "246c0db78da07b9a",
-    "extraido_en": "2026-12-16T10:52:27"
+    "extraido_en": "2026-12-17T13:50:05"
   },
   {
     "fuente": "chilepropiedades",
     "url": "https://chilepropiedades.cl/ver-publicacion/arriendo-mensual/providencia/departamento/ricardo-lyon-1171/152960636",
     "titulo": "Garantía y Comisión en 3 Cuotas Arriendo Depto 3D2B",
-    "precio_clp": 1347550,
-    "precio_original": "$ 1.347.550",
+    "precio_clp": 1348070,
+    "precio_original": "$ 1.348.070",
     "gastos_comunes_clp": null,
     "dormitorios": 3,
     "banos": 2,
@@ -501,7 +774,7 @@
     "lat": null,
     "lng": null,
     "id": "83a61dce7a593c65",
-    "extraido_en": "2026-12-16T10:52:27"
+    "extraido_en": "2026-12-17T13:50:05"
   },
   {
     "fuente": "chilepropiedades",
@@ -522,7 +795,7 @@
     "lat": null,
     "lng": null,
     "id": "1232a121098874d5",
-    "extraido_en": "2026-12-16T10:52:27"
+    "extraido_en": "2026-12-17T13:50:05"
   },
   {
     "fuente": "chilepropiedades",
@@ -543,7 +816,7 @@
     "lat": null,
     "lng": null,
     "id": "cc56d93ee85a0f99",
-    "extraido_en": "2026-12-16T10:52:27"
+    "extraido_en": "2026-12-17T13:50:05"
   },
   {
     "fuente": "chilepropiedades",
@@ -564,7 +837,7 @@
     "lat": null,
     "lng": null,
     "id": "fdf7e440459e75b9",
-    "extraido_en": "2026-12-16T10:52:27"
+    "extraido_en": "2026-12-17T13:50:05"
   },
   {
     "fuente": "chilepropiedades",
@@ -585,7 +858,7 @@
     "lat": null,
     "lng": null,
     "id": "e72c11bf30ef50e6",
-    "extraido_en": "2026-12-16T10:52:27"
+    "extraido_en": "2026-12-17T13:50:07"
   },
   {
     "fuente": "chilepropiedades",
@@ -606,7 +879,7 @@
     "lat": null,
     "lng": null,
     "id": "026127da8390874f",
-    "extraido_en": "2026-12-16T10:52:27"
+    "extraido_en": "2026-12-17T13:50:07"
   },
   {
     "fuente": "chilepropiedades",
@@ -627,7 +900,7 @@
     "lat": null,
     "lng": null,
     "id": "862a1f39d5f62fbd",
-    "extraido_en": "2026-12-16T10:52:27"
+    "extraido_en": "2026-12-17T13:50:07"
   },
   {
     "fuente": "chilepropiedades",
@@ -648,7 +921,7 @@
     "lat": null,
     "lng": null,
     "id": "ccfb343e5537a74e",
-    "extraido_en": "2026-12-16T10:52:30"
+    "extraido_en": "2026-12-17T13:50:07"
   },
   {
     "fuente": "chilepropiedades",
@@ -669,7 +942,7 @@
     "lat": null,
     "lng": null,
     "id": "4408c7ef3e3fdf70",
-    "extraido_en": "2026-12-16T10:52:30"
+    "extraido_en": "2026-12-17T13:50:07"
   },
   {
     "fuente": "chilepropiedades",
@@ -690,7 +963,7 @@
     "lat": null,
     "lng": null,
     "id": "c8bd3f9ebbbe6444",
-    "extraido_en": "2026-12-16T10:52:30"
+    "extraido_en": "2026-12-17T13:50:07"
   },
   {
     "fuente": "chilepropiedades",
@@ -711,7 +984,7 @@
     "lat": null,
     "lng": null,
     "id": "7f06ada6d22a438c",
-    "extraido_en": "2026-12-16T10:52:30"
+    "extraido_en": "2026-12-17T13:50:07"
   },
   {
     "fuente": "chilepropiedades",
@@ -732,7 +1005,7 @@
     "lat": null,
     "lng": null,
     "id": "fca8dd61b89bdda3",
-    "extraido_en": "2026-12-16T10:52:30"
+    "extraido_en": "2026-12-17T13:50:07"
   },
   {
     "fuente": "chilepropiedades",
@@ -753,7 +1026,7 @@
     "lat": null,
     "lng": null,
     "id": "2db11c9c251fbce1",
-    "extraido_en": "2026-12-16T10:52:30"
+    "extraido_en": "2026-12-17T13:50:07"
   },
   {
     "fuente": "chilepropiedades",
@@ -774,322 +1047,7 @@
     "lat": null,
     "lng": null,
     "id": "bccbd4f6cf6ae4aa",
-    "extraido_en": "2026-12-16T10:52:30"
-  },
-  {
-    "fuente": "chilepropiedades",
-    "url": "https://chilepropiedades.cl/ver-publicacion/arriendo-mensual/providencia/departamento/avenida-pedro-de-valdivia-2219/152640910",
-    "titulo": "Departamento Providencia 2D 2B",
-    "precio_clp": 1160000,
-    "precio_original": "$ 1.160.000",
-    "gastos_comunes_clp": null,
-    "dormitorios": 2,
-    "banos": 2,
-    "superficie_m2": 89.0,
-    "direccion": "Departamento Providencia 2D 2B",
-    "comuna": "Providencia",
-    "barrio": "",
-    "corredor": null,
-    "plazo_entrega": "",
-    "imagen": "https://chilepropiedades.cl/imagenes/publicacion/0/8f954d64-bcaf-4868-a556-b5316dc970a7.jpeg",
-    "lat": null,
-    "lng": null,
-    "id": "cc937e0607966e77",
-    "extraido_en": "2026-12-16T10:52:30"
-  },
-  {
-    "fuente": "chilepropiedades",
-    "url": "https://chilepropiedades.cl/ver-publicacion/arriendo-mensual/providencia/departamento/avenida-los-leones-2121/152640026",
-    "titulo": "Arriendo Departamento 2hab 2ba Providencia",
-    "precio_clp": 900000,
-    "precio_original": "$ 900.000",
-    "gastos_comunes_clp": null,
-    "dormitorios": 2,
-    "banos": 2,
-    "superficie_m2": 70.0,
-    "direccion": "Arriendo Departamento 2hab 2ba Providencia",
-    "comuna": "Providencia",
-    "barrio": "",
-    "corredor": null,
-    "plazo_entrega": "",
-    "imagen": "https://chilepropiedades.cl/imagenes/publicacion/0/d1df2d2b-64e3-4040-8752-c2ff1733e0f4-1797061597612.jpg",
-    "lat": null,
-    "lng": null,
-    "id": "5e4ae0f272ff02f6",
-    "extraido_en": "2026-12-16T10:52:30"
-  },
-  {
-    "fuente": "chilepropiedades",
-    "url": "https://chilepropiedades.cl/ver-publicacion/arriendo-mensual/providencia/departamento/metro-salvador/152639664",
-    "titulo": "Departamento en Arriendo en Metro Salvador",
-    "precio_clp": 525000,
-    "precio_original": "$ 525.000",
-    "gastos_comunes_clp": null,
-    "dormitorios": 1,
-    "banos": 1,
-    "superficie_m2": 35.0,
-    "direccion": "Departamento en Arriendo en Metro Salvador",
-    "comuna": "Providencia",
-    "barrio": "",
-    "corredor": null,
-    "plazo_entrega": "",
-    "imagen": "https://chilepropiedades.cl/imagenes/publicacion/0/908edc9f-d8a6-4570-95e6-d4cf1b66565d-1797060998609.jpg",
-    "lat": null,
-    "lng": null,
-    "id": "55fba485b9bf84a1",
-    "extraido_en": "2026-12-16T10:52:30"
-  },
-  {
-    "fuente": "chilepropiedades",
-    "url": "https://chilepropiedades.cl/ver-publicacion/arriendo-mensual/providencia/departamento/metro-manuel-montt/152639407",
-    "titulo": "Departamento en Arriendo en Metro Manuel Montt",
-    "precio_clp": 645000,
-    "precio_original": "$ 645.000",
-    "gastos_comunes_clp": null,
-    "dormitorios": 1,
-    "banos": 1,
-    "superficie_m2": 42.0,
-    "direccion": "Departamento en Arriendo en Metro Manuel Montt",
-    "comuna": "Providencia",
-    "barrio": "",
-    "corredor": null,
-    "plazo_entrega": "",
-    "imagen": "https://chilepropiedades.cl/imagenes/publicacion/0/2099247b-e18b-48e5-940d-106d4615b451-1797060610367.jpg",
-    "lat": null,
-    "lng": null,
-    "id": "cb7e784187ec57e8",
-    "extraido_en": "2026-12-16T10:52:32"
-  },
-  {
-    "fuente": "chilepropiedades",
-    "url": "https://chilepropiedades.cl/ver-publicacion/arriendo-mensual/providencia/departamento/ines-de-suarez/152639324",
-    "titulo": "Departamento en Arriendo en Ines de Suarez",
-    "precio_clp": 987500,
-    "precio_original": "UF 25",
-    "gastos_comunes_clp": null,
-    "dormitorios": 2,
-    "banos": 2,
-    "superficie_m2": 63.0,
-    "direccion": "Departamento en Arriendo en Ines de Suarez",
-    "comuna": "Providencia",
-    "barrio": "",
-    "corredor": null,
-    "plazo_entrega": "",
-    "imagen": "https://chilepropiedades.cl/imagenes/publicacion/0/a6b2b921-e467-486a-8d34-b1498200c992-1797060487865.jpg",
-    "lat": null,
-    "lng": null,
-    "id": "e2c3a0c0fa385e98",
-    "extraido_en": "2026-12-16T10:52:32"
-  },
-  {
-    "fuente": "chilepropiedades",
-    "url": "https://chilepropiedades.cl/ver-publicacion/arriendo-mensual/providencia/departamento/ines-de-suarez/152639291",
-    "titulo": "Departamento en Arriendo en Ines de Suarez",
-    "precio_clp": 1303500,
-    "precio_original": "UF 33",
-    "gastos_comunes_clp": null,
-    "dormitorios": 3,
-    "banos": 2,
-    "superficie_m2": 85.0,
-    "direccion": "Departamento en Arriendo en Ines de Suarez",
-    "comuna": "Providencia",
-    "barrio": "",
-    "corredor": null,
-    "plazo_entrega": "",
-    "imagen": "https://chilepropiedades.cl/imagenes/publicacion/0/5ec143ac-5c5b-4bbe-88b9-9e41d93f06bf-1797060435236.jpg",
-    "lat": null,
-    "lng": null,
-    "id": "a24ca288b4452665",
-    "extraido_en": "2026-12-16T10:52:32"
-  },
-  {
-    "fuente": "chilepropiedades",
-    "url": "https://chilepropiedades.cl/ver-publicacion/arriendo-mensual/providencia/departamento/holanda/152602549",
-    "titulo": "Holanda, Providencia",
-    "precio_clp": 2200000,
-    "precio_original": "$ 2.200.000",
-    "gastos_comunes_clp": null,
-    "dormitorios": 4,
-    "banos": 2,
-    "superficie_m2": 160.0,
-    "direccion": "Holanda, Providencia",
-    "comuna": "Providencia",
-    "barrio": "",
-    "corredor": null,
-    "plazo_entrega": "",
-    "imagen": "https://chilepropiedades.cl/imagenes/publicacion/0/567b125e-f3bb-4294-bea5-fcc0b7c7320d-1797159678367.jpg",
-    "lat": null,
-    "lng": null,
-    "id": "9e1aeac0d34dfcb7",
-    "extraido_en": "2026-12-16T10:52:32"
-  },
-  {
-    "fuente": "chilepropiedades",
-    "url": "https://chilepropiedades.cl/ver-publicacion/arriendo-mensual/providencia/departamento/diego-de-velasquez-2087-guardia-vieja/152602263",
-    "titulo": "Departamento en Arriendo en Diego de Velasquez 2087/Guardia Vieja",
-    "precio_clp": 553000,
-    "precio_original": "UF 14",
-    "gastos_comunes_clp": null,
-    "dormitorios": 1,
-    "banos": 1,
-    "superficie_m2": 30.0,
-    "direccion": "Departamento en Arriendo en Diego de Velasquez 2087/Guardia Vieja",
-    "comuna": "Providencia",
-    "barrio": "",
-    "corredor": null,
-    "plazo_entrega": "",
-    "imagen": "https://chilepropiedades.cl/imagenes/publicacion/0/f7a49f13-6159-435c-922f-64515c0e4d34-1797056885674.jpg",
-    "lat": null,
-    "lng": null,
-    "id": "a1f255fa094994d7",
-    "extraido_en": "2026-12-16T10:52:32"
-  },
-  {
-    "fuente": "chilepropiedades",
-    "url": "https://chilepropiedades.cl/ver-publicacion/arriendo-mensual/providencia/departamento/metro-ines-de-suarez/152599430",
-    "titulo": "Departamento 2D2B de 90 M con Dos Terrazas Metro Inés de Suárez",
-    "precio_clp": 1200000,
-    "precio_original": "$ 1.200.000",
-    "gastos_comunes_clp": null,
-    "dormitorios": 2,
-    "banos": 2,
-    "superficie_m2": 90.0,
-    "direccion": "Departamento 2D2B de 90 M con Dos Terrazas Metro Inés de Suárez",
-    "comuna": "Providencia",
-    "barrio": "",
-    "corredor": null,
-    "plazo_entrega": "",
-    "imagen": "https://chilepropiedades.cl/imagenes/publicacion/0/6ab44aad-bd2a-4979-a56f-400facfdc5d0-1797050513758.jpg",
-    "lat": null,
-    "lng": null,
-    "id": "10d6d433189ec2d4",
-    "extraido_en": "2026-12-16T10:52:32"
-  },
-  {
-    "fuente": "chilepropiedades",
-    "url": "https://chilepropiedades.cl/ver-publicacion/arriendo-mensual/providencia/departamento/pedro-de-valdivia-barros-errazuriz-fidel-oteiza/148938666",
-    "titulo": "Departamento en Arriendo en Pedro de Valdivia /Barros Errazuriz /...",
-    "precio_clp": 590000,
-    "precio_original": "$ 590.000",
-    "gastos_comunes_clp": null,
-    "dormitorios": 1,
-    "banos": 1,
-    "superficie_m2": 36.0,
-    "direccion": "Departamento en Arriendo en Pedro de Valdivia /Barros Errazuriz /...",
-    "comuna": "Providencia",
-    "barrio": "",
-    "corredor": null,
-    "plazo_entrega": "",
-    "imagen": "https://chilepropiedades.cl/imagenes/publicacion/0/65a52ef1-4275-4df9-8aac-d2c554fc057c-1794695049663.jpg",
-    "lat": null,
-    "lng": null,
-    "id": "54352f77a1bd4115",
-    "extraido_en": "2026-12-16T10:52:32"
-  },
-  {
-    "fuente": "chilepropiedades",
-    "url": "https://chilepropiedades.cl/ver-publicacion/arriendo-mensual/providencia/departamento/andacollo-1573/152587094",
-    "titulo": "Grande y Luminoso, Cercano a Ines de Suarez, Dpto Remodelado",
-    "precio_clp": 1461500,
-    "precio_original": "UF 37",
-    "gastos_comunes_clp": null,
-    "dormitorios": 4,
-    "banos": 3,
-    "superficie_m2": 124.0,
-    "direccion": "Grande y Luminoso, Cercano a Ines de Suarez, Dpto Remodelado",
-    "comuna": "Providencia",
-    "barrio": "",
-    "corredor": null,
-    "plazo_entrega": "",
-    "imagen": "https://chilepropiedades.cl/imagenes/publicacion/0/b0bd1344-9c1d-47ba-9ab6-61999e43fbab.jpeg",
-    "lat": null,
-    "lng": null,
-    "id": "d8db62beeda1f3a8",
-    "extraido_en": "2026-12-16T10:52:32"
-  },
-  {
-    "fuente": "chilepropiedades",
-    "url": "https://chilepropiedades.cl/ver-publicacion/arriendo-mensual/providencia/departamento/los-colonos/128195700",
-    "titulo": "Departamento en Pedro de Valdivia Norte. 2 Dormitorios. 120 M2",
-    "precio_clp": 1698500,
-    "precio_original": "UF 43",
-    "gastos_comunes_clp": null,
-    "dormitorios": 2,
-    "banos": 2,
-    "superficie_m2": 125.0,
-    "direccion": "Departamento en Pedro de Valdivia Norte. 2 Dormitorios. 120 M2",
-    "comuna": "Providencia",
-    "barrio": "",
-    "corredor": null,
-    "plazo_entrega": "",
-    "imagen": "https://chilepropiedades.cl/imagenes/publicacion/0/90152516-7af2-4210-a717-35acf735528e-1786275931097.jpg",
-    "lat": null,
-    "lng": null,
-    "id": "9a0b3c5ee20eed96",
-    "extraido_en": "2026-12-16T10:52:32"
-  },
-  {
-    "fuente": "chilepropiedades",
-    "url": "https://chilepropiedades.cl/ver-publicacion/arriendo-mensual/providencia/departamento/antonio-bellet/126078509",
-    "titulo": "Departamento en Tajamar. 1 Dormitorio. 41 M2",
-    "precio_clp": 800000,
-    "precio_original": "$ 800.000",
-    "gastos_comunes_clp": null,
-    "dormitorios": 1,
-    "banos": 1,
-    "superficie_m2": 42.0,
-    "direccion": "Departamento en Tajamar. 1 Dormitorio. 41 M2",
-    "comuna": "Providencia",
-    "barrio": "",
-    "corredor": null,
-    "plazo_entrega": "",
-    "imagen": "https://chilepropiedades.cl/imagenes/publicacion/0/6841c2ff-fdcc-4b07-893d-217610a2a48e-1785239992851.jpg",
-    "lat": null,
-    "lng": null,
-    "id": "912cb8a9d6d058c4",
-    "extraido_en": "2026-12-16T10:52:32"
-  },
-  {
-    "fuente": "chilepropiedades",
-    "url": "https://chilepropiedades.cl/ver-publicacion/arriendo-mensual/santiago/departamento/maipu-1204/152845569",
-    "titulo": "Arriendo Dp. 3habitaciones - 1baño 480.000 - Gg.CC. 35.000",
-    "precio_clp": 480000,
-    "precio_original": "$ 480.000",
-    "gastos_comunes_clp": null,
-    "dormitorios": 3,
-    "banos": 1,
-    "superficie_m2": 60.0,
-    "direccion": "Arriendo Dp. 3habitaciones - 1baño 480.000 - Gg.CC. 35.000",
-    "comuna": "Santiago",
-    "barrio": "",
-    "corredor": null,
-    "plazo_entrega": "",
-    "imagen": "https://chilepropiedades.cl/imagenes/publicacion/0/820f5278-e2d4-4597-a399-a98e81d19ead.jpeg",
-    "lat": null,
-    "lng": null,
-    "id": "61af2729071c4518",
-    "extraido_en": "2026-12-16T10:52:35"
-  },
-  {
-    "fuente": "chilepropiedades",
-    "url": "https://chilepropiedades.cl/ver-publicacion/arriendo-mensual/santiago/departamento/marcoleta-444/151256366",
-    "titulo": "Excelente Depto. Calle Marcoleta 444 C/Diagonal Paraguay.",
-    "precio_clp": 385000,
-    "precio_original": "$ 385.000",
-    "gastos_comunes_clp": null,
-    "dormitorios": 1,
-    "banos": 1,
-    "superficie_m2": 43.0,
-    "direccion": "Excelente Depto. Calle Marcoleta 444 C/Diagonal Paraguay.",
-    "comuna": "Santiago",
-    "barrio": "",
-    "corredor": null,
-    "plazo_entrega": "",
-    "imagen": "https://chilepropiedades.cl/imagenes/publicacion/0/b28ae764-5045-4594-9b66-535c7f6edd65.jpeg",
-    "lat": null,
-    "lng": null,
-    "id": "8fbcd617e2ddbf7c",
-    "extraido_en": "2026-12-16T10:52:35"
+    "extraido_en": "2026-12-17T13:50:07"
   },
   {
     "fuente": "chilepropiedades",
@@ -1110,7 +1068,49 @@
     "lat": null,
     "lng": null,
     "id": "d41251cbf3bfb600",
-    "extraido_en": "2026-12-16T10:52:35"
+    "extraido_en": "2026-12-17T13:50:10"
+  },
+  {
+    "fuente": "chilepropiedades",
+    "url": "https://chilepropiedades.cl/ver-publicacion/arriendo-mensual/santiago/departamento/maipu-1204/152845569",
+    "titulo": "Arriendo Dp. 3habitaciones - 1baño 480.000 - Gg.CC. 35.000",
+    "precio_clp": 480000,
+    "precio_original": "$ 480.000",
+    "gastos_comunes_clp": null,
+    "dormitorios": 3,
+    "banos": 1,
+    "superficie_m2": 60.0,
+    "direccion": "Arriendo Dp. 3habitaciones - 1baño 480.000 - Gg.CC. 35.000",
+    "comuna": "Santiago",
+    "barrio": "",
+    "corredor": null,
+    "plazo_entrega": "",
+    "imagen": "https://chilepropiedades.cl/imagenes/publicacion/0/820f5278-e2d4-4597-a399-a98e81d19ead.jpeg",
+    "lat": null,
+    "lng": null,
+    "id": "61af2729071c4518",
+    "extraido_en": "2026-12-17T13:50:10"
+  },
+  {
+    "fuente": "chilepropiedades",
+    "url": "https://chilepropiedades.cl/ver-publicacion/arriendo-mensual/santiago/departamento/marcoleta-444/151256366",
+    "titulo": "Excelente Depto. Calle Marcoleta 444 C/Diagonal Paraguay.",
+    "precio_clp": 385000,
+    "precio_original": "$ 385.000",
+    "gastos_comunes_clp": null,
+    "dormitorios": 1,
+    "banos": 1,
+    "superficie_m2": 43.0,
+    "direccion": "Excelente Depto. Calle Marcoleta 444 C/Diagonal Paraguay.",
+    "comuna": "Santiago",
+    "barrio": "",
+    "corredor": null,
+    "plazo_entrega": "",
+    "imagen": "https://chilepropiedades.cl/imagenes/publicacion/0/b28ae764-5045-4594-9b66-535c7f6edd65.jpeg",
+    "lat": null,
+    "lng": null,
+    "id": "8fbcd617e2ddbf7c",
+    "extraido_en": "2026-12-17T13:50:10"
   },
   {
     "fuente": "chilepropiedades",
@@ -1131,7 +1131,7 @@
     "lat": null,
     "lng": null,
     "id": "6d95ce3de396635f",
-    "extraido_en": "2026-12-16T10:52:35"
+    "extraido_en": "2026-12-17T13:50:10"
   },
   {
     "fuente": "chilepropiedades",
@@ -1152,7 +1152,7 @@
     "lat": null,
     "lng": null,
     "id": "6e3089fe18bdfbf8",
-    "extraido_en": "2026-12-16T10:52:35"
+    "extraido_en": "2026-12-17T13:50:10"
   },
   {
     "fuente": "chilepropiedades",
@@ -1173,7 +1173,7 @@
     "lat": null,
     "lng": null,
     "id": "3d368a1194ce2936",
-    "extraido_en": "2026-12-16T10:52:35"
+    "extraido_en": "2026-12-17T13:50:10"
   },
   {
     "fuente": "chilepropiedades",
@@ -1194,7 +1194,7 @@
     "lat": null,
     "lng": null,
     "id": "8974300560f63ad4",
-    "extraido_en": "2026-12-16T10:52:35"
+    "extraido_en": "2026-12-17T13:50:10"
   },
   {
     "fuente": "chilepropiedades",
@@ -1215,28 +1215,7 @@
     "lat": null,
     "lng": null,
     "id": "137e1a997f80e987",
-    "extraido_en": "2026-12-16T10:52:35"
-  },
-  {
-    "fuente": "chilepropiedades",
-    "url": "https://chilepropiedades.cl/ver-publicacion/arriendo-mensual/santiago/departamento/mosqueto-429/152533686",
-    "titulo": "Recién Renovado, Metro Bellas Artes, Impecable",
-    "precio_clp": 440000,
-    "precio_original": "$ 440.000",
-    "gastos_comunes_clp": null,
-    "dormitorios": 2,
-    "banos": 2,
-    "superficie_m2": 72.0,
-    "direccion": "Recién Renovado, Metro Bellas Artes, Impecable",
-    "comuna": "Santiago",
-    "barrio": "",
-    "corredor": null,
-    "plazo_entrega": "",
-    "imagen": "https://chilepropiedades.cl/imagenes/publicacion/0/c11e2e08-e8ba-46e9-97fe-ef06230f9dec.jpeg",
-    "lat": null,
-    "lng": null,
-    "id": "ac7e65fe51892431",
-    "extraido_en": "2026-12-16T10:52:35"
+    "extraido_en": "2026-12-17T13:50:10"
   },
   {
     "fuente": "chilepropiedades",
@@ -1257,7 +1236,7 @@
     "lat": null,
     "lng": null,
     "id": "cb2e7a576af2b609",
-    "extraido_en": "2026-12-16T10:52:35"
+    "extraido_en": "2026-12-17T13:50:10"
   },
   {
     "fuente": "chilepropiedades",
@@ -1278,7 +1257,28 @@
     "lat": null,
     "lng": null,
     "id": "15233e893df38976",
-    "extraido_en": "2026-12-16T10:52:37"
+    "extraido_en": "2026-12-17T13:50:10"
+  },
+  {
+    "fuente": "chilepropiedades",
+    "url": "https://chilepropiedades.cl/ver-publicacion/arriendo-mensual/santiago/departamento/vergara-525/152468574",
+    "titulo": "A Pasos Metro Toesca, Arriendo Departamento 1D 1B + Bodega",
+    "precio_clp": 390000,
+    "precio_original": "$ 390.000",
+    "gastos_comunes_clp": null,
+    "dormitorios": 1,
+    "banos": 1,
+    "superficie_m2": 45.0,
+    "direccion": "A Pasos Metro Toesca, Arriendo Departamento 1D 1B + Bodega",
+    "comuna": "Santiago",
+    "barrio": "",
+    "corredor": null,
+    "plazo_entrega": "",
+    "imagen": "https://chilepropiedades.cl/imagenes/publicacion/0/6e827ae0-f869-4502-bbdd-b2ba73ac505e.jpeg",
+    "lat": null,
+    "lng": null,
+    "id": "30e9d6a1f498b091",
+    "extraido_en": "2026-12-17T13:50:13"
   },
   {
     "fuente": "chilepropiedades",
@@ -1299,7 +1299,7 @@
     "lat": null,
     "lng": null,
     "id": "34707ee5fa1b3828",
-    "extraido_en": "2026-12-16T10:52:37"
+    "extraido_en": "2026-12-17T13:50:13"
   },
   {
     "fuente": "chilepropiedades",
@@ -1320,7 +1320,7 @@
     "lat": null,
     "lng": null,
     "id": "bd8abec146cad405",
-    "extraido_en": "2026-12-16T10:52:37"
+    "extraido_en": "2026-12-17T13:50:13"
   },
   {
     "fuente": "chilepropiedades",
@@ -1341,7 +1341,7 @@
     "lat": null,
     "lng": null,
     "id": "f8a0823cdeb01dea",
-    "extraido_en": "2026-12-16T10:52:37"
+    "extraido_en": "2026-12-17T13:50:13"
   },
   {
     "fuente": "chilepropiedades",
@@ -1362,7 +1362,7 @@
     "lat": null,
     "lng": null,
     "id": "51d4301744949404",
-    "extraido_en": "2026-12-16T10:52:37"
+    "extraido_en": "2026-12-17T13:50:13"
   },
   {
     "fuente": "chilepropiedades",
@@ -1383,7 +1383,7 @@
     "lat": null,
     "lng": null,
     "id": "f329cf57f8bc39a2",
-    "extraido_en": "2026-12-16T10:52:37"
+    "extraido_en": "2026-12-17T13:50:13"
   },
   {
     "fuente": "chilepropiedades",
@@ -1404,7 +1404,7 @@
     "lat": null,
     "lng": null,
     "id": "f5017df8ead67204",
-    "extraido_en": "2026-12-16T10:52:37"
+    "extraido_en": "2026-12-17T13:50:13"
   },
   {
     "fuente": "chilepropiedades",
@@ -1425,7 +1425,7 @@
     "lat": null,
     "lng": null,
     "id": "5f04bbd5de283f89",
-    "extraido_en": "2026-12-16T10:52:37"
+    "extraido_en": "2026-12-17T13:50:13"
   },
   {
     "fuente": "chilepropiedades",
@@ -1446,7 +1446,7 @@
     "lat": null,
     "lng": null,
     "id": "9726f665740a15d5",
-    "extraido_en": "2026-12-16T10:52:37"
+    "extraido_en": "2026-12-17T13:50:13"
   },
   {
     "fuente": "chilepropiedades",
@@ -1467,7 +1467,7 @@
     "lat": null,
     "lng": null,
     "id": "00aefb391d2d96c1",
-    "extraido_en": "2026-12-16T10:52:37"
+    "extraido_en": "2026-12-17T13:50:13"
   },
   {
     "fuente": "chilepropiedades",
@@ -1488,7 +1488,7 @@
     "lat": null,
     "lng": null,
     "id": "f734cb0ea123e062",
-    "extraido_en": "2026-12-16T10:52:40"
+    "extraido_en": "2026-12-17T13:50:15"
   },
   {
     "fuente": "chilepropiedades",
@@ -1509,7 +1509,7 @@
     "lat": null,
     "lng": null,
     "id": "d0ee5b0dccf0efca",
-    "extraido_en": "2026-12-16T10:52:40"
+    "extraido_en": "2026-12-17T13:50:15"
   },
   {
     "fuente": "chilepropiedades",
@@ -1530,7 +1530,7 @@
     "lat": null,
     "lng": null,
     "id": "f56da4a83120a8d0",
-    "extraido_en": "2026-12-16T10:52:40"
+    "extraido_en": "2026-12-17T13:50:15"
   },
   {
     "fuente": "chilepropiedades",
@@ -1551,7 +1551,7 @@
     "lat": null,
     "lng": null,
     "id": "46578b718b0e8f3c",
-    "extraido_en": "2026-12-16T10:52:40"
+    "extraido_en": "2026-12-17T13:50:15"
   },
   {
     "fuente": "chilepropiedades",
@@ -1572,7 +1572,7 @@
     "lat": null,
     "lng": null,
     "id": "2ed676c4f8b68be9",
-    "extraido_en": "2026-12-16T10:52:40"
+    "extraido_en": "2026-12-17T13:50:15"
   },
   {
     "fuente": "chilepropiedades",
@@ -1593,7 +1593,7 @@
     "lat": null,
     "lng": null,
     "id": "34de34d0508792f2",
-    "extraido_en": "2026-12-16T10:52:40"
+    "extraido_en": "2026-12-17T13:50:15"
   },
   {
     "fuente": "chilepropiedades",
@@ -1614,7 +1614,7 @@
     "lat": null,
     "lng": null,
     "id": "9bb1f17fd1e97a75",
-    "extraido_en": "2026-12-16T10:52:40"
+    "extraido_en": "2026-12-17T13:50:15"
   },
   {
     "fuente": "chilepropiedades",
@@ -1635,7 +1635,7 @@
     "lat": null,
     "lng": null,
     "id": "88782a39aad08ee7",
-    "extraido_en": "2026-12-16T10:52:40"
+    "extraido_en": "2026-12-17T13:50:15"
   },
   {
     "fuente": "chilepropiedades",
@@ -1656,7 +1656,7 @@
     "lat": null,
     "lng": null,
     "id": "370b32d69b20dc3c",
-    "extraido_en": "2026-12-16T10:52:40"
+    "extraido_en": "2026-12-17T13:50:15"
   },
   {
     "fuente": "chilepropiedades",
@@ -1677,7 +1677,7 @@
     "lat": null,
     "lng": null,
     "id": "41d62dbf6d48a619",
-    "extraido_en": "2026-12-16T10:52:40"
+    "extraido_en": "2026-12-17T13:50:15"
   },
   {
     "fuente": "chilepropiedades",
@@ -1698,7 +1698,7 @@
     "lat": null,
     "lng": null,
     "id": "4f9e840622f62aba",
-    "extraido_en": "2026-12-16T10:52:42"
+    "extraido_en": "2026-12-17T13:50:18"
   },
   {
     "fuente": "chilepropiedades",
@@ -1719,7 +1719,7 @@
     "lat": null,
     "lng": null,
     "id": "5ca48b99bdd48799",
-    "extraido_en": "2026-12-16T10:52:42"
+    "extraido_en": "2026-12-17T13:50:18"
   },
   {
     "fuente": "chilepropiedades",
@@ -1740,7 +1740,7 @@
     "lat": null,
     "lng": null,
     "id": "7311048825638627",
-    "extraido_en": "2026-12-16T10:52:42"
+    "extraido_en": "2026-12-17T13:50:18"
   },
   {
     "fuente": "chilepropiedades",
@@ -1761,7 +1761,7 @@
     "lat": null,
     "lng": null,
     "id": "e66f31ecc1607e57",
-    "extraido_en": "2026-12-16T10:52:42"
+    "extraido_en": "2026-12-17T13:50:18"
   },
   {
     "fuente": "chilepropiedades",
@@ -1782,7 +1782,7 @@
     "lat": null,
     "lng": null,
     "id": "005b55b59ee6acc3",
-    "extraido_en": "2026-12-16T10:52:42"
+    "extraido_en": "2026-12-17T13:50:18"
   },
   {
     "fuente": "chilepropiedades",
@@ -1803,7 +1803,7 @@
     "lat": null,
     "lng": null,
     "id": "ceb719a2ca16b778",
-    "extraido_en": "2026-12-16T10:52:42"
+    "extraido_en": "2026-12-17T13:50:18"
   },
   {
     "fuente": "chilepropiedades",
@@ -1824,7 +1824,7 @@
     "lat": null,
     "lng": null,
     "id": "bd3453f4d88156b2",
-    "extraido_en": "2026-12-16T10:52:42"
+    "extraido_en": "2026-12-17T13:50:18"
   },
   {
     "fuente": "chilepropiedades",
@@ -1845,7 +1845,7 @@
     "lat": null,
     "lng": null,
     "id": "abc1930677d650f1",
-    "extraido_en": "2026-12-16T10:52:42"
+    "extraido_en": "2026-12-17T13:50:18"
   },
   {
     "fuente": "chilepropiedades",
@@ -1866,28 +1866,7 @@
     "lat": null,
     "lng": null,
     "id": "bd268896072a2c4a",
-    "extraido_en": "2026-12-16T10:52:42"
-  },
-  {
-    "fuente": "chilepropiedades",
-    "url": "https://chilepropiedades.cl/ver-publicacion/arriendo-mensual/santiago/departamento/serrano-633/94396805",
-    "titulo": "Arriendo Depto. 1D/1B + Est y Bod - Santiago",
-    "precio_clp": 240000,
-    "precio_original": "$ 240.000",
-    "gastos_comunes_clp": null,
-    "dormitorios": 1,
-    "banos": 1,
-    "superficie_m2": 35.0,
-    "direccion": "Arriendo Depto. 1D/1B + Est y Bod - Santiago",
-    "comuna": "Santiago",
-    "barrio": "",
-    "corredor": null,
-    "plazo_entrega": "",
-    "imagen": "https://chilepropiedades.cl/imagenes/publicacion/0/31f2da16-3794-4dfe-a5ec-110c68bf1071-1793841888049.jpg",
-    "lat": null,
-    "lng": null,
-    "id": "cb3666933279893a",
-    "extraido_en": "2026-12-16T10:52:42"
+    "extraido_en": "2026-12-17T13:50:18"
   },
   {
     "fuente": "chilepropiedades",
@@ -1908,7 +1887,7 @@
     "lat": null,
     "lng": null,
     "id": "75e688c84e2d9513",
-    "extraido_en": "2026-12-16T10:52:44"
+    "extraido_en": "2026-12-17T13:50:18"
   },
   {
     "fuente": "chilepropiedades",
@@ -1929,7 +1908,7 @@
     "lat": null,
     "lng": null,
     "id": "f25903ac046a6f44",
-    "extraido_en": "2026-12-16T10:52:44"
+    "extraido_en": "2026-12-17T13:50:20"
   },
   {
     "fuente": "chilepropiedades",
@@ -1950,7 +1929,7 @@
     "lat": null,
     "lng": null,
     "id": "e058549fe55de164",
-    "extraido_en": "2026-12-16T10:52:44"
+    "extraido_en": "2026-12-17T13:50:20"
   },
   {
     "fuente": "chilepropiedades",
@@ -1971,7 +1950,7 @@
     "lat": null,
     "lng": null,
     "id": "8528632acbf9c0fb",
-    "extraido_en": "2026-12-16T10:52:44"
+    "extraido_en": "2026-12-17T13:50:20"
   },
   {
     "fuente": "chilepropiedades",
@@ -1992,7 +1971,7 @@
     "lat": null,
     "lng": null,
     "id": "3b8e8390c6f97e83",
-    "extraido_en": "2026-12-16T10:52:44"
+    "extraido_en": "2026-12-17T13:50:20"
   },
   {
     "fuente": "chilepropiedades",
@@ -2013,7 +1992,7 @@
     "lat": null,
     "lng": null,
     "id": "7d0cdfcdf32177ce",
-    "extraido_en": "2026-12-16T10:52:44"
+    "extraido_en": "2026-12-17T13:50:20"
   },
   {
     "fuente": "chilepropiedades",
@@ -2034,7 +2013,7 @@
     "lat": null,
     "lng": null,
     "id": "e30bbc8486cfc116",
-    "extraido_en": "2026-12-16T10:52:44"
+    "extraido_en": "2026-12-17T13:50:20"
   },
   {
     "fuente": "chilepropiedades",
@@ -2055,7 +2034,7 @@
     "lat": null,
     "lng": null,
     "id": "f0ebedd8a66e8a84",
-    "extraido_en": "2026-12-16T10:52:44"
+    "extraido_en": "2026-12-17T13:50:20"
   },
   {
     "fuente": "chilepropiedades",
@@ -2076,7 +2055,7 @@
     "lat": null,
     "lng": null,
     "id": "87f237c227f4dec4",
-    "extraido_en": "2026-12-16T10:52:44"
+    "extraido_en": "2026-12-17T13:50:20"
   },
   {
     "fuente": "chilepropiedades",
@@ -2097,7 +2076,28 @@
     "lat": null,
     "lng": null,
     "id": "c500974837173d35",
-    "extraido_en": "2026-12-16T10:52:44"
+    "extraido_en": "2026-12-17T13:50:20"
+  },
+  {
+    "fuente": "chilepropiedades",
+    "url": "https://chilepropiedades.cl/ver-publicacion/arriendo-mensual/santiago/departamento/carmen-566/144340926",
+    "titulo": "Se Arrienda Departamento 5 Cuadras Metro Santa Isabel",
+    "precio_clp": 370000,
+    "precio_original": "$ 370.000",
+    "gastos_comunes_clp": null,
+    "dormitorios": 2,
+    "banos": 2,
+    "superficie_m2": 48.0,
+    "direccion": "Se Arrienda Departamento 5 Cuadras Metro Santa Isabel",
+    "comuna": "Santiago",
+    "barrio": "",
+    "corredor": null,
+    "plazo_entrega": "",
+    "imagen": "https://chilepropiedades.cl/imagenes/publicacion/0/c1328460-f5e6-4e9c-b8a5-c6de2dec13f1.jpeg",
+    "lat": null,
+    "lng": null,
+    "id": "3cbde62025551cb9",
+    "extraido_en": "2026-12-17T13:50:20"
   },
   {
     "fuente": "chilepropiedades",
@@ -2118,28 +2118,7 @@
     "lat": null,
     "lng": null,
     "id": "967049f9065a5bc8",
-    "extraido_en": "2026-12-16T10:52:47"
-  },
-  {
-    "fuente": "chilepropiedades",
-    "url": "https://chilepropiedades.cl/ver-publicacion/arriendo-mensual/nunoa/departamento/bucalemu-4769/152720340",
-    "titulo": "Se Arrienda Departamento a Dos Cuadras del Metro Villa Frei",
-    "precio_clp": 710000,
-    "precio_original": "$ 710.000",
-    "gastos_comunes_clp": null,
-    "dormitorios": 3,
-    "banos": 1,
-    "superficie_m2": 85.0,
-    "direccion": "Se Arrienda Departamento a Dos Cuadras del Metro Villa Frei",
-    "comuna": "Ñuñoa",
-    "barrio": "",
-    "corredor": null,
-    "plazo_entrega": "",
-    "imagen": "https://chilepropiedades.cl/imagenes/publicacion/0/f0f560a1-f05d-475a-afb0-7b859eccc41e.jpeg",
-    "lat": null,
-    "lng": null,
-    "id": "ad3a105dafb5c09e",
-    "extraido_en": "2026-12-16T10:52:47"
+    "extraido_en": "2026-12-17T13:50:23"
   },
   {
     "fuente": "chilepropiedades",
@@ -2160,7 +2139,7 @@
     "lat": null,
     "lng": null,
     "id": "85e8b8a8f4ee3939",
-    "extraido_en": "2026-12-16T10:52:47"
+    "extraido_en": "2026-12-17T13:50:23"
   },
   {
     "fuente": "chilepropiedades",
@@ -2181,7 +2160,7 @@
     "lat": null,
     "lng": null,
     "id": "74c4b0e80bbe5c4a",
-    "extraido_en": "2026-12-16T10:52:47"
+    "extraido_en": "2026-12-17T13:50:23"
   },
   {
     "fuente": "chilepropiedades",
@@ -2202,7 +2181,7 @@
     "lat": null,
     "lng": null,
     "id": "516dad6993cbc7b8",
-    "extraido_en": "2026-12-16T10:52:47"
+    "extraido_en": "2026-12-17T13:50:23"
   },
   {
     "fuente": "chilepropiedades",
@@ -2223,7 +2202,7 @@
     "lat": null,
     "lng": null,
     "id": "6ec786a95026c8ec",
-    "extraido_en": "2026-12-16T10:52:47"
+    "extraido_en": "2026-12-17T13:50:23"
   },
   {
     "fuente": "chilepropiedades",
@@ -2244,7 +2223,7 @@
     "lat": null,
     "lng": null,
     "id": "22a1c8cd12550e80",
-    "extraido_en": "2026-12-16T10:52:47"
+    "extraido_en": "2026-12-17T13:50:23"
   },
   {
     "fuente": "chilepropiedades",
@@ -2265,7 +2244,7 @@
     "lat": null,
     "lng": null,
     "id": "27a56a472a0d3646",
-    "extraido_en": "2026-12-16T10:52:47"
+    "extraido_en": "2026-12-17T13:50:23"
   },
   {
     "fuente": "chilepropiedades",
@@ -2286,7 +2265,7 @@
     "lat": null,
     "lng": null,
     "id": "c4ffca2f1d943e90",
-    "extraido_en": "2026-12-16T10:52:47"
+    "extraido_en": "2026-12-17T13:50:23"
   },
   {
     "fuente": "chilepropiedades",
@@ -2307,7 +2286,7 @@
     "lat": null,
     "lng": null,
     "id": "0ae29722d15a2f99",
-    "extraido_en": "2026-12-16T10:52:47"
+    "extraido_en": "2026-12-17T13:50:23"
   },
   {
     "fuente": "chilepropiedades",
@@ -2328,7 +2307,7 @@
     "lat": null,
     "lng": null,
     "id": "739e83eb28fe0cc3",
-    "extraido_en": "2026-12-16T10:52:49"
+    "extraido_en": "2026-12-17T13:50:23"
   },
   {
     "fuente": "chilepropiedades",
@@ -2349,7 +2328,7 @@
     "lat": null,
     "lng": null,
     "id": "4fd590a3ff6b085f",
-    "extraido_en": "2026-12-16T10:52:49"
+    "extraido_en": "2026-12-17T13:50:26"
   },
   {
     "fuente": "chilepropiedades",
@@ -2370,7 +2349,7 @@
     "lat": null,
     "lng": null,
     "id": "6ac795e04b6f44c4",
-    "extraido_en": "2026-12-16T10:52:49"
+    "extraido_en": "2026-12-17T13:50:26"
   },
   {
     "fuente": "chilepropiedades",
@@ -2391,28 +2370,7 @@
     "lat": null,
     "lng": null,
     "id": "0c5ee1b4e118cd36",
-    "extraido_en": "2026-12-16T10:52:49"
-  },
-  {
-    "fuente": "chilepropiedades",
-    "url": "https://chilepropiedades.cl/ver-publicacion/arriendo-mensual/nunoa/departamento/exequiel-fernandez-2000/129878773",
-    "titulo": "Arriendo Depto, Ñuñoa",
-    "precio_clp": 433000,
-    "precio_original": "$ 433.000",
-    "gastos_comunes_clp": null,
-    "dormitorios": 1,
-    "banos": 1,
-    "superficie_m2": 33.09,
-    "direccion": "Arriendo Depto, Ñuñoa",
-    "comuna": "Ñuñoa",
-    "barrio": "",
-    "corredor": null,
-    "plazo_entrega": "",
-    "imagen": "https://chilepropiedades.cl/imagenes/publicacion/0/fd698c47-d298-401f-8d3c-ceac993b0a69.jpeg",
-    "lat": null,
-    "lng": null,
-    "id": "b25a7a61802c77f5",
-    "extraido_en": "2026-12-16T10:52:49"
+    "extraido_en": "2026-12-17T13:50:26"
   },
   {
     "fuente": "chilepropiedades",
@@ -2433,7 +2391,7 @@
     "lat": null,
     "lng": null,
     "id": "d6737507e0f6b9f5",
-    "extraido_en": "2026-12-16T10:52:49"
+    "extraido_en": "2026-12-17T13:50:26"
   },
   {
     "fuente": "chilepropiedades",
@@ -2454,7 +2412,7 @@
     "lat": null,
     "lng": null,
     "id": "98a5769238e34022",
-    "extraido_en": "2026-12-16T10:52:49"
+    "extraido_en": "2026-12-17T13:50:26"
   },
   {
     "fuente": "chilepropiedades",
@@ -2475,7 +2433,7 @@
     "lat": null,
     "lng": null,
     "id": "8b3ce9d26c7e7dfa",
-    "extraido_en": "2026-12-16T10:52:49"
+    "extraido_en": "2026-12-17T13:50:26"
   },
   {
     "fuente": "chilepropiedades",
@@ -2496,7 +2454,406 @@
     "lat": null,
     "lng": null,
     "id": "780145144684090f",
-    "extraido_en": "2026-12-16T10:52:49"
+    "extraido_en": "2026-12-17T13:50:26"
+  },
+  {
+    "fuente": "chilepropiedades",
+    "url": "https://chilepropiedades.cl/ver-publicacion/arriendo-mensual/nunoa/departamento/amplio-y-luminoso-depto-2-d-2-b-estac-y-bodega-193983/153354089",
+    "titulo": "En Ñuñoa",
+    "precio_clp": 780000,
+    "precio_original": "$ 780.000",
+    "gastos_comunes_clp": null,
+    "dormitorios": 2,
+    "banos": 2,
+    "superficie_m2": 72.0,
+    "direccion": "En Ñuñoa",
+    "comuna": "Ñuñoa",
+    "barrio": "",
+    "corredor": null,
+    "plazo_entrega": "",
+    "imagen": "https://chilepropiedades.cl/imagenes/publicacion/0/a8074e97-29c6-4a4a-a13d-33c7e3343415-1797524279021.jpg",
+    "lat": null,
+    "lng": null,
+    "id": "85bfc07552dd40a3",
+    "extraido_en": "2026-12-17T13:50:26"
+  },
+  {
+    "fuente": "chilepropiedades",
+    "url": "https://chilepropiedades.cl/ver-publicacion/arriendo-mensual/nunoa/departamento/zanartu-y-til-til/153352534",
+    "titulo": "Departamento en Arriendo en Zañartu y Til Til",
+    "precio_clp": 360000,
+    "precio_original": "$ 360.000",
+    "gastos_comunes_clp": null,
+    "dormitorios": 1,
+    "banos": 1,
+    "superficie_m2": 37.0,
+    "direccion": "Departamento en Arriendo en Zañartu y Til Til",
+    "comuna": "Ñuñoa",
+    "barrio": "",
+    "corredor": null,
+    "plazo_entrega": "",
+    "imagen": "https://chilepropiedades.cl/imagenes/publicacion/0/7abeced0-87c7-4efa-91f4-25b23d0cce14-1797522446077.jpg",
+    "lat": null,
+    "lng": null,
+    "id": "41f3e7c61b6eb967",
+    "extraido_en": "2026-12-17T13:50:26"
+  },
+  {
+    "fuente": "chilepropiedades",
+    "url": "https://chilepropiedades.cl/ver-publicacion/arriendo-mensual/nunoa/departamento/moderno-depto-con-excelente-conectividad-193974/153348651",
+    "titulo": "En Ñuñoa",
+    "precio_clp": 630000,
+    "precio_original": "$ 630.000",
+    "gastos_comunes_clp": null,
+    "dormitorios": 2,
+    "banos": 1,
+    "superficie_m2": 60.0,
+    "direccion": "En Ñuñoa",
+    "comuna": "Ñuñoa",
+    "barrio": "",
+    "corredor": null,
+    "plazo_entrega": "",
+    "imagen": "https://chilepropiedades.cl/imagenes/publicacion/0/9fd18e84-b5c7-4e76-887b-f127bb5c39ed-1797513991330.jpg",
+    "lat": null,
+    "lng": null,
+    "id": "45020618a02270a5",
+    "extraido_en": "2026-12-17T13:50:26"
+  },
+  {
+    "fuente": "chilepropiedades",
+    "url": "https://chilepropiedades.cl/ver-publicacion/arriendo-mensual/nunoa/departamento/metro-santa-lucia/153338230",
+    "titulo": "Departamento en Arriendo en Metro Santa Lucia",
+    "precio_clp": 300000,
+    "precio_original": "$ 300.000",
+    "gastos_comunes_clp": null,
+    "dormitorios": 1,
+    "banos": 1,
+    "superficie_m2": 38.0,
+    "direccion": "Departamento en Arriendo en Metro Santa Lucia",
+    "comuna": "Ñuñoa",
+    "barrio": "",
+    "corredor": null,
+    "plazo_entrega": "",
+    "imagen": "https://chilepropiedades.cl/imagenes/publicacion/0/5c456949-762c-4f3f-81e4-29a44b527816-1797497055220.jpg",
+    "lat": null,
+    "lng": null,
+    "id": "92adbd9af402653a",
+    "extraido_en": "2026-12-17T13:50:28"
+  },
+  {
+    "fuente": "chilepropiedades",
+    "url": "https://chilepropiedades.cl/ver-publicacion/arriendo-mensual/nunoa/departamento/metro-rodrigo-de-araya/153338126",
+    "titulo": "Departamento en Arriendo en Metro Rodrigo de Araya",
+    "precio_clp": 390000,
+    "precio_original": "$ 390.000",
+    "gastos_comunes_clp": null,
+    "dormitorios": 1,
+    "banos": 1,
+    "superficie_m2": 33.0,
+    "direccion": "Departamento en Arriendo en Metro Rodrigo de Araya",
+    "comuna": "Ñuñoa",
+    "barrio": "",
+    "corredor": null,
+    "plazo_entrega": "",
+    "imagen": "https://chilepropiedades.cl/imagenes/publicacion/0/73afaaab-59a9-4085-9d53-c655f753978a-1797496917607.jpg",
+    "lat": null,
+    "lng": null,
+    "id": "564d47c9b2d30039",
+    "extraido_en": "2026-12-17T13:50:28"
+  },
+  {
+    "fuente": "chilepropiedades",
+    "url": "https://chilepropiedades.cl/ver-publicacion/arriendo-mensual/nunoa/departamento/metro-nuble/153338066",
+    "titulo": "Departamento en Arriendo en Metro Ñuble",
+    "precio_clp": 415000,
+    "precio_original": "$ 415.000",
+    "gastos_comunes_clp": null,
+    "dormitorios": 1,
+    "banos": 1,
+    "superficie_m2": 40.0,
+    "direccion": "Departamento en Arriendo en Metro Ñuble",
+    "comuna": "Ñuñoa",
+    "barrio": "",
+    "corredor": null,
+    "plazo_entrega": "",
+    "imagen": "https://chilepropiedades.cl/imagenes/publicacion/0/8391c672-7219-4a43-8928-d98299e455ab-1797496835638.jpg",
+    "lat": null,
+    "lng": null,
+    "id": "e9102d064ae80911",
+    "extraido_en": "2026-12-17T13:50:28"
+  },
+  {
+    "fuente": "chilepropiedades",
+    "url": "https://chilepropiedades.cl/ver-publicacion/arriendo-mensual/nunoa/departamento/metro-rodrigo-de-araya/153338007",
+    "titulo": "Departamento en Arriendo en Metro Rodrigo de Araya",
+    "precio_clp": 420000,
+    "precio_original": "$ 420.000",
+    "gastos_comunes_clp": null,
+    "dormitorios": 1,
+    "banos": 1,
+    "superficie_m2": 33.0,
+    "direccion": "Departamento en Arriendo en Metro Rodrigo de Araya",
+    "comuna": "Ñuñoa",
+    "barrio": "",
+    "corredor": null,
+    "plazo_entrega": "",
+    "imagen": "https://chilepropiedades.cl/imagenes/publicacion/0/f84b8a75-f939-4ac5-8751-2de72158e804-1797496760300.jpg",
+    "lat": null,
+    "lng": null,
+    "id": "0954a0a8839b2bd1",
+    "extraido_en": "2026-12-17T13:50:28"
+  },
+  {
+    "fuente": "chilepropiedades",
+    "url": "https://chilepropiedades.cl/ver-publicacion/arriendo-mensual/nunoa/departamento/metro-irarazaval/153337971",
+    "titulo": "Departamento en Arriendo en Metro Irarazaval",
+    "precio_clp": 474000,
+    "precio_original": "UF 12",
+    "gastos_comunes_clp": null,
+    "dormitorios": 1,
+    "banos": 1,
+    "superficie_m2": 39.0,
+    "direccion": "Departamento en Arriendo en Metro Irarazaval",
+    "comuna": "Ñuñoa",
+    "barrio": "",
+    "corredor": null,
+    "plazo_entrega": "",
+    "imagen": "https://chilepropiedades.cl/imagenes/publicacion/0/b70990a2-bd6c-40be-9b39-2cf64a209660-1797496702472.jpg",
+    "lat": null,
+    "lng": null,
+    "id": "d53b7a5e5a701c7b",
+    "extraido_en": "2026-12-17T13:50:28"
+  },
+  {
+    "fuente": "chilepropiedades",
+    "url": "https://chilepropiedades.cl/ver-publicacion/arriendo-mensual/nunoa/departamento/metro-rodrigo-de-araya/153337868",
+    "titulo": "Departamento en Arriendo en Metro Rodrigo de Araya",
+    "precio_clp": 520000,
+    "precio_original": "$ 520.000",
+    "gastos_comunes_clp": null,
+    "dormitorios": 2,
+    "banos": 2,
+    "superficie_m2": 65.0,
+    "direccion": "Departamento en Arriendo en Metro Rodrigo de Araya",
+    "comuna": "Ñuñoa",
+    "barrio": "",
+    "corredor": null,
+    "plazo_entrega": "",
+    "imagen": "https://chilepropiedades.cl/imagenes/publicacion/0/dfb7d7ed-dfe1-482f-a88d-f679dd2b888d-1797496551465.jpg",
+    "lat": null,
+    "lng": null,
+    "id": "54f99deb177a936a",
+    "extraido_en": "2026-12-17T13:50:28"
+  },
+  {
+    "fuente": "chilepropiedades",
+    "url": "https://chilepropiedades.cl/ver-publicacion/arriendo-mensual/nunoa/departamento/metro-nuble/153337832",
+    "titulo": "Departamento en Arriendo en Metro Ñuble",
+    "precio_clp": 550000,
+    "precio_original": "$ 550.000",
+    "gastos_comunes_clp": null,
+    "dormitorios": 2,
+    "banos": 1,
+    "superficie_m2": 56.0,
+    "direccion": "Departamento en Arriendo en Metro Ñuble",
+    "comuna": "Ñuñoa",
+    "barrio": "",
+    "corredor": null,
+    "plazo_entrega": "",
+    "imagen": "https://chilepropiedades.cl/imagenes/publicacion/0/8ecb7d0e-6c82-408a-a543-f62ee020c661-1797496497339.jpg",
+    "lat": null,
+    "lng": null,
+    "id": "76c302f5a148021e",
+    "extraido_en": "2026-12-17T13:50:28"
+  },
+  {
+    "fuente": "chilepropiedades",
+    "url": "https://chilepropiedades.cl/ver-publicacion/arriendo-mensual/nunoa/departamento/metro-rodrigo-de-araya/153337736",
+    "titulo": "Departamento en Arriendo en Metro Rodrigo de Araya",
+    "precio_clp": 500000,
+    "precio_original": "$ 500.000",
+    "gastos_comunes_clp": null,
+    "dormitorios": 2,
+    "banos": 1,
+    "superficie_m2": 55.0,
+    "direccion": "Departamento en Arriendo en Metro Rodrigo de Araya",
+    "comuna": "Ñuñoa",
+    "barrio": "",
+    "corredor": null,
+    "plazo_entrega": "",
+    "imagen": "https://chilepropiedades.cl/imagenes/publicacion/0/be59b37d-99d3-4bc3-93d0-f0831fef2550-1797496361530.jpg",
+    "lat": null,
+    "lng": null,
+    "id": "e20d38242eea94e5",
+    "extraido_en": "2026-12-17T13:50:28"
+  },
+  {
+    "fuente": "chilepropiedades",
+    "url": "https://chilepropiedades.cl/ver-publicacion/arriendo-mensual/nunoa/departamento/dpto-hamburgo/153337703",
+    "titulo": "Departamento en Arriendo en Dpto Hamburgo",
+    "precio_clp": 580000,
+    "precio_original": "$ 580.000",
+    "gastos_comunes_clp": null,
+    "dormitorios": 1,
+    "banos": 1,
+    "superficie_m2": 35.0,
+    "direccion": "Departamento en Arriendo en Dpto Hamburgo",
+    "comuna": "Ñuñoa",
+    "barrio": "",
+    "corredor": null,
+    "plazo_entrega": "",
+    "imagen": "https://chilepropiedades.cl/imagenes/publicacion/0/c84150b2-8e5b-4993-a63f-6881b374a3cc-1797496312016.jpg",
+    "lat": null,
+    "lng": null,
+    "id": "ebfc2ea55880428a",
+    "extraido_en": "2026-12-17T13:50:28"
+  },
+  {
+    "fuente": "chilepropiedades",
+    "url": "https://chilepropiedades.cl/ver-publicacion/arriendo-mensual/nunoa/departamento/entre-rodrigo-de-araya-y-maraton-francisco-de-paula-2024/153336508",
+    "titulo": "Departamento en Arriendo en Entre Rodrigo de Araya y Maraton Fran...",
+    "precio_clp": 480000,
+    "precio_original": "$ 480.000",
+    "gastos_comunes_clp": null,
+    "dormitorios": 2,
+    "banos": 2,
+    "superficie_m2": 49.0,
+    "direccion": "Departamento en Arriendo en Entre Rodrigo de Araya y Maraton Fran...",
+    "comuna": "Ñuñoa",
+    "barrio": "",
+    "corredor": null,
+    "plazo_entrega": "",
+    "imagen": "https://chilepropiedades.cl/imagenes/publicacion/0/b93c0c03-1da6-4fbc-a5fc-d390c9fc6e20-1797494473252.jpg",
+    "lat": null,
+    "lng": null,
+    "id": "48a3b4822a94371f",
+    "extraido_en": "2026-12-17T13:50:28"
+  },
+  {
+    "fuente": "chilepropiedades",
+    "url": "https://chilepropiedades.cl/ver-publicacion/arriendo-mensual/nunoa/departamento/metro-nunoa/153336186",
+    "titulo": "Departamento en Arriendo en Metro Ñuñoa",
+    "precio_clp": 830000,
+    "precio_original": "$ 830.000",
+    "gastos_comunes_clp": null,
+    "dormitorios": 2,
+    "banos": 2,
+    "superficie_m2": 69.0,
+    "direccion": "Departamento en Arriendo en Metro Ñuñoa",
+    "comuna": "Ñuñoa",
+    "barrio": "",
+    "corredor": null,
+    "plazo_entrega": "",
+    "imagen": "https://chilepropiedades.cl/imagenes/publicacion/0/abf10052-9718-4413-8c95-778d8925457f-1797493685323.jpg",
+    "lat": null,
+    "lng": null,
+    "id": "2d334c07f4f93812",
+    "extraido_en": "2026-12-17T13:50:31"
+  },
+  {
+    "fuente": "chilepropiedades",
+    "url": "https://chilepropiedades.cl/ver-publicacion/arriendo-mensual/nunoa/departamento/dpto-3d-2b-est-bod-augusto-villanueva-20-nunoa/153330492",
+    "titulo": "Dpto 3d + 2b + est + bod augusto villanueva 20 ñuñoa, Ñuñoa",
+    "precio_clp": 930000,
+    "precio_original": "$ 930.000",
+    "gastos_comunes_clp": null,
+    "dormitorios": 3,
+    "banos": 2,
+    "superficie_m2": 94.0,
+    "direccion": "Dpto 3d + 2b + est + bod augusto villanueva 20 ñuñoa, Ñuñoa",
+    "comuna": "Ñuñoa",
+    "barrio": "",
+    "corredor": null,
+    "plazo_entrega": "",
+    "imagen": "https://chilepropiedades.cl/imagenes/publicacion/0/40da3de7-1452-4433-a669-6db254496bca-1797485162684.jpg",
+    "lat": null,
+    "lng": null,
+    "id": "6807360f39b69566",
+    "extraido_en": "2026-12-17T13:50:31"
+  },
+  {
+    "fuente": "chilepropiedades",
+    "url": "https://chilepropiedades.cl/ver-publicacion/arriendo-mensual/nunoa/departamento/garcia-valenzuela-055/153236754",
+    "titulo": "Depto. 1 Dorm. 1 Bn. en Ñuñoa",
+    "precio_clp": 390000,
+    "precio_original": "$ 390.000",
+    "gastos_comunes_clp": null,
+    "dormitorios": 1,
+    "banos": 1,
+    "superficie_m2": 38.0,
+    "direccion": "Depto. 1 Dorm. 1 Bn. en Ñuñoa",
+    "comuna": "Ñuñoa",
+    "barrio": "",
+    "corredor": null,
+    "plazo_entrega": "",
+    "imagen": "https://chilepropiedades.cl/imagenes/publicacion/0/5010b3b5-4546-435b-a41f-bf7e3b83081d-1797474327453.jpg",
+    "lat": null,
+    "lng": null,
+    "id": "cace760145bdf96b",
+    "extraido_en": "2026-12-17T13:50:31"
+  },
+  {
+    "fuente": "chilepropiedades",
+    "url": "https://chilepropiedades.cl/ver-publicacion/arriendo-mensual/nunoa/departamento/francisco-de-paula-2024-nunoa-santiago-metropolitan-region-7750000-chile/153234324",
+    "titulo": "Francisco De Paula 2024, Ñuñoa, Santiago Metropolitan Region 7750000, Chile, Ñuñoa",
+    "precio_clp": 460000,
+    "precio_original": "$ 460.000",
+    "gastos_comunes_clp": null,
+    "dormitorios": 1,
+    "banos": 1,
+    "superficie_m2": 42.0,
+    "direccion": "Francisco De Paula 2024, Ñuñoa, Santiago Metropolitan Region 7750000, Chile, Ñuñoa",
+    "comuna": "Ñuñoa",
+    "barrio": "",
+    "corredor": null,
+    "plazo_entrega": "",
+    "imagen": "https://chilepropiedades.cl/imagenes/publicacion/0/77bced73-0ade-4d96-b23c-448bbac147ea-1797469515415.jpg",
+    "lat": null,
+    "lng": null,
+    "id": "59f9eae986981d77",
+    "extraido_en": "2026-12-17T13:50:31"
+  },
+  {
+    "fuente": "chilepropiedades",
+    "url": "https://chilepropiedades.cl/ver-publicacion/arriendo-mensual/nunoa/departamento/gral-jose-artigas-2896/153220070",
+    "titulo": "Departamento con Gran Conectividad",
+    "precio_clp": 553000,
+    "precio_original": "UF 14",
+    "gastos_comunes_clp": null,
+    "dormitorios": 1,
+    "banos": 1,
+    "superficie_m2": 43.27,
+    "direccion": "Departamento con Gran Conectividad",
+    "comuna": "Ñuñoa",
+    "barrio": "",
+    "corredor": null,
+    "plazo_entrega": "",
+    "imagen": "https://chilepropiedades.cl/imagenes/publicacion/0/4adcbafb-45e4-411f-baa8-ee30ba3bceee.jpeg",
+    "lat": null,
+    "lng": null,
+    "id": "ac63925531077f91",
+    "extraido_en": "2026-12-17T13:50:31"
+  },
+  {
+    "fuente": "chilepropiedades",
+    "url": "https://chilepropiedades.cl/ver-publicacion/arriendo-mensual/nunoa/departamento/arriendo-depto-1d-1b-1e-irarrazaval-5000/153219932",
+    "titulo": "Arriendo depto 1d 1b 1e irarrazaval 5000, Ñuñoa",
+    "precio_clp": 500000,
+    "precio_original": "$ 500.000",
+    "gastos_comunes_clp": null,
+    "dormitorios": 1,
+    "banos": 1,
+    "superficie_m2": 44.0,
+    "direccion": "Arriendo depto 1d 1b 1e irarrazaval 5000, Ñuñoa",
+    "comuna": "Ñuñoa",
+    "barrio": "",
+    "corredor": null,
+    "plazo_entrega": "",
+    "imagen": "https://chilepropiedades.cl/imagenes/publicacion/0/e8ef7e64-0025-4489-b993-7dabd12d11ab-1797523707422.jpg",
+    "lat": null,
+    "lng": null,
+    "id": "55e58dfe7f9ae6b4",
+    "extraido_en": "2026-12-17T13:50:31"
   },
   {
     "fuente": "chilepropiedades",
@@ -2517,7 +2874,7 @@
     "lat": null,
     "lng": null,
     "id": "b3c6b683b881dae5",
-    "extraido_en": "2026-12-16T10:52:49"
+    "extraido_en": "2026-12-17T13:50:31"
   },
   {
     "fuente": "chilepropiedades",
@@ -2538,28 +2895,49 @@
     "lat": null,
     "lng": null,
     "id": "245d51302bd89603",
-    "extraido_en": "2026-12-16T10:52:52"
+    "extraido_en": "2026-12-17T13:50:31"
   },
   {
     "fuente": "chilepropiedades",
-    "url": "https://chilepropiedades.cl/ver-publicacion/arriendo-mensual/nunoa/departamento/amplio-y-luminoso-depto-2-d-2-b-estac-y-bodega-193829/153123054",
+    "url": "https://chilepropiedades.cl/ver-publicacion/arriendo-mensual/nunoa/departamento/marchant-pereira-3360/146165476",
+    "titulo": "Departamento Ñuñoa 1 Dormitorio 1 Baño",
+    "precio_clp": 550000,
+    "precio_original": "$ 550.000",
+    "gastos_comunes_clp": null,
+    "dormitorios": 1,
+    "banos": 1,
+    "superficie_m2": 40.0,
+    "direccion": "Departamento Ñuñoa 1 Dormitorio 1 Baño",
+    "comuna": "Ñuñoa",
+    "barrio": "",
+    "corredor": null,
+    "plazo_entrega": "",
+    "imagen": "https://chilepropiedades.cl/imagenes/publicacion/0/24f8c2e5-0e32-41a7-95b8-560d41307ada-1793098822168.jpg",
+    "lat": null,
+    "lng": null,
+    "id": "335b776c5c3ce545",
+    "extraido_en": "2026-12-17T13:50:31"
+  },
+  {
+    "fuente": "chilepropiedades",
+    "url": "https://chilepropiedades.cl/ver-publicacion/arriendo-mensual/nunoa/departamento/dpto-2-dormitorios-2-banos-metro-irarrazabal-15933/27954823",
     "titulo": "En Ñuñoa",
-    "precio_clp": 800000,
-    "precio_original": "$ 800.000",
+    "precio_clp": 390000,
+    "precio_original": "$ 390.000",
     "gastos_comunes_clp": null,
     "dormitorios": 2,
     "banos": 2,
-    "superficie_m2": 72.0,
+    "superficie_m2": 40.0,
     "direccion": "En Ñuñoa",
     "comuna": "Ñuñoa",
     "barrio": "",
     "corredor": null,
     "plazo_entrega": "",
-    "imagen": "https://chilepropiedades.cl/imagenes/publicacion/0/f0cf3cee-cf60-4c92-8e99-ef3b31c8f8be-1797423448300.jpg",
+    "imagen": "https://chilepropiedades.cl/imagenes/publicacion/0/f2a3dec2-db7f-4e39-b928-81967f1f63b2-1797431388520.jpg",
     "lat": null,
     "lng": null,
-    "id": "9818a2041fabace8",
-    "extraido_en": "2026-12-16T10:52:52"
+    "id": "180fb600cecd84c0",
+    "extraido_en": "2026-12-17T13:50:31"
   },
   {
     "fuente": "chilepropiedades",
@@ -2580,7 +2958,7 @@
     "lat": null,
     "lng": null,
     "id": "b53e8aaf7a06c8e1",
-    "extraido_en": "2026-12-16T10:52:52"
+    "extraido_en": "2026-12-17T13:50:33"
   },
   {
     "fuente": "chilepropiedades",
@@ -2601,7 +2979,7 @@
     "lat": null,
     "lng": null,
     "id": "b485b22844003413",
-    "extraido_en": "2026-12-16T10:52:52"
+    "extraido_en": "2026-12-17T13:50:33"
   },
   {
     "fuente": "chilepropiedades",
@@ -2622,7 +3000,7 @@
     "lat": null,
     "lng": null,
     "id": "a3b1e46f4212b907",
-    "extraido_en": "2026-12-16T10:52:52"
+    "extraido_en": "2026-12-17T13:50:33"
   },
   {
     "fuente": "chilepropiedades",
@@ -2643,7 +3021,7 @@
     "lat": null,
     "lng": null,
     "id": "94159f4524e8fbbd",
-    "extraido_en": "2026-12-16T10:52:52"
+    "extraido_en": "2026-12-17T13:50:33"
   },
   {
     "fuente": "chilepropiedades",
@@ -2664,7 +3042,7 @@
     "lat": null,
     "lng": null,
     "id": "ecf56db1d1729c23",
-    "extraido_en": "2026-12-16T10:52:52"
+    "extraido_en": "2026-12-17T13:50:33"
   },
   {
     "fuente": "chilepropiedades",
@@ -2685,7 +3063,7 @@
     "lat": null,
     "lng": null,
     "id": "8454c1cf3b097272",
-    "extraido_en": "2026-12-16T10:52:52"
+    "extraido_en": "2026-12-17T13:50:33"
   },
   {
     "fuente": "chilepropiedades",
@@ -2706,7 +3084,7 @@
     "lat": null,
     "lng": null,
     "id": "22c0a63f32eddb88",
-    "extraido_en": "2026-12-16T10:52:52"
+    "extraido_en": "2026-12-17T13:50:33"
   },
   {
     "fuente": "chilepropiedades",
@@ -2727,7 +3105,7 @@
     "lat": null,
     "lng": null,
     "id": "001c16a1295ba756",
-    "extraido_en": "2026-12-16T10:52:52"
+    "extraido_en": "2026-12-17T13:50:33"
   },
   {
     "fuente": "chilepropiedades",
@@ -2748,14 +3126,14 @@
     "lat": null,
     "lng": null,
     "id": "1d880307d67036ab",
-    "extraido_en": "2026-12-16T10:52:54"
+    "extraido_en": "2026-12-17T13:50:33"
   },
   {
     "fuente": "chilepropiedades",
     "url": "https://chilepropiedades.cl/ver-publicacion/arriendo-mensual/nunoa/departamento/avda-rodrigo-de-araya-zanartu-til-til-nunoa/153069057",
     "titulo": "Excelente Dpto. Mariposa 2D 2B y Estacionamiento en Metro Rodrigo...",
-    "precio_clp": 550000,
-    "precio_original": "$ 550.000",
+    "precio_clp": 560000,
+    "precio_original": "$ 560.000",
     "gastos_comunes_clp": null,
     "dormitorios": 2,
     "banos": 2,
@@ -2769,384 +3147,6 @@
     "lat": null,
     "lng": null,
     "id": "56987e0878b74ff5",
-    "extraido_en": "2026-12-16T10:52:54"
-  },
-  {
-    "fuente": "chilepropiedades",
-    "url": "https://chilepropiedades.cl/ver-publicacion/arriendo-mensual/nunoa/departamento/jose-pedro-alessandri-las-encinas/153065487",
-    "titulo": "Departamento en Arriendo en José Pedro Alessandri / Las Encinas",
-    "precio_clp": 650000,
-    "precio_original": "$ 650.000",
-    "gastos_comunes_clp": null,
-    "dormitorios": 2,
-    "banos": 2,
-    "superficie_m2": 68.0,
-    "direccion": "Departamento en Arriendo en José Pedro Alessandri / Las Encinas",
-    "comuna": "Ñuñoa",
-    "barrio": "",
-    "corredor": null,
-    "plazo_entrega": "",
-    "imagen": "https://chilepropiedades.cl/imagenes/publicacion/0/0b329b8f-7690-4134-93f2-238c9b32efc0-1797364351560.jpg",
-    "lat": null,
-    "lng": null,
-    "id": "98c5988599557371",
-    "extraido_en": "2026-12-16T10:52:54"
-  },
-  {
-    "fuente": "chilepropiedades",
-    "url": "https://chilepropiedades.cl/ver-publicacion/arriendo-mensual/nunoa/departamento/metro-estadio-nacional/49869658",
-    "titulo": "Departamento en Arriendo en Metro Estadio Nacional",
-    "precio_clp": 400000,
-    "precio_original": "$ 400.000",
-    "gastos_comunes_clp": null,
-    "dormitorios": 1,
-    "banos": 1,
-    "superficie_m2": 40.21,
-    "direccion": "Departamento en Arriendo en Metro Estadio Nacional",
-    "comuna": "Ñuñoa",
-    "barrio": "",
-    "corredor": null,
-    "plazo_entrega": "",
-    "imagen": "https://chilepropiedades.cl/imagenes/publicacion/0/204d82ba-27b9-4e75-8726-840d5fbe3abc-1797424153471.jpg",
-    "lat": null,
-    "lng": null,
-    "id": "be27ee219cc4e1ec",
-    "extraido_en": "2026-12-16T10:52:54"
-  },
-  {
-    "fuente": "chilepropiedades",
-    "url": "https://chilepropiedades.cl/ver-publicacion/arriendo-mensual/nunoa/departamento/coventry-coventry-47/153062455",
-    "titulo": "Arriendo Departamento 1hab 1ba Ñuñoa",
-    "precio_clp": 900000,
-    "precio_original": "$ 900.000",
-    "gastos_comunes_clp": null,
-    "dormitorios": 1,
-    "banos": 1,
-    "superficie_m2": 41.0,
-    "direccion": "Arriendo Departamento 1hab 1ba Ñuñoa",
-    "comuna": "Ñuñoa",
-    "barrio": "",
-    "corredor": null,
-    "plazo_entrega": "",
-    "imagen": "https://chilepropiedades.cl/imagenes/publicacion/0/80c7c1f2-5e59-41f8-97c1-12b0c74cf6f6-1797359581857.jpg",
-    "lat": null,
-    "lng": null,
-    "id": "8efe3686660480d9",
-    "extraido_en": "2026-12-16T10:52:54"
-  },
-  {
-    "fuente": "chilepropiedades",
-    "url": "https://chilepropiedades.cl/ver-publicacion/arriendo-mensual/nunoa/departamento/coventry-47/153062410",
-    "titulo": "Arriendo Departamento 2hab 2ba Ñuñoa",
-    "precio_clp": 1000000,
-    "precio_original": "$ 1.000.000",
-    "gastos_comunes_clp": null,
-    "dormitorios": 2,
-    "banos": 2,
-    "superficie_m2": 50.0,
-    "direccion": "Arriendo Departamento 2hab 2ba Ñuñoa",
-    "comuna": "Ñuñoa",
-    "barrio": "",
-    "corredor": null,
-    "plazo_entrega": "",
-    "imagen": "https://chilepropiedades.cl/imagenes/publicacion/0/004ac039-e8ac-4a56-8442-6ce1043e1465-1797359525677.jpg",
-    "lat": null,
-    "lng": null,
-    "id": "be4f8e84f0dce9a6",
-    "extraido_en": "2026-12-16T10:52:54"
-  },
-  {
-    "fuente": "chilepropiedades",
-    "url": "https://chilepropiedades.cl/ver-publicacion/arriendo-mensual/nunoa/departamento/alcalde-carlos-aldunate-33/153061782",
-    "titulo": "1 Dormitorio 1 Baño y Bodega Metro Ñuñoa",
-    "precio_clp": 680000,
-    "precio_original": "$ 680.000",
-    "gastos_comunes_clp": null,
-    "dormitorios": 1,
-    "banos": 1,
-    "superficie_m2": 38.0,
-    "direccion": "1 Dormitorio 1 Baño y Bodega Metro Ñuñoa",
-    "comuna": "Ñuñoa",
-    "barrio": "",
-    "corredor": null,
-    "plazo_entrega": "",
-    "imagen": "https://chilepropiedades.cl/imagenes/publicacion/0/2d53d048-0752-4d74-a181-0522817a8ef5-1797358117492.jpg",
-    "lat": null,
-    "lng": null,
-    "id": "76680cf23ae38d7d",
-    "extraido_en": "2026-12-16T10:52:54"
-  },
-  {
-    "fuente": "chilepropiedades",
-    "url": "https://chilepropiedades.cl/ver-publicacion/arriendo-mensual/nunoa/departamento/avenida-vicuna-mackenna-920/153061752",
-    "titulo": "1 Dormitorio y 1 Baño Mas Bodega Metro Irarrazaval",
-    "precio_clp": 450000,
-    "precio_original": "$ 450.000",
-    "gastos_comunes_clp": null,
-    "dormitorios": 1,
-    "banos": 1,
-    "superficie_m2": 38.0,
-    "direccion": "1 Dormitorio y 1 Baño Mas Bodega Metro Irarrazaval",
-    "comuna": "Ñuñoa",
-    "barrio": "",
-    "corredor": null,
-    "plazo_entrega": "",
-    "imagen": "https://chilepropiedades.cl/imagenes/publicacion/0/09eb8869-433c-40aa-9053-fa38441a8f91-1797358032119.jpg",
-    "lat": null,
-    "lng": null,
-    "id": "22b7d7ee584579c4",
-    "extraido_en": "2026-12-16T10:52:54"
-  },
-  {
-    "fuente": "chilepropiedades",
-    "url": "https://chilepropiedades.cl/ver-publicacion/arriendo-mensual/nunoa/departamento/guillermo-mann-997/152724210",
-    "titulo": "Arriendo Depto 2D 2B 1e 1B Pocos Minutos Metro Ñuble",
-    "precio_clp": 550000,
-    "precio_original": "$ 550.000",
-    "gastos_comunes_clp": null,
-    "dormitorios": 2,
-    "banos": 2,
-    "superficie_m2": 54.0,
-    "direccion": "Arriendo Depto 2D 2B 1e 1B Pocos Minutos Metro Ñuble",
-    "comuna": "Ñuñoa",
-    "barrio": "",
-    "corredor": null,
-    "plazo_entrega": "",
-    "imagen": "https://chilepropiedades.cl/imagenes/publicacion/0/ca543005-a6f1-4bd4-8c40-707fa53ae3cb.jpeg",
-    "lat": null,
-    "lng": null,
-    "id": "f375f2917efa0aa6",
-    "extraido_en": "2026-12-16T10:52:54"
-  },
-  {
-    "fuente": "chilepropiedades",
-    "url": "https://chilepropiedades.cl/ver-publicacion/arriendo-mensual/nunoa/departamento/luminosidad-y-estilo-en-cada-rincon-193778/152996263",
-    "titulo": "En Ñuñoa",
-    "precio_clp": 700000,
-    "precio_original": "$ 700.000",
-    "gastos_comunes_clp": null,
-    "dormitorios": 2,
-    "banos": 2,
-    "superficie_m2": 70.0,
-    "direccion": "En Ñuñoa",
-    "comuna": "Ñuñoa",
-    "barrio": "",
-    "corredor": null,
-    "plazo_entrega": "",
-    "imagen": "https://chilepropiedades.cl/imagenes/publicacion/0/f87b2b82-9014-4b22-8575-d1eca70c6afa-1797346651587.jpg",
-    "lat": null,
-    "lng": null,
-    "id": "4a73c8ba461e0678",
-    "extraido_en": "2026-12-16T10:52:54"
-  },
-  {
-    "fuente": "chilepropiedades",
-    "url": "https://chilepropiedades.cl/ver-publicacion/arriendo-mensual/nunoa/departamento/bremen-amapolas/152995644",
-    "titulo": "Departamento en Arriendo en Bremen / Amapolas",
-    "precio_clp": 1650000,
-    "precio_original": "$ 1.650.000",
-    "gastos_comunes_clp": null,
-    "dormitorios": 3,
-    "banos": 3,
-    "superficie_m2": 160.0,
-    "direccion": "Departamento en Arriendo en Bremen / Amapolas",
-    "comuna": "Ñuñoa",
-    "barrio": "",
-    "corredor": null,
-    "plazo_entrega": "",
-    "imagen": "https://chilepropiedades.cl/imagenes/publicacion/0/f35fca27-711c-4e05-9a69-2a16bc12b5d9-1797345743615.jpg",
-    "lat": null,
-    "lng": null,
-    "id": "ff4b2a2ec4525df4",
-    "extraido_en": "2026-12-16T10:52:57"
-  },
-  {
-    "fuente": "chilepropiedades",
-    "url": "https://chilepropiedades.cl/ver-publicacion/arriendo-mensual/nunoa/departamento/hannover-5511/152995256",
-    "titulo": "Departamento en Arriendo en Hannover 5511",
-    "precio_clp": 829500,
-    "precio_original": "UF 21",
-    "gastos_comunes_clp": null,
-    "dormitorios": 2,
-    "banos": 2,
-    "superficie_m2": 70.0,
-    "direccion": "Departamento en Arriendo en Hannover 5511",
-    "comuna": "Ñuñoa",
-    "barrio": "",
-    "corredor": null,
-    "plazo_entrega": "",
-    "imagen": "https://chilepropiedades.cl/imagenes/publicacion/0/24895747-e546-4dcc-8482-3b7eb3c7b4f9-1797345213251.jpg",
-    "lat": null,
-    "lng": null,
-    "id": "5ff4af8d0051d58a",
-    "extraido_en": "2026-12-16T10:52:57"
-  },
-  {
-    "fuente": "chilepropiedades",
-    "url": "https://chilepropiedades.cl/ver-publicacion/arriendo-mensual/nunoa/departamento/campus-oriente-pontificia-universidad-catolica/152995116",
-    "titulo": "Departamento en Arriendo en Campus Oriente Pontificia Universidad...",
-    "precio_clp": 600000,
-    "precio_original": "$ 600.000",
-    "gastos_comunes_clp": null,
-    "dormitorios": 2,
-    "banos": 1,
-    "superficie_m2": 66.0,
-    "direccion": "Departamento en Arriendo en Campus Oriente Pontificia Universidad...",
-    "comuna": "Ñuñoa",
-    "barrio": "",
-    "corredor": null,
-    "plazo_entrega": "",
-    "imagen": "https://chilepropiedades.cl/imagenes/publicacion/0/51f7df47-1393-47cc-948f-b256e9a1cd89-1797345007023.jpg",
-    "lat": null,
-    "lng": null,
-    "id": "fa35b05b0b8601a4",
-    "extraido_en": "2026-12-16T10:52:57"
-  },
-  {
-    "fuente": "chilepropiedades",
-    "url": "https://chilepropiedades.cl/ver-publicacion/arriendo-mensual/nunoa/departamento/a-pasos-metro-rodrigo-de-araya-193677/152994945",
-    "titulo": "En Ñuñoa",
-    "precio_clp": 320000,
-    "precio_original": "$ 320.000",
-    "gastos_comunes_clp": null,
-    "dormitorios": 1,
-    "banos": 1,
-    "superficie_m2": 30.0,
-    "direccion": "En Ñuñoa",
-    "comuna": "Ñuñoa",
-    "barrio": "",
-    "corredor": null,
-    "plazo_entrega": "",
-    "imagen": "https://chilepropiedades.cl/imagenes/publicacion/0/175ec454-5f6a-4373-a3b3-befceff4c247-1797344585222.jpg",
-    "lat": null,
-    "lng": null,
-    "id": "00dd2b72f9fac570",
-    "extraido_en": "2026-12-16T10:52:57"
-  },
-  {
-    "fuente": "chilepropiedades",
-    "url": "https://chilepropiedades.cl/ver-publicacion/arriendo-mensual/nunoa/departamento/comodidad-y-estilo-en-excelente-ubicacion-193735/152993798",
-    "titulo": "En Ñuñoa",
-    "precio_clp": 600000,
-    "precio_original": "$ 600.000",
-    "gastos_comunes_clp": null,
-    "dormitorios": 2,
-    "banos": 2,
-    "superficie_m2": 55.0,
-    "direccion": "En Ñuñoa",
-    "comuna": "Ñuñoa",
-    "barrio": "",
-    "corredor": null,
-    "plazo_entrega": "",
-    "imagen": "https://chilepropiedades.cl/imagenes/publicacion/0/6ca34265-77e0-446f-8eb3-15da18134871-1797342734726.jpg",
-    "lat": null,
-    "lng": null,
-    "id": "989bffee9fa774a5",
-    "extraido_en": "2026-12-16T10:52:57"
-  },
-  {
-    "fuente": "chilepropiedades",
-    "url": "https://chilepropiedades.cl/ver-publicacion/arriendo-mensual/nunoa/departamento/a-pasos-del-metro-irarrazaval-tambien-entrada-por-vicuna/54251697",
-    "titulo": "A pasos del metro irarrazaval tambien entrada por vicuña, Ñuñoa",
-    "precio_clp": 500000,
-    "precio_original": "$ 500.000",
-    "gastos_comunes_clp": null,
-    "dormitorios": 1,
-    "banos": 1,
-    "superficie_m2": 41.0,
-    "direccion": "A pasos del metro irarrazaval tambien entrada por vicuña, Ñuñoa",
-    "comuna": "Ñuñoa",
-    "barrio": "",
-    "corredor": null,
-    "plazo_entrega": "",
-    "imagen": "https://chilepropiedades.cl/imagenes/publicacion/0/a4d7da6f-22ae-41d2-b097-b1908e53c9ab-1797400064852.jpg",
-    "lat": null,
-    "lng": null,
-    "id": "fa23735c341514ba",
-    "extraido_en": "2026-12-16T10:52:57"
-  },
-  {
-    "fuente": "chilepropiedades",
-    "url": "https://chilepropiedades.cl/ver-publicacion/arriendo-mensual/nunoa/departamento/moderno-departamento-con-vistas-despejadas-193695/152991173",
-    "titulo": "En Ñuñoa",
-    "precio_clp": 950000,
-    "precio_original": "$ 950.000",
-    "gastos_comunes_clp": null,
-    "dormitorios": 2,
-    "banos": 2,
-    "superficie_m2": 60.0,
-    "direccion": "En Ñuñoa",
-    "comuna": "Ñuñoa",
-    "barrio": "",
-    "corredor": null,
-    "plazo_entrega": "",
-    "imagen": "https://chilepropiedades.cl/imagenes/publicacion/0/e2653607-1bd6-4769-a16d-26a6ba7a145c-1797338809556.jpg",
-    "lat": null,
-    "lng": null,
-    "id": "0a309e0452764b25",
-    "extraido_en": "2026-12-16T10:52:57"
-  },
-  {
-    "fuente": "chilepropiedades",
-    "url": "https://chilepropiedades.cl/ver-publicacion/arriendo-mensual/nunoa/departamento/francisco-meneses-guillermo-mann/152989260",
-    "titulo": "Francisco meneses / guillermo mann, Ñuñoa",
-    "precio_clp": 385000,
-    "precio_original": "$ 385.000",
-    "gastos_comunes_clp": null,
-    "dormitorios": 1,
-    "banos": 1,
-    "superficie_m2": 46.0,
-    "direccion": "Francisco meneses / guillermo mann, Ñuñoa",
-    "comuna": "Ñuñoa",
-    "barrio": "",
-    "corredor": null,
-    "plazo_entrega": "",
-    "imagen": "https://chilepropiedades.cl/imagenes/publicacion/0/108a9987-9c26-4f9f-8866-7d32f0148969-1797336089087.jpg",
-    "lat": null,
-    "lng": null,
-    "id": "d2a75c1dcb2d4ebc",
-    "extraido_en": "2026-12-16T10:52:57"
-  },
-  {
-    "fuente": "chilepropiedades",
-    "url": "https://chilepropiedades.cl/ver-publicacion/arriendo-mensual/nunoa/departamento/hamburgo-900/30736083",
-    "titulo": "Departamento en Arriendo en Hamburgo 900",
-    "precio_clp": 790000,
-    "precio_original": "$ 790.000",
-    "gastos_comunes_clp": null,
-    "dormitorios": 3,
-    "banos": 2,
-    "superficie_m2": 86.0,
-    "direccion": "Departamento en Arriendo en Hamburgo 900",
-    "comuna": "Ñuñoa",
-    "barrio": "",
-    "corredor": null,
-    "plazo_entrega": "",
-    "imagen": "https://chilepropiedades.cl/imagenes/publicacion/0/f952121a-1e5a-48eb-b91c-320cb0b6b826-1796713058899.jpg",
-    "lat": null,
-    "lng": null,
-    "id": "bbdd7bdf75311a0c",
-    "extraido_en": "2026-12-16T10:52:57"
-  },
-  {
-    "fuente": "chilepropiedades",
-    "url": "https://chilepropiedades.cl/ver-publicacion/arriendo-mensual/nunoa/departamento/luminosidad-y-comodidad-en-cada-espacio-193744/152984943",
-    "titulo": "En Ñuñoa",
-    "precio_clp": 550000,
-    "precio_original": "$ 550.000",
-    "gastos_comunes_clp": null,
-    "dormitorios": 1,
-    "banos": 1,
-    "superficie_m2": 28.0,
-    "direccion": "En Ñuñoa",
-    "comuna": "Ñuñoa",
-    "barrio": "",
-    "corredor": null,
-    "plazo_entrega": "",
-    "imagen": "https://chilepropiedades.cl/imagenes/publicacion/0/0e5110b9-d38e-46f3-986d-731abb147832-1797329897640.jpg",
-    "lat": null,
-    "lng": null,
-    "id": "9244ef46ebf90e31",
-    "extraido_en": "2026-12-16T10:52:57"
+    "extraido_en": "2026-12-17T13:50:33"
   }
 ]

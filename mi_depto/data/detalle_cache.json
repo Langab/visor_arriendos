@@ -89116,5 +89116,78 @@
     "bodegas": 0,
     "piso": 11,
     "corredor": true
+  },
+  "1eaad99584a6ae9c": {
+    "gastos_comunes_clp": 170000,
+    "antiguedad_anios": 17,
+    "admite_mascotas": true,
+    "amoblado": false,
+    "estacionamientos": 1,
+    "bodegas": 0,
+    "piso": 2,
+    "orientacion": "O",
+    "superficie_util_m2": 60,
+    "superficie_total_m2": 60,
+    "corredor": true
+  },
+  "9a055cfa3277b301": {
+    "gastos_comunes_clp": 110000,
+    "admite_mascotas": false,
+    "amoblado": true,
+    "estacionamientos": 0,
+    "bodegas": 0,
+    "piso": 6,
+    "orientacion": "N",
+    "superficie_util_m2": 52,
+    "superficie_total_m2": 60,
+    "corredor": true
+  },
+  "45020618a02270a5": {
+    "cp_revisado": true,
+    "cp_v2": true,
+    "direccion_ficha": "Moderno Depto con Excelente Conectividad (193974), Ñuñoa",
+    "comuna_ficha": "Ñuñoa",
+    "gastos_comunes_clp": 100000
+  },
+  "54f99deb177a936a": {
+    "cp_revisado": true,
+    "cp_v2": true,
+    "gastos_comunes_clp": 120000
+  },
+  "76c302f5a148021e": {
+    "cp_revisado": true,
+    "cp_v2": true,
+    "gastos_comunes_clp": 140000
+  },
+  "e20d38242eea94e5": {
+    "cp_revisado": true,
+    "cp_v2": true,
+    "gastos_comunes_clp": 140000
+  },
+  "48a3b4822a94371f": {
+    "cp_revisado": true,
+    "cp_v2": true,
+    "direccion_ficha": "Entre Rodrigo de araya y Maraton Francisco de Paula 2024, Ñuñoa",
+    "comuna_ficha": "Ñuñoa",
+    "gastos_comunes_clp": 120000
+  },
+  "180fb600cecd84c0": {
+    "cp_revisado": true,
+    "cp_v2": true,
+    "direccion_ficha": "Dpto 2 Dormitorios, 2 Baños, metro irarrazabal. (15933), Ñuñoa",
+    "comuna_ficha": "Ñuñoa",
+    "gastos_comunes_clp": 70000
+  },
+  "6500043c55a97d6a": {
+    "gastos_comunes_clp": 115000,
+    "admite_mascotas": true,
+    "amoblado": false,
+    "estacionamientos": 1,
+    "bodegas": 1,
+    "piso": 10,
+    "orientacion": "SP",
+    "superficie_util_m2": 60,
+    "superficie_total_m2": 60,
+    "corredor": true
   }
 }
