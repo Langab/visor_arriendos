@@ -1,3 +1,8 @@
-2026/12/17-14:25:10.887 baea6 Reusing MANIFEST /Users/langa/Proyectos_automaticos/visor_arriendos/mi_depto/data/camoufox_profile/Default/Session Storage/MANIFEST-000001
-2026/12/17-14:25:10.887 baea6 Recovering log #4
-2026/12/17-14:25:10.888 baea6 Reusing old log /Users/langa/Proyectos_automaticos/visor_arriendos/mi_depto/data/camoufox_profile/Default/Session Storage/000004.log 
+2026/12/17-16:10:00.852 d09c7 Reusing MANIFEST /Users/langa/Proyectos_automaticos/visor_arriendos/mi_depto/data/camoufox_profile/Default/Session Storage/MANIFEST-000001
+2026/12/17-16:10:00.853 d09c7 Recovering log #4
+2026/12/17-16:10:00.853 d09c7 Level-0 table #6: started
+2026/12/17-16:10:00.856 d09c7 Level-0 table #6: 16448 bytes OK
+2026/12/17-16:10:00.856 d09c7 Recovering log #6
+2026/12/17-16:10:00.856 d09c7 Reusing old log /Users/langa/Proyectos_automaticos/visor_arriendos/mi_depto/data/camoufox_profile/Default/Session Storage/000006.log 
+2026/12/17-16:10:00.858 d09c7 Delete type=0 #4
+2026/12/17-16:10:00.858 d09c7 Delete type=2 #7
