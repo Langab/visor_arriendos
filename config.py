@@ -38,7 +38,7 @@ PRESUPUESTO_MAX_CLP = 800_000
 
 # Para acotar el scraping (dejamos margen sobre el tope porque los gastos
 # comunes se suman después y porque a veces el precio publicado baja al negociar).
-PRECIO_MAX_SCRAPE_CLP = 850_000
+PRECIO_MAX_SCRAPE_CLP = 900_000   # 850.000 hasta el 18-12 («plan loco» de Mi Depto)
 
 # Dormitorios deseados (el visor filtra; scrapeamos amplio para no perder data).
 DORMITORIOS_MIN = 2          # mínimo que queremos ver en el visor

@@ -74,14 +74,20 @@ SUPERFICIE_MIN_2D_M2 = 999
 PRESUPUESTO_MAX_CLP = 700_000       # 600.000 hasta el 14-12-2026
 
 # Margen sobre el tope (los GC se suman después y el precio se negocia).
-PRECIO_MAX_SCRAPE_CLP = 750_000
+PRECIO_MAX_SCRAPE_CLP = 900_000   # 750.000 hasta el 18-12 («plan loco»)
 
 # Arriendos sobre esto se descartan al consolidar (aliviana el visor).
-PRECIO_DESCARTE_CLP = 800_000
+PRECIO_DESCARTE_CLP = 900_000     # 800.000 hasta el 18-12
 
 DORMITORIOS_MIN = 2          # «como mínimo dos piezas y un baño» (10-12)
 DORMITORIOS_OBJETIVO = 2
 BANOS_MIN = 1
+
+# «Plan loco» (18-12-2026): 3+ dormitorios y 2+ baños, hasta $900.000 TOTAL
+# (con gastos comunes), en la misma zona ideal (≤ 600 m) que el match.
+PLAN_LOCO_MAX_CLP = 900_000
+PLAN_LOCO_DORM = 3
+PLAN_LOCO_BANOS = 2
 SUPERFICIE_MIN_M2 = 30       # menos que esto es un studio aunque diga 1D
 
 # Gastos comunes estimados cuando el aviso no los publica (2D en la zona).
@@ -249,6 +255,7 @@ def AJUSTAR_LISTING(l: dict) -> None:
     """Match: 2+ dormitorios y 1+ baño, ≤ $700.000 total y a ≤ 600 m de
     calle Lastarria, el Parque Forestal, el Parque Bustamante o Salvador /
     Clínica Santa María (depto o casa). Plan B: lo mismo en otro barrio de siempre.
+    Plan loco: 3+ dormitorios y 2+ baños, ≤ $900.000 total, en esa misma zona.
 
     «Como el ejemplo» (Padre Luis de Valdivia 346: 1D, 1B, 35 m², $500.000
     + GC $75.000): match a ≤ 400 m de ese edificio."""
@@ -298,6 +305,14 @@ def AJUSTAR_LISTING(l: dict) -> None:
     base = pres and tipo_ok
     l["match_perfecto"] = base and l["zona_ideal"]
     l["plan_b"] = base and not l["zona_ideal"] and l["en_sector"]
+    # Plan loco: más grande y más caro, misma zona. Los baños tienen que estar
+    # publicados (un 3D sin dato de baños no cuenta).
+    total = l.get("total_estimado_clp")
+    l["plan_loco"] = bool(
+        total and total <= PLAN_LOCO_MAX_CLP and l["zona_ideal"]
+        and dorm is not None and dorm >= PLAN_LOCO_DORM
+        and banos is not None and banos >= PLAN_LOCO_BANOS
+        and not l["sin_living"] and not l["tipologias_dudosas"])
     l["parecido_ejemplo"] = bool(l["match_perfecto"] and d_ej is not None
                                  and d_ej <= EJEMPLO_RADIO_M)
 

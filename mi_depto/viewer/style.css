@@ -22,7 +22,8 @@
   --mid:       #86703f;   /* ámbar agrisado */
   --bad:       #94594f;   /* rojo agrisado */
   --done:      #6c6a91;   /* violeta agrisado */
-  --planb:     #3d6a87;   /* azul pizarra: distinto de parcial (ámbar) */
+  --planb:     #3d6a87;
+  --planloco:  #8a3f7a;   /* ciruela: plan loco (3D+ 2B+, ≤ $900.000) */   /* azul pizarra: distinto de parcial (ámbar) */
   --shadow:    0 1px 2px rgba(20,20,24,.07), 0 8px 24px rgba(20,20,24,.07);
   --shadow-h:  0 6px 16px rgba(20,20,24,.12), 0 16px 40px rgba(20,20,24,.12);
   --r:         14px;
@@ -514,3 +515,14 @@ ul.met li, ol.met li { margin-bottom: 6px; }
   *, *::before, *::after { transition: none !important; animation: none !important; scroll-behavior: auto !important; }
   .card:hover { transform: none; }
 }
+
+/* Plan loco (18-12-2026): igual que plan B, en ciruela */
+.match-btn.planloco { border-style: dashed; border-color: var(--planloco); background: var(--surface); padding: 10px 14px; }
+.match-btn.planloco .match-emoji { background: transparent; border: 1.5px dashed var(--planloco); }
+.match-btn.planloco .match-emoji::after { background: var(--planloco); }
+.match-btn.planloco .match-count { background: var(--planloco); }
+.match-btn.planloco[aria-pressed="true"] { background: var(--planloco); border-color: var(--planloco); color: #fff; }
+.match-btn.planloco[aria-pressed="true"] .match-count { background: rgba(255,255,255,.25); }
+.dot.planloco { background: var(--planloco); }
+.badge-rel.planloco { background: var(--planloco); }
+.marker-pin.planloco { background: var(--planloco); width: 29px; height: 29px; }

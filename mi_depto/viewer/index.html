@@ -13,11 +13,11 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="style.css?v=11" />
+  <link rel="stylesheet" href="style.css?v=12" />
   <script defer src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"
           integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo=" crossorigin="anonymous"></script>
   <script defer src="data.js"></script>
-  <script defer src="app.js?v=11"></script>
+  <script defer src="app.js?v=12"></script>
 </head>
 <body data-modo="mio">
   <svg class="sprite" aria-hidden="true" focusable="false">
@@ -91,6 +91,14 @@
               <small>2+ dormitorios · hasta $700.000 en los barrios de siempre (Diag. Paraguay, Santa Isabel, B. Italia…)</small>
             </span>
             <span class="match-count" id="planb-count">0</span>
+          </button>
+          <button type="button" id="planloco-btn" class="match-btn planloco" aria-pressed="false">
+            <span class="match-emoji" aria-hidden="true"></span>
+            <span class="match-txt">
+              <b>Plan loco</b>
+              <small>3+ dormitorios y 2+ baños · hasta $900.000 total con gastos comunes · en la misma zona ideal del match</small>
+            </span>
+            <span class="match-count" id="planloco-count">0</span>
           </button>
         </div>
 
@@ -231,6 +239,7 @@
         <span class="legend" aria-hidden="true">
           <span><i class="dot match"></i>match</span>
           <span><i class="dot planb"></i>plan B</span>
+          <span><i class="dot planloco"></i>plan loco</span>
           <span><i class="dot good"></i>calza</span>
           <span><i class="dot mid"></i>parcial</span>
           <span><i class="dot bad"></i>fuera</span>
@@ -272,6 +281,10 @@
             Santa María, hay casas atrás»</b> (16-12) → se suman el borde del Parque Forestal (Bellas Artes → Plaza
             Baquedano) y Salvador / Clínica Santa María (Población León XIII → Metro Salvador). Además se buscan
             <b>casas</b>, no solo departamentos, en esos barrios.</li>
+          <li><b>«Una categoría nueva a 900 mil con gastos comunes que se llama plan loco, pero tiene que tener 3
+            habitaciones y 2 baños»</b> (18-12) → «Plan loco»: 3+ dormitorios y 2+ baños publicados, hasta $900.000
+            total, en la misma zona ideal del match. Para eso la búsqueda ahora pide arriendos de hasta $900.000.
+            Ojo: si el aviso no publica gastos comunes se estiman en $100.000, que para un 3D puede quedar corto.</li>
           <li><b>Los mismos barrios de los otros visores</b> → todo lo demás dentro del tope y en esos barrios
             (Diagonal Paraguay, Bellas Artes, Santa Isabel, Portugal, Barrio Italia, Salvador, Manuel Montt, Pedro de
             Valdivia, Los Leones) es «Plan B».</li>
