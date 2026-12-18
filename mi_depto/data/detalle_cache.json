@@ -89617,5 +89617,30 @@
     "direccion_ficha": "Avenida Rodrigo de Araya 2480, Ñuñoa",
     "comuna_ficha": "Ñuñoa",
     "gastos_comunes_clp": 150000
+  },
+  "76a90b48eef91903": {
+    "gastos_comunes_clp": 90000,
+    "antiguedad_anios": 7,
+    "admite_mascotas": true,
+    "amoblado": false,
+    "estacionamientos": 1,
+    "bodegas": 1,
+    "piso": 2,
+    "orientacion": "P",
+    "superficie_util_m2": 55,
+    "superficie_total_m2": 60,
+    "corredor": true
+  },
+  "73fd0878b4ea0728": {
+    "gastos_comunes_clp": 98000,
+    "antiguedad_anios": 6,
+    "admite_mascotas": false,
+    "amoblado": false,
+    "estacionamientos": 1,
+    "bodegas": 0,
+    "piso": 19,
+    "superficie_util_m2": 53,
+    "superficie_total_m2": 47,
+    "corredor": true
   }
 }
