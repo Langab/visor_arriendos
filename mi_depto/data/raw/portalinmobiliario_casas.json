@@ -3,7 +3,7 @@
     "fuente": "portalinmobiliario",
     "url": "https://portalinmobiliario.com/MLC-4756831812-arriendo-casa-2hab-1ba-providencia-_JM",
     "titulo": "Arriendo Casa 2hab 1ba Providencia",
-    "precio_clp": 665056,
+    "precio_clp": 632000,
     "precio_original": "UF 16",
     "gastos_comunes_clp": null,
     "dormitorios": 2,
@@ -18,49 +18,7 @@
     "lat": null,
     "lng": null,
     "id": "b506f5e431e0b4e7",
-    "extraido_en": "2026-12-17T16:09:16"
-  },
-  {
-    "fuente": "portalinmobiliario",
-    "url": "https://portalinmobiliario.com/MLC-2509979591-casa-de-un-piso-con-patio-privado-renato-zanelli-providencia-_JM",
-    "titulo": "Casa De Un Piso Con Patio Privado Renato Zanelli Providencia",
-    "precio_clp": 581924,
-    "precio_original": "UF 14",
-    "gastos_comunes_clp": null,
-    "dormitorios": 1,
-    "banos": 1,
-    "superficie_m2": 40.0,
-    "direccion": "RENATO ZANELLI, 1317, Campus Oriente, Providencia",
-    "comuna": "Providencia",
-    "barrio": "",
-    "corredor": null,
-    "plazo_entrega": "",
-    "imagen": "https://http2.mlstatic.com/D_NQ_NP_2X_959827-MLC122073937920_122026-E-casa-de-un-piso-con-patio-privado-renato-zanelli-providencia.webp",
-    "lat": null,
-    "lng": null,
-    "id": "6399451a7530efa6",
-    "extraido_en": "2026-12-17T16:09:37"
-  },
-  {
-    "fuente": "portalinmobiliario",
-    "url": "https://portalinmobiliario.com/MLC-2497716701-carlos-antunez-tobalaba-arrienda-dueno-sin-comision-_JM",
-    "titulo": "Carlos Antunez Tobalaba, Arrienda Dueño Sin Comisión",
-    "precio_clp": 500000,
-    "precio_original": "$ 500.000",
-    "gastos_comunes_clp": null,
-    "dormitorios": 1,
-    "banos": 1,
-    "superficie_m2": 50.0,
-    "direccion": "Las Orquídeas 830, Providencia, Las Lilas, Providencia",
-    "comuna": "Providencia",
-    "barrio": "",
-    "corredor": null,
-    "plazo_entrega": "",
-    "imagen": "https://http2.mlstatic.com/D_NQ_NP_2X_642646-MLC123694878043_122026-E-carlos-antunez-tobalaba-arrienda-dueno-sin-comision.webp",
-    "lat": null,
-    "lng": null,
-    "id": "fb16d963557524b4",
-    "extraido_en": "2026-12-17T16:09:37"
+    "extraido_en": "2026-12-18T11:01:31"
   },
   {
     "fuente": "portalinmobiliario",
@@ -81,7 +39,28 @@
     "lat": null,
     "lng": null,
     "id": "9c12d48d559a8fef",
-    "extraido_en": "2026-12-17T16:09:54"
+    "extraido_en": "2026-12-18T11:54:05"
+  },
+  {
+    "fuente": "portalinmobiliario",
+    "url": "https://portalinmobiliario.com/MLC-4805088130-moderno-con-excelentes-espacios-2d1bterraza-_JM",
+    "titulo": "Moderno Con Excelentes Espacios 2d+1b+terraza",
+    "precio_clp": 400000,
+    "precio_original": "$ 400.000",
+    "gastos_comunes_clp": null,
+    "dormitorios": 2,
+    "banos": 1,
+    "superficie_m2": 45.0,
+    "direccion": "Carmen 644, Santiago, Barrio Diez De Julio, Santiago",
+    "comuna": "Santiago",
+    "barrio": "",
+    "corredor": null,
+    "plazo_entrega": "",
+    "imagen": "https://http2.mlstatic.com/D_NQ_NP_2X_796701-MLC124052935573_122026-E-moderno-con-excelentes-espacios-2d1bterraza.webp",
+    "lat": null,
+    "lng": null,
+    "id": "8acbf2007db81b2e",
+    "extraido_en": "2026-12-18T11:54:05"
   },
   {
     "fuente": "portalinmobiliario",
@@ -102,7 +81,7 @@
     "lat": null,
     "lng": null,
     "id": "1b2c8011583cce38",
-    "extraido_en": "2026-12-17T16:09:54"
+    "extraido_en": "2026-12-18T11:54:05"
   },
   {
     "fuente": "portalinmobiliario",
@@ -123,7 +102,7 @@
     "lat": null,
     "lng": null,
     "id": "823a24f35c3c2e92",
-    "extraido_en": "2026-12-17T16:09:54"
+    "extraido_en": "2026-12-18T11:54:05"
   },
   {
     "fuente": "portalinmobiliario",
@@ -144,28 +123,7 @@
     "lat": null,
     "lng": null,
     "id": "bd1540b6ed288525",
-    "extraido_en": "2026-12-17T16:09:54"
-  },
-  {
-    "fuente": "portalinmobiliario",
-    "url": "https://portalinmobiliario.com/MLC-2486244757-casa-en-metro-bio-bio-_JM",
-    "titulo": "Casa En Metro Bio Bio",
-    "precio_clp": 625000,
-    "precio_original": "$ 625.000",
-    "gastos_comunes_clp": null,
-    "dormitorios": 2,
-    "banos": 1,
-    "superficie_m2": 60.0,
-    "direccion": "Waldo Silva 2277, Franklin - Biobío, Santiago",
-    "comuna": "Santiago",
-    "barrio": "",
-    "corredor": null,
-    "plazo_entrega": "",
-    "imagen": "https://http2.mlstatic.com/D_NQ_NP_2X_737676-MLC121641801348_122026-E-casa-en-metro-bio-bio.webp",
-    "lat": null,
-    "lng": null,
-    "id": "25d8ae212f3c72a4",
-    "extraido_en": "2026-12-17T16:09:54"
+    "extraido_en": "2026-12-18T11:54:05"
   },
   {
     "fuente": "portalinmobiliario",
@@ -186,7 +144,28 @@
     "lat": null,
     "lng": null,
     "id": "6e0cf83dcff02659",
-    "extraido_en": "2026-12-17T16:09:54"
+    "extraido_en": "2026-12-18T11:54:05"
+  },
+  {
+    "fuente": "portalinmobiliario",
+    "url": "https://portalinmobiliario.com/MLC-2486244757-casa-en-metro-bio-bio-_JM",
+    "titulo": "Casa En Metro Bio Bio",
+    "precio_clp": 625000,
+    "precio_original": "$ 625.000",
+    "gastos_comunes_clp": null,
+    "dormitorios": 2,
+    "banos": 1,
+    "superficie_m2": 60.0,
+    "direccion": "Waldo Silva 2277, Franklin - Biobío, Santiago",
+    "comuna": "Santiago",
+    "barrio": "",
+    "corredor": null,
+    "plazo_entrega": "",
+    "imagen": "https://http2.mlstatic.com/D_NQ_NP_2X_737676-MLC121641801348_122026-E-casa-en-metro-bio-bio.webp",
+    "lat": null,
+    "lng": null,
+    "id": "25d8ae212f3c72a4",
+    "extraido_en": "2026-12-18T11:54:05"
   },
   {
     "fuente": "portalinmobiliario",
@@ -207,28 +186,7 @@
     "lat": null,
     "lng": null,
     "id": "e02f0e7028cbe25a",
-    "extraido_en": "2026-12-17T16:09:54"
-  },
-  {
-    "fuente": "portalinmobiliario",
-    "url": "https://portalinmobiliario.com/MLC-2447487017-se-arrienda-casa-ubicada-en-el-sector-de-av-matta-750000-_JM",
-    "titulo": "Se Arrienda Casa Ubicada En El Sector De Av. Matta 750.000",
-    "precio_clp": 750000,
-    "precio_original": "$ 750.000",
-    "gastos_comunes_clp": null,
-    "dormitorios": 3,
-    "banos": 1,
-    "superficie_m2": 110.0,
-    "direccion": "Santiago, San Diego",
-    "comuna": "Santiago",
-    "barrio": "",
-    "corredor": null,
-    "plazo_entrega": "",
-    "imagen": "https://http2.mlstatic.com/D_NQ_NP_2X_757911-MLC122298259605_112026-E-se-arrienda-casa-ubicada-en-el-sector-de-av-matta-750000.webp",
-    "lat": null,
-    "lng": null,
-    "id": "b4bed138388562b8",
-    "extraido_en": "2026-12-17T16:09:54"
+    "extraido_en": "2026-12-18T11:54:05"
   },
   {
     "fuente": "portalinmobiliario",
@@ -249,7 +207,7 @@
     "lat": null,
     "lng": null,
     "id": "ff43fecf4cfd43ab",
-    "extraido_en": "2026-12-17T16:09:54"
+    "extraido_en": "2026-12-18T11:54:05"
   },
   {
     "fuente": "portalinmobiliario",
@@ -270,7 +228,7 @@
     "lat": null,
     "lng": null,
     "id": "fd86de4b13f078ba",
-    "extraido_en": "2026-12-17T16:09:54"
+    "extraido_en": "2026-12-18T11:54:05"
   },
   {
     "fuente": "portalinmobiliario",
@@ -291,7 +249,7 @@
     "lat": null,
     "lng": null,
     "id": "855ace86ec6ebe43",
-    "extraido_en": "2026-12-17T16:09:54"
+    "extraido_en": "2026-12-18T11:54:05"
   },
   {
     "fuente": "portalinmobiliario",
@@ -312,7 +270,7 @@
     "lat": null,
     "lng": null,
     "id": "3f439cff14284efe",
-    "extraido_en": "2026-12-17T16:09:54"
+    "extraido_en": "2026-12-18T11:54:05"
   },
   {
     "fuente": "portalinmobiliario",
@@ -333,13 +291,13 @@
     "lat": null,
     "lng": null,
     "id": "635ebe5c7bd9b9dc",
-    "extraido_en": "2026-12-17T16:09:54"
+    "extraido_en": "2026-12-18T11:54:05"
   },
   {
     "fuente": "portalinmobiliario",
     "url": "https://portalinmobiliario.com/MLC-2462276767-espectacular-casa-de-2-pisos-en-cite-barrio-franklin-_JM",
     "titulo": "Espectacular Casa De 2 Pisos En Cité Barrio Franklin",
-    "precio_clp": 374094,
+    "precio_clp": 355500,
     "precio_original": "UF 9",
     "gastos_comunes_clp": null,
     "dormitorios": 2,
@@ -354,7 +312,7 @@
     "lat": null,
     "lng": null,
     "id": "975014e88b19487c",
-    "extraido_en": "2026-12-17T16:09:54"
+    "extraido_en": "2026-12-18T11:54:05"
   },
   {
     "fuente": "portalinmobiliario",
@@ -375,13 +333,13 @@
     "lat": null,
     "lng": null,
     "id": "8d409ac0af40de14",
-    "extraido_en": "2026-12-17T16:09:54"
+    "extraido_en": "2026-12-18T11:54:05"
   },
   {
     "fuente": "portalinmobiliario",
     "url": "https://portalinmobiliario.com/MLC-4737282134-espectacular-casa-remodelada-club-hipico-blanco-encalada-_JM",
     "titulo": "Espectacular Casa Remodelada Club Hípico / Blanco Encalada",
-    "precio_clp": 374094,
+    "precio_clp": 355500,
     "precio_original": "UF 9",
     "gastos_comunes_clp": null,
     "dormitorios": 2,
@@ -396,7 +354,7 @@
     "lat": null,
     "lng": null,
     "id": "74d5c5e1e281596f",
-    "extraido_en": "2026-12-17T16:09:54"
+    "extraido_en": "2026-12-18T11:54:05"
   },
   {
     "fuente": "portalinmobiliario",
@@ -417,7 +375,7 @@
     "lat": null,
     "lng": null,
     "id": "0c56ce4aafe811d0",
-    "extraido_en": "2026-12-17T16:09:54"
+    "extraido_en": "2026-12-18T11:54:05"
   },
   {
     "fuente": "portalinmobiliario",
@@ -438,7 +396,7 @@
     "lat": null,
     "lng": null,
     "id": "117cf339aadc914e",
-    "extraido_en": "2026-12-17T16:09:54"
+    "extraido_en": "2026-12-18T11:54:05"
   },
   {
     "fuente": "portalinmobiliario",
@@ -459,6 +417,6 @@
     "lat": null,
     "lng": null,
     "id": "622b98fb828232c2",
-    "extraido_en": "2026-12-17T16:09:54"
+    "extraido_en": "2026-12-18T11:54:05"
   }
 ]
