@@ -19,18 +19,35 @@ import os
 import re
 import time
 
+import requests
+
 import base
 from base import Listing, get, log, parse_precio
 import config
 
 FUENTE = "toctoc"
 HOME = "https://www.toctoc.com"
+_HEADERS = {"User-Agent": config.USER_AGENT, "Accept-Language": "es-CL,es;q=0.9"}
 _RE_NEXT = re.compile(r'<script id="__NEXT_DATA__"[^>]*>(.*?)</script>', re.S)
 
 
 def _datos(url: str) -> dict | None:
-    r = get(url, retries=0)   # 404 = barrio sin avisos: no insistir
-    if not r or r.status_code != 200:
+    # 404 = barrio sin avisos: no insistir. Cualquier otra falla (timeout,
+    # 429, 5xx) se reintenta: el 18-12 un error pasajero dejó fuera todos los
+    # barrios y TocToc trajo 701 avisos en vez de ~1.570.
+    r = None
+    for intento in range(3):
+        try:
+            r = requests.get(url, headers=_HEADERS, timeout=40)
+        except requests.RequestException as e:
+            log(f"  error de red ({e.__class__.__name__}) en {url}")
+            r = None
+        if r is not None and r.status_code in (200, 404):
+            break
+        if r is not None:
+            log(f"  HTTP {r.status_code} en {url}")
+        time.sleep(5 * (intento + 1))
+    if r is None or r.status_code != 200:
         return None
     m = _RE_NEXT.search(r.text)
     if not m:
