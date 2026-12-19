@@ -51658,5 +51658,87 @@
     "superficie_util_m2": 20,
     "superficie_total_m2": 20,
     "corredor": true
+  },
+  "77a50cffaa0c4408": {
+    "gastos_comunes_clp": 90000,
+    "antiguedad_anios": 15,
+    "admite_mascotas": false,
+    "amoblado": true,
+    "estacionamientos": 1,
+    "bodegas": 0,
+    "piso": 8,
+    "orientacion": "NO",
+    "superficie_util_m2": 62,
+    "superficie_total_m2": 64,
+    "corredor": true
+  },
+  "ce462dfe69a7aab1": {
+    "gastos_comunes_clp": 100000,
+    "admite_mascotas": false,
+    "amoblado": false,
+    "estacionamientos": 0,
+    "bodegas": 1,
+    "orientacion": "S",
+    "superficie_util_m2": 54,
+    "superficie_total_m2": 54,
+    "corredor": true
+  },
+  "88f804a62ef8baad": {
+    "gastos_comunes_clp": 86000,
+    "admite_mascotas": false,
+    "amoblado": false,
+    "estacionamientos": 0,
+    "bodegas": 1,
+    "superficie_util_m2": 54,
+    "superficie_total_m2": 54,
+    "corredor": true
+  },
+  "b38d764d22434aa1": {
+    "gastos_comunes_clp": 76000,
+    "antiguedad_anios": 13,
+    "admite_mascotas": true,
+    "amoblado": false,
+    "estacionamientos": 0,
+    "bodegas": 0,
+    "piso": 6,
+    "orientacion": "O",
+    "superficie_util_m2": 40,
+    "superficie_total_m2": 40,
+    "corredor": true
+  },
+  "a830344059b2307c": {
+    "gastos_comunes_clp": 65000,
+    "antiguedad_anios": 18,
+    "admite_mascotas": true,
+    "amoblado": false,
+    "estacionamientos": 1,
+    "bodegas": 0,
+    "orientacion": "N",
+    "superficie_util_m2": 53,
+    "superficie_total_m2": 55,
+    "corredor": true
+  },
+  "3e25b154efb6f8de": {
+    "gastos_comunes_clp": 100000,
+    "admite_mascotas": true,
+    "amoblado": false,
+    "estacionamientos": 0,
+    "bodegas": 0,
+    "orientacion": "O",
+    "superficie_util_m2": 42,
+    "superficie_total_m2": 47,
+    "corredor": true
+  },
+  "edffc0766ad99b8e": {
+    "gastos_comunes_clp": 140000,
+    "admite_mascotas": true,
+    "amoblado": false,
+    "estacionamientos": 1,
+    "bodegas": 1,
+    "piso": 10,
+    "orientacion": "SO",
+    "superficie_util_m2": 55,
+    "superficie_total_m2": 55,
+    "corredor": true
   }
 }
