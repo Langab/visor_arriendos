@@ -90036,5 +90036,65 @@
     "superficie_util_m2": 45,
     "superficie_total_m2": 47,
     "corredor": true
+  },
+  "91004f77bf82d504": {
+    "gastos_comunes_clp": 110000,
+    "admite_mascotas": false,
+    "amoblado": false,
+    "estacionamientos": 0,
+    "bodegas": 0,
+    "superficie_util_m2": 55,
+    "superficie_total_m2": 55,
+    "corredor": true
+  },
+  "711024bb53c74edb": {
+    "cp_revisado": true,
+    "cp_v2": true,
+    "direccion_ficha": "Avenida Beauchef 1916, Santiago",
+    "comuna_ficha": "Santiago",
+    "gastos_comunes_clp": 50000
+  },
+  "6c9f06d1d7230039": {
+    "cp_revisado": true,
+    "cp_v2": true,
+    "gastos_comunes_clp": 155000
+  },
+  "2d3a9f237a39831d": {
+    "cp_revisado": true,
+    "cp_v2": true,
+    "direccion_ficha": "Guillermo Mann 805, Ñuñoa",
+    "comuna_ficha": "Ñuñoa",
+    "gastos_comunes_clp": 153000
+  },
+  "38c37198f0390a67": {
+    "cp_revisado": true,
+    "cp_v2": true,
+    "gastos_comunes_clp": 115000
+  },
+  "4f1bfc48494e1515": {
+    "cp_revisado": true,
+    "cp_v2": true,
+    "direccion_ficha": "Amplio dpto. 2D+2B -Ñuñoa (194315), Ñuñoa",
+    "comuna_ficha": "Ñuñoa",
+    "gastos_comunes_clp": 95000
+  },
+  "ed6064b2facf0bba": {
+    "cp_revisado": true,
+    "cp_v2": true,
+    "direccion_ficha": "Moderno y Luminoso, Ideal Inversión (194286), Ñuñoa",
+    "comuna_ficha": "Ñuñoa",
+    "gastos_comunes_clp": 160000
+  },
+  "1a4dcb087d7b5871": {
+    "gastos_comunes_clp": 135000,
+    "admite_mascotas": true,
+    "amoblado": false,
+    "estacionamientos": 1,
+    "bodegas": 1,
+    "piso": 8,
+    "orientacion": "O",
+    "superficie_util_m2": 48,
+    "superficie_total_m2": 56,
+    "corredor": true
   }
 }

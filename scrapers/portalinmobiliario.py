@@ -237,6 +237,21 @@ def scrape() -> list[Listing]:
 
 def main():
     log("=== Scraper Portal Inmobiliario ===")
+    # (21-12-2026) Primero la API oficial de Mercado Libre, si hay claves en
+    # ~/.config/visor_arriendos/mercadolibre.json (ver pi_api.py): sin muro.
+    # Si no hay claves o trae muy poco, sigue el recorrido web de siempre.
+    try:
+        import pi_api
+        por_api = pi_api.scrape()
+    except Exception as e:  # la API nunca debe botar el scraper web
+        log(f"  API de Mercado Libre falló ({e}); sigo con la web")
+        por_api = None
+    if por_api is not None and len(por_api) >= 300:
+        log(f"  API de Mercado Libre: {len(por_api)} avisos (no hace falta la web)")
+        base.guardar(FUENTE, por_api)
+        return
+    if por_api is not None:
+        log(f"  API de Mercado Libre trajo solo {len(por_api)}: sigo con la web")
     listings = scrape()
     base.guardar(FUENTE, listings)
 

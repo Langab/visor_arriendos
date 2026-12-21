@@ -123,6 +123,13 @@ ZONA_IDEAL = {
     "Salvador / C. Santa María": [
         (-33.43157, -70.63005), (-33.43261, -70.62868), (-33.43446, -70.62600),
     ],
+    # (21-12-2026) «agrega a vaticano chico como punto de interés»: el barrio
+    # entre el Parque Bustamante y Salvador (Providencia). OSM lo tiene solo como
+    # punto (-33.43765, -70.62933, Nominatim); se usa un tramo corto por Condell
+    # que pasa por ese punto.
+    "Vaticano Chico": [
+        (-33.43665, -70.62925), (-33.43865, -70.62941),
+    ],
 }
 # (hasta 07-12 también era zona ideal; queda de referencia)
 DIAGONAL_PARAGUAY = {
@@ -253,7 +260,7 @@ def _dist_m(lat1, lng1, lat2, lng2) -> float:
 
 def AJUSTAR_LISTING(l: dict) -> None:
     """Match: 2+ dormitorios y 1+ baño, ≤ $700.000 total y a ≤ 600 m de
-    calle Lastarria, el Parque Forestal, el Parque Bustamante o Salvador /
+    calle Lastarria, el Parque Forestal, el Parque Bustamante, Vaticano Chico o Salvador /
     Clínica Santa María (depto o casa). Plan B: lo mismo en otro barrio de siempre.
     Plan loco: 3+ dormitorios y 2+ baños, ≤ $900.000 total, en esa misma zona.
 

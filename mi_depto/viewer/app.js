@@ -55,7 +55,7 @@
   // ===================================================================
   const ZONA_CORTA = { "Av. Portugal": "Av. Portugal", "Parque Bustamante": "P. Bustamante",
     "Lastarria": "Lastarria", "Diagonal Paraguay": "Diag. Paraguay",
-    "Parque Forestal": "P. Forestal", "Salvador / C. Santa María": "Salvador" };
+    "Parque Forestal": "P. Forestal", "Vaticano Chico": "Vaticano Chico", "Salvador / C. Santa María": "Salvador" };
 
   const SOLO = {
     ls: "areagris_",
@@ -793,7 +793,7 @@
     if (META.es_primera_foto) return t + `<span class="ub-tag">primera foto</span>`;
     if (META.nuevos_desde_anterior == null) return t;
     const n = META.nuevos_desde_anterior || 0, baja = META.bajaron_precio || 0;
-    return t + `<span class="ub-tag nuevo">${n} nuevas</span>` + (baja ? `<span class="ub-tag baja">▼ ${baja} bajaron</span>` : "");
+    return t + `<button type="button" class="ub-tag nuevo">${n} nuevas</button>` + (baja ? `<span class="ub-tag baja">▼ ${baja} bajaron</span>` : "");
   }
   function montarBannerActualizacion() {
     const bar = $("#update-bar");
@@ -833,7 +833,9 @@
   }
   function refrescarContadoresTemporales() {
     const set = (id, n) => { const el = $(id); if (el) el.textContent = n ? `(${n})` : ""; };
-    set("#f-nuevas-n", LISTINGS.filter((l) => l.es_nuevo).length);
+    const nNuevos = LISTINGS.filter((l) => l.es_nuevo).length;
+    set("#f-nuevas-n", nNuevos);
+    ["#nuevos-n", "#dock-nuevos-n"].forEach((sel) => { const el = $(sel); if (el) el.textContent = nNuevos || ""; });
     set("#f-bajaron-n", LISTINGS.filter((l) => l.precio_delta && l.precio_delta < 0).length);
     set("#f-ofertas-n", LISTINGS.filter((l) => l.etiqueta_precio === "oferta").length);
   }
@@ -946,6 +948,7 @@
     if (verRes) verRes.textContent = items.length ? `Ver ${items.length} ${items.length === 1 ? "propiedad" : "propiedades"}` : "Sin resultados";
     const nAct = filtrosActivos();
     $("#dock-n").textContent = nAct || "";
+    ["#nuevos-btn", "#dock-nuevos"].forEach((sel) => $(sel)?.setAttribute("aria-pressed", F["f-nuevas"]));
     $("#abrir-filtros").setAttribute("aria-label", nAct ? `Filtros, ${nAct} activos` : "Filtros");
 
     if (vista === "metricas") return pintarMetricas();
@@ -1054,6 +1057,17 @@
     $("#match-btn").addEventListener("click", () => toggle($("#match-btn"), [$("#dock-match")]));
     $("#dock-match").addEventListener("click", () => toggle($("#dock-match"), [$("#match-btn")]));
     $("#planb-btn")?.addEventListener("click", () => toggle($("#planb-btn")));
+    // «Solo nuevos» a un toque: arriba de los resultados, en la barra del celular
+    // y en la etiqueta «N nuevas» de la actualización. Todos manejan el mismo
+    // switch del panel de filtros (#f-nuevas), así nunca se contradicen.
+    const alternarNuevos = () => {
+      const cb = $("#f-nuevas"); if (!cb) return;
+      cb.checked = !cb.checked;
+      if (cb.checked && vista !== "lista" && vista !== "mapa") cambiarVista("lista");
+      render();
+    };
+    ["#nuevos-btn", "#dock-nuevos"].forEach((sel) => $(sel)?.addEventListener("click", alternarNuevos));
+    $("#update-bar")?.addEventListener("click", (e) => { if (e.target.closest(".ub-tag.nuevo")) alternarNuevos(); });
     $("#planloco-btn")?.addEventListener("click", () => toggle($("#planloco-btn")));
     $("#reset").addEventListener("click", limpiar);
   }

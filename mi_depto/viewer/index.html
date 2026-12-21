@@ -13,11 +13,11 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="style.css?v=12" />
+  <link rel="stylesheet" href="style.css?v=14" />
   <script defer src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"
           integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo=" crossorigin="anonymous"></script>
   <script defer src="data.js"></script>
-  <script defer src="app.js?v=12"></script>
+  <script defer src="app.js?v=14"></script>
 </head>
 <body data-modo="mio">
   <svg class="sprite" aria-hidden="true" focusable="false">
@@ -44,7 +44,7 @@
       <div class="logo" aria-hidden="true"></div>
       <div>
         <h1>MI DEPTO</h1>
-        <p class="sub">2+ piezas y 1+ baño · hasta $700.000 con GC · ideal Lastarria→Baquedano, P. Bustamante o Salvador</p>
+        <p class="sub">2+ piezas y 1+ baño · hasta $700.000 con GC · ideal Lastarria→Baquedano, P. Bustamante, Vaticano Chico o Salvador</p>
       </div>
     </div>
     <div class="stats" id="stats" aria-label="Resumen"></div>
@@ -80,7 +80,7 @@
             <span class="match-emoji" aria-hidden="true"></span>
             <span class="match-txt">
               <b>Match</b>
-              <small>2+ dormitorios y 1+ baño · hasta $700.000 total · a 600 m o menos de Lastarria, el Parque Forestal, el Parque Bustamante o Salvador / Clínica Santa María</small>
+              <small>2+ dormitorios y 1+ baño · hasta $700.000 total · a 600 m o menos de Lastarria, el Parque Forestal, el Parque Bustamante, Vaticano Chico o Salvador / Clínica Santa María</small>
             </span>
             <span class="match-count" id="match-count">0</span>
           </button>
@@ -179,7 +179,7 @@
           <label class="field">
             <span>Distancia máx. a la zona ideal: <strong class="val" id="f-zona-val"></strong></span>
             <input type="range" id="f-zona" min="100" max="3000" step="100" value="3000" />
-            <small class="hint">En línea recta al trazado más cercano: calle Lastarria, Parque Forestal, Parque Bustamante o Salvador / Clínica Santa María. 600 m ≈ 5 cuadras.</small>
+            <small class="hint">En línea recta al trazado más cercano: calle Lastarria, Parque Forestal, Parque Bustamante, Vaticano Chico o Salvador / Clínica Santa María. 600 m ≈ 5 cuadras.</small>
           </label>
           <div class="switches">
             <label class="switch"><input type="checkbox" id="f-sector" /><span>Solo en el sector (barrio objetivo o a 1,2 km o menos)</span></label>
@@ -235,7 +235,10 @@
     <!-- ====================== CONTENIDO ====================== -->
     <main class="content" id="resultados" tabindex="-1">
       <div class="result-bar">
-        <span id="count" aria-live="polite"></span>
+        <span class="count-grupo">
+          <span id="count" aria-live="polite"></span>
+          <button type="button" id="nuevos-btn" class="nuevos-btn" aria-pressed="false">Solo nuevos <span class="nuevos-n" id="nuevos-n"></span></button>
+        </span>
         <span class="legend" aria-hidden="true">
           <span><i class="dot match"></i>match</span>
           <span><i class="dot planb"></i>plan B</span>
@@ -261,6 +264,7 @@
       <svg class="i" aria-hidden="true"><use href="#i-sliders"/></svg>Filtros <span class="dock-n" id="dock-n"></span>
     </button>
     <button type="button" id="dock-match" aria-pressed="false">Match <span class="dock-n" id="dock-match-n"></span></button>
+    <button type="button" id="dock-nuevos" aria-pressed="false">Nuevos <span class="dock-n" id="dock-nuevos-n"></span></button>
   </div>
 
   <template id="tpl-metodo">
@@ -285,6 +289,9 @@
             habitaciones y 2 baños»</b> (18-12) → «Plan loco»: 3+ dormitorios y 2+ baños publicados, hasta $900.000
             total, en la misma zona ideal del match. Para eso la búsqueda ahora pide arriendos de hasta $900.000.
             Ojo: si el aviso no publica gastos comunes se estiman en $100.000, que para un 3D puede quedar corto.</li>
+          <li><b>«Agrega a Vaticano Chico como punto de interés»</b> (21-12) → el barrio entre el Parque Bustamante y
+            Salvador (Providencia) pasa a ser parte de la zona ideal: cuenta para el match y el plan loco a 600 m o
+            menos.</li>
           <li><b>Los mismos barrios de los otros visores</b> → todo lo demás dentro del tope y en esos barrios
             (Diagonal Paraguay, Bellas Artes, Santa Isabel, Portugal, Barrio Italia, Salvador, Manuel Montt, Pedro de
             Valdivia, Los Leones) es «Plan B».</li>
@@ -313,7 +320,7 @@
         <p class="met">Del mapa de OpenStreetMap se sacaron dos trazados: la <b>calle Lastarria</b>, desde la Alameda
           (Metro U. Católica) hasta el Parque Forestal, y el eje del <b>Parque Bustamante</b>, desde el Metro
           Baquedano hasta Rancagua. Desde el 16-12 también el borde del <b>Parque Forestal</b> (Bellas Artes → Plaza
-          Baquedano) y <b>Salvador / Clínica Santa María</b> (Población León XIII → Metro Salvador). Se usa el más cercano. Para cada departamento se calcula la distancia en línea recta:</p>
+          Baquedano), <b>Vaticano Chico</b> (por Condell, entre el Parque Bustamante y Salvador; desde el 21-12) y <b>Salvador / Clínica Santa María</b> (Población León XIII → Metro Salvador). Se usa el más cercano. Para cada departamento se calcula la distancia en línea recta:</p>
         <ul class="met">
           <li><b>hasta 600 m</b>: en la zona (etiqueta oscura) · <b>hasta 1,2 km</b>: cerca (unos 15 minutos a pie).</li>
           <li>En el mapa, las líneas punteadas son la calle y el parque, y el círculo marca 400 m alrededor del ejemplo.</li>
@@ -322,7 +329,7 @@
       </div>
       <div class="metric-card">
         <h3>2 · El match y el semáforo</h3>
-        <div class="met-formula">2+ dormitorios · 1+ baño · total ≤ $700.000 · a ≤ 600 m de Lastarria, P. Forestal, P. Bustamante o Salvador</div>
+        <div class="met-formula">2+ dormitorios · 1+ baño · total ≤ $700.000 · a ≤ 600 m de Lastarria, P. Forestal, P. Bustamante, Vaticano Chico o Salvador</div>
         <p class="met"><b>Plan B</b> = lo mismo en otro de los barrios de siempre (o a ≤ 1,2 km).
           <b>Calza</b> = dentro del tope pero lejos · <b>parcial</b> = dentro del tope con menos de 2 dormitorios ·
           <b>fuera</b> = se pasa del tope.</p>
