@@ -36,11 +36,17 @@ if [ "${1:-}" = "--reintento" ]; then
         echo "Otra corrida sigue en curso: no reintento ahora." >> "$LOG"
         exit 0
     fi
-    if ! python3 reintento_pi.py >> "$LOG" 2>&1; then
+    python3 reintento_pi.py >> "$LOG" 2>&1
+    codigo=$?
+    if [ "$codigo" = "4" ]; then
+        # la mañana no trajo nada (sin red): se corre el pipeline completo
+        python3 run_all.py --enrich >> "$LOG" 2>&1
+    elif [ "$codigo" = "0" ]; then
+        python3 run_all.py --solo-consolidar --enrich >> "$LOG" 2>&1
+    else
         echo "Fin (sin reintento): $(date '+%H:%M:%S')" >> "$LOG"
         exit 0
     fi
-    python3 run_all.py --solo-consolidar --enrich >> "$LOG" 2>&1
 else
 # 1) Pipeline: PI + Chilepropiedades + Yapo, consolida y saca la foto del día.
 #    (--enrich agrega gastos comunes/antigüedad reales a los avisos nuevos; usa

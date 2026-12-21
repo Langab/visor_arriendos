@@ -7,7 +7,8 @@ de lo habitual (data/estado_pi.json, lo escribe consolidate.py), se vuelve a
 recorrer PI y se SUMA lo nuevo a lo de la mañana: un aviso que salió en
 cualquiera de las dos pasadas cuenta como visto hoy.
 
-Salida: código 0 = se reintentó (hay que reconsolidar); 3 = no hacía falta.
+Salida: código 0 = se reintentó (hay que reconsolidar); 3 = no hacía falta;
+4 = la mañana no trajo nada de ninguna fuente (hay que correr todo).
 """
 from __future__ import annotations
 
@@ -42,6 +43,15 @@ def main() -> int:
         print(f"Reintento: en la mañana PI trajo {estado.get('pi_hoy')} avisos "
               f"(antes {estado.get('pi_antes')}): completo, no hace falta.")
         return 3
+
+    # (21-12-2026) Si en la mañana TODAS las fuentes vinieron vacías (sin red,
+    # como el 20-12), no basta con re-leer PI: hay que correr todo de nuevo.
+    otras = sum(len(_cargar(os.path.join(config.RAW_DIR, f)))
+                for f in os.listdir(config.RAW_DIR)
+                if f.endswith(".json") and f != "portalinmobiliario.json")
+    if otras == 0:
+        print("Reintento: en la mañana ninguna fuente trajo avisos. Corro todo de nuevo.")
+        return 4
 
     manana = _cargar(RAW_PI)
     print(f"Reintento: en la mañana PI trajo {estado.get('pi_hoy')} de "

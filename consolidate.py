@@ -394,6 +394,26 @@ def _fuente_colapsada(listings: list[dict]) -> bool:
     return False
 
 
+def _otras_fuentes_caidas(listings: list[dict]) -> bool:
+    """(21-12-2026) Lo mismo que _fuente_colapsada, pero para Yapo, TocToc,
+    GoPlaceIt y Chilepropiedades juntas. El 20-12 la mañana no tuvo red (todas
+    las fuentes en 0) y el reintento de la tarde solo re-leyó PI: se publicó
+    un master de 1.314 avisos sin las otras cuatro fuentes."""
+    if not os.path.exists(config.MASTER_JSON):
+        return False
+    try:
+        prev = json.load(open(config.MASTER_JSON, encoding="utf-8"))
+    except Exception:
+        return False
+    prev_otras = sum(1 for l in prev if l.get("fuente") != "portalinmobiliario")
+    ahora_otras = sum(1 for l in listings if l.get("fuente") != "portalinmobiliario")
+    if prev_otras >= 500 and ahora_otras < prev_otras * 0.3:
+        print(f"⚠ Las fuentes que no son PI trajeron {ahora_otras} avisos y el master "
+              f"anterior tenía {prev_otras}: falló la extracción, no el mercado.")
+        return True
+    return False
+
+
 # Bloqueo PARCIAL: PI trae bastante menos que ayer, pero no tan poco como para
 # descartar el día (eso lo ataja _fuente_colapsada). Sin esto, los avisos que
 # quedaron en las páginas bloqueadas "desaparecen" aunque sigan publicados.
@@ -504,6 +524,10 @@ def consolidar(geo: bool = True, snapshot: bool = True):
     listings = deduplicar(listings)
     print(f"Tras deduplicar: {len(listings)}")
     _guardar_estado_pi(listings)
+    if _otras_fuentes_caidas(listings):
+        print("  Conservo la base anterior (no escribo salidas ni foto del día). "
+              "Se reintenta en la próxima corrida.")
+        return []
     if _fuente_colapsada(listings):
         # (17-12-2026) Con Yapo, TocToc y GoPlaceIt funcionando, un bloqueo de PI
         # ya no deja la foto rota: el rescate conserva sus avisos de los últimos
