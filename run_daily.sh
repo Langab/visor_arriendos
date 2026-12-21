@@ -21,6 +21,15 @@ export PATH="/Users/langa/anaconda3/bin:/opt/homebrew/bin:/usr/bin:/bin:/usr/sbi
 LOG="$PROY/data/cron.log"
 echo "========== $(date '+%Y-%m-%d %H:%M:%S') ==========" >> "$LOG"
 
+# 00) Esperar a tener internet. Si el Mac recién despierta, la red tarda en
+#     volver: el 05-10-2026 y el 20-12-2026 la corrida partió sin red, todas
+#     las fuentes dieron 0 y ese día no hubo datos. Hasta 10 minutos de espera.
+for _ in $(seq 1 20); do
+    curl -s -o /dev/null --max-time 10 https://www.portalinmobiliario.com && break
+    echo "(sin internet todavía; reintento en 30 s)" >> "$LOG"
+    sleep 30
+done
+
 # 0) Traer lo último pusheado (código y datos), para que el clon de
 #    automatización corra siempre la versión vigente del pipeline.
 git pull --ff-only origin master >> "$LOG" 2>&1 || \
