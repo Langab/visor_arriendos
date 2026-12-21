@@ -3,7 +3,7 @@
     "fuente": "portalinmobiliario",
     "url": "https://portalinmobiliario.com/MLC-4756831812-arriendo-casa-2hab-1ba-providencia-_JM",
     "titulo": "Arriendo Casa 2hab 1ba Providencia",
-    "precio_clp": 665440,
+    "precio_clp": 632000,
     "precio_original": "UF 16",
     "gastos_comunes_clp": null,
     "dormitorios": 2,
@@ -18,28 +18,7 @@
     "lat": null,
     "lng": null,
     "id": "b506f5e431e0b4e7",
-    "extraido_en": "2026-12-20T16:10:58"
-  },
-  {
-    "fuente": "portalinmobiliario",
-    "url": "https://portalinmobiliario.com/MLC-2509979591-casa-de-un-piso-con-patio-privado-renato-zanelli-providencia-_JM",
-    "titulo": "Casa De Un Piso Con Patio Privado Renato Zanelli Providencia",
-    "precio_clp": 582260,
-    "precio_original": "UF 14",
-    "gastos_comunes_clp": null,
-    "dormitorios": 1,
-    "banos": 1,
-    "superficie_m2": 40.0,
-    "direccion": "RENATO ZANELLI, 1317, Campus Oriente, Providencia",
-    "comuna": "Providencia",
-    "barrio": "",
-    "corredor": null,
-    "plazo_entrega": "",
-    "imagen": "https://http2.mlstatic.com/D_NQ_NP_2X_959827-MLC122073937920_122026-E-casa-de-un-piso-con-patio-privado-renato-zanelli-providencia.webp",
-    "lat": null,
-    "lng": null,
-    "id": "6399451a7530efa6",
-    "extraido_en": "2026-12-20T16:11:18"
+    "extraido_en": "2026-12-21T10:58:36"
   },
   {
     "fuente": "portalinmobiliario",
@@ -60,7 +39,7 @@
     "lat": null,
     "lng": null,
     "id": "fb16d963557524b4",
-    "extraido_en": "2026-12-20T16:11:18"
+    "extraido_en": "2026-12-21T10:59:00"
   },
   {
     "fuente": "portalinmobiliario",
@@ -81,7 +60,7 @@
     "lat": null,
     "lng": null,
     "id": "3b1675339fa0bc0e",
-    "extraido_en": "2026-12-20T16:11:38"
+    "extraido_en": "2026-12-21T10:59:17"
   },
   {
     "fuente": "portalinmobiliario",
@@ -102,7 +81,7 @@
     "lat": null,
     "lng": null,
     "id": "9c12d48d559a8fef",
-    "extraido_en": "2026-12-20T16:11:38"
+    "extraido_en": "2026-12-21T10:59:17"
   },
   {
     "fuente": "portalinmobiliario",
@@ -123,7 +102,7 @@
     "lat": null,
     "lng": null,
     "id": "f7a49635f6cf970a",
-    "extraido_en": "2026-12-20T16:11:38"
+    "extraido_en": "2026-12-21T10:59:17"
   },
   {
     "fuente": "portalinmobiliario",
@@ -144,7 +123,7 @@
     "lat": null,
     "lng": null,
     "id": "8acbf2007db81b2e",
-    "extraido_en": "2026-12-20T16:11:38"
+    "extraido_en": "2026-12-21T10:59:17"
   },
   {
     "fuente": "portalinmobiliario",
@@ -165,7 +144,7 @@
     "lat": null,
     "lng": null,
     "id": "823a24f35c3c2e92",
-    "extraido_en": "2026-12-20T16:11:38"
+    "extraido_en": "2026-12-21T10:59:17"
   },
   {
     "fuente": "portalinmobiliario",
@@ -186,7 +165,7 @@
     "lat": null,
     "lng": null,
     "id": "2acdcd68ad8c353a",
-    "extraido_en": "2026-12-20T16:11:38"
+    "extraido_en": "2026-12-21T10:59:17"
   },
   {
     "fuente": "portalinmobiliario",
@@ -207,7 +186,7 @@
     "lat": null,
     "lng": null,
     "id": "1b2c8011583cce38",
-    "extraido_en": "2026-12-20T16:11:38"
+    "extraido_en": "2026-12-21T10:59:17"
   },
   {
     "fuente": "portalinmobiliario",
@@ -228,7 +207,7 @@
     "lat": null,
     "lng": null,
     "id": "bd1540b6ed288525",
-    "extraido_en": "2026-12-20T16:11:38"
+    "extraido_en": "2026-12-21T10:59:17"
   },
   {
     "fuente": "portalinmobiliario",
@@ -249,7 +228,7 @@
     "lat": null,
     "lng": null,
     "id": "344d0ab73303e3d7",
-    "extraido_en": "2026-12-20T16:11:38"
+    "extraido_en": "2026-12-21T10:59:17"
   },
   {
     "fuente": "portalinmobiliario",
@@ -270,7 +249,7 @@
     "lat": null,
     "lng": null,
     "id": "25d8ae212f3c72a4",
-    "extraido_en": "2026-12-20T16:11:38"
+    "extraido_en": "2026-12-21T10:59:17"
   },
   {
     "fuente": "portalinmobiliario",
@@ -291,7 +270,7 @@
     "lat": null,
     "lng": null,
     "id": "6e0cf83dcff02659",
-    "extraido_en": "2026-12-20T16:11:38"
+    "extraido_en": "2026-12-21T10:59:17"
   },
   {
     "fuente": "portalinmobiliario",
@@ -312,7 +291,7 @@
     "lat": null,
     "lng": null,
     "id": "009ad2afbae3ad8e",
-    "extraido_en": "2026-12-20T16:11:38"
+    "extraido_en": "2026-12-21T10:59:17"
   },
   {
     "fuente": "portalinmobiliario",
@@ -333,7 +312,7 @@
     "lat": null,
     "lng": null,
     "id": "ff43fecf4cfd43ab",
-    "extraido_en": "2026-12-20T16:11:38"
+    "extraido_en": "2026-12-21T10:59:17"
   },
   {
     "fuente": "portalinmobiliario",
@@ -354,7 +333,7 @@
     "lat": null,
     "lng": null,
     "id": "9a7b23a2c6c90dbd",
-    "extraido_en": "2026-12-20T16:11:38"
+    "extraido_en": "2026-12-21T10:59:17"
   },
   {
     "fuente": "portalinmobiliario",
@@ -375,7 +354,7 @@
     "lat": null,
     "lng": null,
     "id": "e02f0e7028cbe25a",
-    "extraido_en": "2026-12-20T16:11:38"
+    "extraido_en": "2026-12-21T10:59:17"
   },
   {
     "fuente": "portalinmobiliario",
@@ -396,7 +375,7 @@
     "lat": null,
     "lng": null,
     "id": "6a9c4698fe195261",
-    "extraido_en": "2026-12-20T16:11:38"
+    "extraido_en": "2026-12-21T10:59:17"
   },
   {
     "fuente": "portalinmobiliario",
@@ -417,7 +396,7 @@
     "lat": null,
     "lng": null,
     "id": "855ace86ec6ebe43",
-    "extraido_en": "2026-12-20T16:11:38"
+    "extraido_en": "2026-12-21T10:59:17"
   },
   {
     "fuente": "portalinmobiliario",
@@ -438,7 +417,7 @@
     "lat": null,
     "lng": null,
     "id": "da4f9179719987fc",
-    "extraido_en": "2026-12-20T16:11:38"
+    "extraido_en": "2026-12-21T10:59:17"
   },
   {
     "fuente": "portalinmobiliario",
@@ -459,7 +438,7 @@
     "lat": null,
     "lng": null,
     "id": "99a164b760c9ea46",
-    "extraido_en": "2026-12-20T16:11:38"
+    "extraido_en": "2026-12-21T10:59:17"
   },
   {
     "fuente": "portalinmobiliario",
@@ -480,7 +459,7 @@
     "lat": null,
     "lng": null,
     "id": "3f439cff14284efe",
-    "extraido_en": "2026-12-20T16:11:38"
+    "extraido_en": "2026-12-21T10:59:17"
   },
   {
     "fuente": "portalinmobiliario",
@@ -501,7 +480,7 @@
     "lat": null,
     "lng": null,
     "id": "c372dc063c54b2f1",
-    "extraido_en": "2026-12-20T16:11:38"
+    "extraido_en": "2026-12-21T10:59:17"
   },
   {
     "fuente": "portalinmobiliario",
@@ -522,7 +501,7 @@
     "lat": null,
     "lng": null,
     "id": "635ebe5c7bd9b9dc",
-    "extraido_en": "2026-12-20T16:11:38"
+    "extraido_en": "2026-12-21T10:59:17"
   },
   {
     "fuente": "portalinmobiliario",
@@ -543,13 +522,13 @@
     "lat": null,
     "lng": null,
     "id": "a5fa6e825bb4e950",
-    "extraido_en": "2026-12-20T16:11:38"
+    "extraido_en": "2026-12-21T10:59:17"
   },
   {
     "fuente": "portalinmobiliario",
     "url": "https://portalinmobiliario.com/MLC-2462276767-espectacular-casa-de-2-pisos-en-cite-barrio-franklin-_JM",
     "titulo": "Espectacular Casa De 2 Pisos En Cité Barrio Franklin",
-    "precio_clp": 374310,
+    "precio_clp": 355500,
     "precio_original": "UF 9",
     "gastos_comunes_clp": null,
     "dormitorios": 2,
@@ -564,7 +543,7 @@
     "lat": null,
     "lng": null,
     "id": "975014e88b19487c",
-    "extraido_en": "2026-12-20T16:11:38"
+    "extraido_en": "2026-12-21T10:59:17"
   },
   {
     "fuente": "portalinmobiliario",
@@ -585,13 +564,13 @@
     "lat": null,
     "lng": null,
     "id": "8d409ac0af40de14",
-    "extraido_en": "2026-12-20T16:11:38"
+    "extraido_en": "2026-12-21T10:59:17"
   },
   {
     "fuente": "portalinmobiliario",
     "url": "https://portalinmobiliario.com/MLC-4737282134-espectacular-casa-remodelada-club-hipico-blanco-encalada-_JM",
     "titulo": "Espectacular Casa Remodelada Club Hípico / Blanco Encalada",
-    "precio_clp": 374310,
+    "precio_clp": 355500,
     "precio_original": "UF 9",
     "gastos_comunes_clp": null,
     "dormitorios": 2,
@@ -606,28 +585,7 @@
     "lat": null,
     "lng": null,
     "id": "74d5c5e1e281596f",
-    "extraido_en": "2026-12-20T16:11:38"
-  },
-  {
-    "fuente": "portalinmobiliario",
-    "url": "https://portalinmobiliario.com/MLC-4710199656-casa-antigua-santa-rosacondor-_JM",
-    "titulo": "Casa Antigua. Santa Rosa/condor.",
-    "precio_clp": 650000,
-    "precio_original": "$ 650.000",
-    "gastos_comunes_clp": null,
-    "dormitorios": 4,
-    "banos": 1,
-    "superficie_m2": 80.0,
-    "direccion": "Cóndor 721, Santiago, San Diego, Santiago",
-    "comuna": "Santiago",
-    "barrio": "",
-    "corredor": null,
-    "plazo_entrega": "",
-    "imagen": "https://http2.mlstatic.com/D_NQ_NP_2X_921948-MLC117779316041_092026-E-casa-antigua-santa-rosacondor.webp",
-    "lat": null,
-    "lng": null,
-    "id": "0c56ce4aafe811d0",
-    "extraido_en": "2026-12-20T16:11:38"
+    "extraido_en": "2026-12-21T10:59:17"
   },
   {
     "fuente": "portalinmobiliario",
@@ -648,6 +606,6 @@
     "lat": null,
     "lng": null,
     "id": "117cf339aadc914e",
-    "extraido_en": "2026-12-20T16:11:38"
+    "extraido_en": "2026-12-21T10:59:17"
   }
 ]

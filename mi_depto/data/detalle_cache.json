@@ -82067,7 +82067,11 @@
     "corredor": true
   },
   "ec91706620ae9c4a": {
-    "cp_revisado": true
+    "cp_revisado": true,
+    "cp_v2": true,
+    "direccion_ficha": "Diagonal Vicuña Mackenna 2004/ Metro Ñuble, Santiago",
+    "comuna_ficha": "Santiago",
+    "gastos_comunes_clp": 120000
   },
   "ee20d572339ca316": {
     "cp_revisado": true,
@@ -89883,6 +89887,80 @@
     "orientacion": "N",
     "superficie_util_m2": 50,
     "superficie_total_m2": 50,
+    "corredor": true
+  },
+  "fdd4648082d665d4": {
+    "gastos_comunes_clp": 135000,
+    "admite_mascotas": true,
+    "amoblado": false,
+    "estacionamientos": 0,
+    "bodegas": 1,
+    "orientacion": "NO",
+    "superficie_util_m2": 79,
+    "superficie_total_m2": 74,
+    "corredor": true
+  },
+  "8c99f4454300e8d6": {
+    "gastos_comunes_clp": 80000,
+    "admite_mascotas": false,
+    "amoblado": true,
+    "estacionamientos": 0,
+    "bodegas": 0,
+    "piso": 4,
+    "orientacion": "O",
+    "superficie_util_m2": 69,
+    "superficie_total_m2": 75,
+    "corredor": true
+  },
+  "d17d5bbb0702cca0": {
+    "cp_revisado": true,
+    "cp_v2": true,
+    "direccion_ficha": "Til Til 1980, Ñuñoa",
+    "comuna_ficha": "Ñuñoa",
+    "gastos_comunes_clp": 170000
+  },
+  "30608785424f83b4": {
+    "cp_revisado": true,
+    "cp_v2": true,
+    "direccion_ficha": "Vive la Comodidad en Zona Céntrica (194286), Ñuñoa",
+    "comuna_ficha": "Ñuñoa",
+    "gastos_comunes_clp": 160000
+  },
+  "fcfcb2dd92e90bc6": {
+    "cp_revisado": true,
+    "cp_v2": true,
+    "direccion_ficha": "Vive Tranquilo y conectado en Barrio Ñuñoa (194272), Ñuñoa",
+    "comuna_ficha": "Ñuñoa",
+    "gastos_comunes_clp": 130000
+  },
+  "ea488fcfbb0dbe83": {
+    "cp_revisado": true,
+    "cp_v2": true,
+    "gastos_comunes_clp": 100000
+  },
+  "7ff854aeec37712f": {
+    "gastos_comunes_clp": 100000,
+    "antiguedad_anios": 11,
+    "admite_mascotas": true,
+    "amoblado": false,
+    "estacionamientos": 1,
+    "bodegas": 1,
+    "piso": 5,
+    "orientacion": "O",
+    "superficie_util_m2": 47,
+    "superficie_total_m2": 50,
+    "corredor": true
+  },
+  "98048c99910b463e": {
+    "gastos_comunes_clp": 110000,
+    "admite_mascotas": true,
+    "amoblado": true,
+    "estacionamientos": 0,
+    "bodegas": 0,
+    "piso": 1,
+    "orientacion": "N",
+    "superficie_util_m2": 50,
+    "superficie_total_m2": 54,
     "corredor": true
   }
 }

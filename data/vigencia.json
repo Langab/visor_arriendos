@@ -8,8 +8,8 @@
   "fecha": "2026-12-16"
  },
  "3cd16feeef7bdad1": {
-  "estado": "activa",
-  "fecha": "2026-12-18"
+  "estado": "finalizada",
+  "fecha": "2026-12-21"
  },
  "7bfc3f1592e6e3d6": {
   "estado": "finalizada",
@@ -72,7 +72,11 @@
   "fecha": "2026-12-18"
  },
  "dc729fb76284532d": {
+  "estado": "finalizada",
+  "fecha": "2026-12-21"
+ },
+ "1cbcd43596d3cc7e": {
   "estado": "activa",
-  "fecha": "2026-12-18"
+  "fecha": "2026-12-21"
  }
 }

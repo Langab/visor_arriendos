@@ -3,7 +3,7 @@
     "fuente": "chilepropiedades",
     "url": "https://chilepropiedades.cl/ver-publicacion/arriendo-mensual/providencia/casa/llewellyn-jones-1500/153475726",
     "titulo": "Casa Comercial Providencia 6 Privados 4 Baños",
-    "precio_clp": 3535150,
+    "precio_clp": 3357500,
     "precio_original": "UF 85",
     "gastos_comunes_clp": null,
     "dormitorios": 6,
@@ -18,13 +18,13 @@
     "lat": null,
     "lng": null,
     "id": "84f074cbcf072619",
-    "extraido_en": "2026-12-20T16:11:52"
+    "extraido_en": "2026-12-21T10:59:29"
   },
   {
     "fuente": "chilepropiedades",
     "url": "https://chilepropiedades.cl/ver-publicacion/arriendo-mensual/providencia/casa/renato-zanelli-1317/153119287",
     "titulo": "Casa de Un Piso con Patio Privado Renato Zanelli Providencia",
-    "precio_clp": 582260,
+    "precio_clp": 553000,
     "precio_original": "UF 14",
     "gastos_comunes_clp": null,
     "dormitorios": 1,
@@ -39,28 +39,7 @@
     "lat": null,
     "lng": null,
     "id": "fd1e1169ba9d53bc",
-    "extraido_en": "2026-12-20T16:11:52"
-  },
-  {
-    "fuente": "chilepropiedades",
-    "url": "https://chilepropiedades.cl/ver-publicacion/arriendo-mensual/providencia/casa/nueva-shackleton-2149-providencia-region-metropolitana-de-santiago-7500000-chile/153060057",
-    "titulo": "Nueva Shackleton 2149, Providencia, Región Metropolitana de Santiago 7500000, Chile, Providencia",
-    "precio_clp": 2204270,
-    "precio_original": "UF 53",
-    "gastos_comunes_clp": null,
-    "dormitorios": 4,
-    "banos": 3,
-    "superficie_m2": 202.0,
-    "direccion": "Nueva Shackleton 2149, Providencia, Región Metropolitana de Santiago 7500000, Chile, Providencia",
-    "comuna": "Providencia",
-    "barrio": "",
-    "corredor": null,
-    "plazo_entrega": "",
-    "imagen": "https://chilepropiedades.cl/imagenes/publicacion/0/2a93ba52-1d68-4cdd-b285-b9fc9b9f19f7-1797354642490.jpg",
-    "lat": null,
-    "lng": null,
-    "id": "d50eb1488d0cfb68",
-    "extraido_en": "2026-12-20T16:11:52"
+    "extraido_en": "2026-12-21T10:59:29"
   },
   {
     "fuente": "chilepropiedades",
@@ -81,34 +60,13 @@
     "lat": null,
     "lng": null,
     "id": "05b7918f1958560d",
-    "extraido_en": "2026-12-20T16:11:52"
-  },
-  {
-    "fuente": "chilepropiedades",
-    "url": "https://chilepropiedades.cl/ver-publicacion/arriendo-mensual/providencia/casa/gran-casa-en-arriendo-en-providencia-11468/152884437",
-    "titulo": "En Providencia",
-    "precio_clp": 1200000,
-    "precio_original": "$ 1.200.000",
-    "gastos_comunes_clp": null,
-    "dormitorios": 4,
-    "banos": 3,
-    "superficie_m2": 150.0,
-    "direccion": "En Providencia",
-    "comuna": "Providencia",
-    "barrio": "",
-    "corredor": null,
-    "plazo_entrega": "",
-    "imagen": "https://chilepropiedades.cl/imagenes/publicacion/0/c483ede3-d6b9-429c-83da-3ded117860ed-1797249188118.jpg",
-    "lat": null,
-    "lng": null,
-    "id": "7307c4f9db36dc4f",
-    "extraido_en": "2026-12-20T16:11:55"
+    "extraido_en": "2026-12-21T10:59:29"
   },
   {
     "fuente": "chilepropiedades",
     "url": "https://chilepropiedades.cl/ver-publicacion/arriendo-mensual/providencia/casa/doctor-torres-bonnen-con-av-salvador/152601850",
     "titulo": "Doctor torres bonnen con av. Salvador, Providencia",
-    "precio_clp": 2037910,
+    "precio_clp": 1935500,
     "precio_original": "UF 49",
     "gastos_comunes_clp": null,
     "dormitorios": 6,
@@ -123,13 +81,13 @@
     "lat": null,
     "lng": null,
     "id": "39f86fcae34ccef1",
-    "extraido_en": "2026-12-20T16:11:55"
+    "extraido_en": "2026-12-21T10:59:29"
   },
   {
     "fuente": "chilepropiedades",
     "url": "https://chilepropiedades.cl/ver-publicacion/arriendo-mensual/providencia/casa/se-arrienda-casa-2-pisos-comercial-193208/152407108",
     "titulo": "En Providencia",
-    "precio_clp": 3535150,
+    "precio_clp": 3357500,
     "precio_original": "UF 85",
     "gastos_comunes_clp": null,
     "dormitorios": 4,
@@ -144,13 +102,13 @@
     "lat": null,
     "lng": null,
     "id": "aee01c435aff1f9a",
-    "extraido_en": "2026-12-20T16:11:55"
+    "extraido_en": "2026-12-21T10:59:31"
   },
   {
     "fuente": "chilepropiedades",
     "url": "https://chilepropiedades.cl/ver-publicacion/arriendo-mensual/providencia/casa/avenida-providencia-pasos-mnauel-montt/152129581",
     "titulo": "Avenida providencia pasos mnauel montt, Providencia",
-    "precio_clp": 2703350,
+    "precio_clp": 2567500,
     "precio_original": "UF 65",
     "gastos_comunes_clp": null,
     "dormitorios": 10,
@@ -165,13 +123,13 @@
     "lat": null,
     "lng": null,
     "id": "d5a1befb5b52e661",
-    "extraido_en": "2026-12-20T16:11:55"
+    "extraido_en": "2026-12-21T10:59:31"
   },
   {
     "fuente": "chilepropiedades",
     "url": "https://chilepropiedades.cl/ver-publicacion/arriendo-mensual/providencia/casa/barrio-italia-s-n/151945784",
     "titulo": "Arriendo Casa 2hab 1ba Providencia",
-    "precio_clp": 665440,
+    "precio_clp": 632000,
     "precio_original": "UF 16",
     "gastos_comunes_clp": null,
     "dormitorios": 2,
@@ -186,13 +144,13 @@
     "lat": null,
     "lng": null,
     "id": "27eeb48f86ffbc34",
-    "extraido_en": "2026-12-20T16:11:55"
+    "extraido_en": "2026-12-21T10:59:31"
   },
   {
     "fuente": "chilepropiedades",
     "url": "https://chilepropiedades.cl/ver-publicacion/arriendo-mensual/providencia/casa/avenida-providencia-altura-1000/151523488",
     "titulo": "Avenida providencia altura 1000, Providencia",
-    "precio_clp": 3535150,
+    "precio_clp": 3357500,
     "precio_original": "UF 85",
     "gastos_comunes_clp": null,
     "dormitorios": 13,
@@ -207,13 +165,13 @@
     "lat": null,
     "lng": null,
     "id": "2b17d4985d5e279d",
-    "extraido_en": "2026-12-20T16:11:55"
+    "extraido_en": "2026-12-21T10:59:31"
   },
   {
     "fuente": "chilepropiedades",
     "url": "https://chilepropiedades.cl/ver-publicacion/arriendo-mensual/providencia/casa/general-salvo-providencia/151258087",
     "titulo": "Casa en Arriendo en General Salvo/Providencia",
-    "precio_clp": 1372470,
+    "precio_clp": 1303500,
     "precio_original": "UF 33",
     "gastos_comunes_clp": null,
     "dormitorios": 2,
@@ -228,13 +186,13 @@
     "lat": null,
     "lng": null,
     "id": "113d5b3f94fc22a0",
-    "extraido_en": "2026-12-20T16:11:55"
+    "extraido_en": "2026-12-21T10:59:31"
   },
   {
     "fuente": "chilepropiedades",
     "url": "https://chilepropiedades.cl/ver-publicacion/arriendo-mensual/providencia/casa/arrendamos-casa-exclusivamente-para-oficinas-providencia/150674521",
     "titulo": "Arrendamos casa exclusivamente para oficinas - providencia, Providencia",
-    "precio_clp": 3119250,
+    "precio_clp": 2962500,
     "precio_original": "UF 75",
     "gastos_comunes_clp": null,
     "dormitorios": 10,
@@ -249,7 +207,7 @@
     "lat": null,
     "lng": null,
     "id": "129e6184dcf65576",
-    "extraido_en": "2026-12-20T16:11:58"
+    "extraido_en": "2026-12-21T10:59:31"
   },
   {
     "fuente": "chilepropiedades",
@@ -270,11 +228,11 @@
     "lat": null,
     "lng": null,
     "id": "9edf50ada20454f0",
-    "extraido_en": "2026-12-20T16:11:58"
+    "extraido_en": "2026-12-21T10:59:31"
   },
   {
     "fuente": "chilepropiedades",
-    "url": "https://chilepropiedades.cl/ver-publicacion/arriendo-mensual/providencia/casa/estilo-moderno-con-excelente-conectividad-188513/148452281",
+    "url": "https://chilepropiedades.cl/ver-publicacion/arriendo-mensual/providencia/casa/vistas-impresionantes-en-el-mejor-entorno-188513/148452281",
     "titulo": "En Providencia",
     "precio_clp": 2600000,
     "precio_original": "$ 2.600.000",
@@ -290,8 +248,8 @@
     "imagen": "https://chilepropiedades.cl/imagenes/publicacion/0/278505b4-2b67-4507-866a-8720b1e6545d-1794523790114.jpg",
     "lat": null,
     "lng": null,
-    "id": "878cb9ff35c6042b",
-    "extraido_en": "2026-12-20T16:11:58"
+    "id": "ed101bbab65829fb",
+    "extraido_en": "2026-12-21T10:59:34"
   },
   {
     "fuente": "chilepropiedades",
@@ -312,7 +270,7 @@
     "lat": null,
     "lng": null,
     "id": "5cf610ad23d62bf4",
-    "extraido_en": "2026-12-20T16:11:58"
+    "extraido_en": "2026-12-21T10:59:34"
   },
   {
     "fuente": "chilepropiedades",
@@ -333,7 +291,28 @@
     "lat": null,
     "lng": null,
     "id": "bcd3cc1623ba231c",
-    "extraido_en": "2026-12-20T16:11:58"
+    "extraido_en": "2026-12-21T10:59:34"
+  },
+  {
+    "fuente": "chilepropiedades",
+    "url": "https://chilepropiedades.cl/ver-publicacion/arriendo-mensual/providencia/casa/providencia-manuel-montt/107056944",
+    "titulo": "Santiago. Gran Casona 682 M2., Cirujano Guzmán.Providencia",
+    "precio_clp": 4661000,
+    "precio_original": "UF 118",
+    "gastos_comunes_clp": null,
+    "dormitorios": 9,
+    "banos": 6,
+    "superficie_m2": 682.0,
+    "direccion": "Santiago. Gran Casona 682 M2., Cirujano Guzmán.Providencia",
+    "comuna": "Providencia",
+    "barrio": "",
+    "corredor": null,
+    "plazo_entrega": "",
+    "imagen": "https://chilepropiedades.cl/imagenes/publicacion/0/5df2c3d6-19e9-49da-a298-cfac72cda084-1787197695663.jpg",
+    "lat": null,
+    "lng": null,
+    "id": "767c893d79ef1613",
+    "extraido_en": "2026-12-21T10:59:34"
   },
   {
     "fuente": "chilepropiedades",
@@ -354,7 +333,7 @@
     "lat": null,
     "lng": null,
     "id": "c4ad9f276bff232d",
-    "extraido_en": "2026-12-20T16:12:00"
+    "extraido_en": "2026-12-21T10:59:36"
   },
   {
     "fuente": "chilepropiedades",
@@ -375,7 +354,7 @@
     "lat": null,
     "lng": null,
     "id": "a76d8de231c5e515",
-    "extraido_en": "2026-12-20T16:12:00"
+    "extraido_en": "2026-12-21T10:59:36"
   },
   {
     "fuente": "chilepropiedades",
@@ -396,7 +375,7 @@
     "lat": null,
     "lng": null,
     "id": "1b42b6823b4d89f3",
-    "extraido_en": "2026-12-20T16:12:00"
+    "extraido_en": "2026-12-21T10:59:36"
   },
   {
     "fuente": "chilepropiedades",
@@ -417,7 +396,7 @@
     "lat": null,
     "lng": null,
     "id": "39a8d8ab56ac5887",
-    "extraido_en": "2026-12-20T16:12:00"
+    "extraido_en": "2026-12-21T10:59:36"
   },
   {
     "fuente": "chilepropiedades",
@@ -434,17 +413,17 @@
     "barrio": "",
     "corredor": null,
     "plazo_entrega": "",
-    "imagen": "https://chilepropiedades.cl/imagenes/publicacion/0/810357f6-e36d-42e2-b9ed-fa96abf50266-1797332990135.jpg",
+    "imagen": "https://chilepropiedades.cl/imagenes/publicacion/0/f4caab72-03cd-4efc-b412-f7573d50e8d8-1797857460721.jpg",
     "lat": null,
     "lng": null,
     "id": "ea3076e9c7e2beb7",
-    "extraido_en": "2026-12-20T16:12:00"
+    "extraido_en": "2026-12-21T10:59:36"
   },
   {
     "fuente": "chilepropiedades",
     "url": "https://chilepropiedades.cl/ver-publicacion/arriendo-mensual/santiago/casa/arriendo-casa-en-plaza-yungay-y-parque-de-la-familia/129775509",
     "titulo": "Arriendo casa en plaza yungay y parque de la familia, Santiago",
-    "precio_clp": 2037910,
+    "precio_clp": 1935500,
     "precio_original": "UF 49",
     "gastos_comunes_clp": null,
     "dormitorios": 9,
@@ -459,7 +438,7 @@
     "lat": null,
     "lng": null,
     "id": "0a3f26622e41bb99",
-    "extraido_en": "2026-12-20T16:12:03"
+    "extraido_en": "2026-12-21T10:59:39"
   },
   {
     "fuente": "chilepropiedades",
@@ -480,11 +459,11 @@
     "lat": null,
     "lng": null,
     "id": "a78c0aa9955862c4",
-    "extraido_en": "2026-12-20T16:12:03"
+    "extraido_en": "2026-12-21T10:59:39"
   },
   {
     "fuente": "chilepropiedades",
-    "url": "https://chilepropiedades.cl/ver-publicacion/arriendo-mensual/santiago/casa/amplia-y-luminosa-casa-para-disfrutar-192203/151315988",
+    "url": "https://chilepropiedades.cl/ver-publicacion/arriendo-mensual/santiago/casa/ideal-para-familias-comodidad-asegurada-192203/151315988",
     "titulo": "En Santiago",
     "precio_clp": 950000,
     "precio_original": "$ 950.000",
@@ -497,17 +476,17 @@
     "barrio": "",
     "corredor": null,
     "plazo_entrega": "",
-    "imagen": "https://chilepropiedades.cl/imagenes/publicacion/0/f1de566a-ee60-417b-a5c4-986b422181a9-1796994465981.jpg",
+    "imagen": "https://chilepropiedades.cl/imagenes/publicacion/0/dbcb44c3-4bfc-469d-9883-6cd69b1d170e-1797832458842.jpg",
     "lat": null,
     "lng": null,
-    "id": "a82166b793b3d94c",
-    "extraido_en": "2026-12-20T16:12:03"
+    "id": "e1b76268d2d98501",
+    "extraido_en": "2026-12-21T10:59:39"
   },
   {
     "fuente": "chilepropiedades",
     "url": "https://chilepropiedades.cl/ver-publicacion/arriendo-mensual/santiago/casa/arriendo-casa-emresa-metro-toesca-139626/106515210",
     "titulo": "En Santiago",
-    "precio_clp": 1663600,
+    "precio_clp": 1580000,
     "precio_original": "UF 40",
     "gastos_comunes_clp": null,
     "dormitorios": 5,
@@ -522,7 +501,7 @@
     "lat": null,
     "lng": null,
     "id": "e483424eb089d09e",
-    "extraido_en": "2026-12-20T16:12:03"
+    "extraido_en": "2026-12-21T10:59:39"
   },
   {
     "fuente": "chilepropiedades",
@@ -543,7 +522,7 @@
     "lat": null,
     "lng": null,
     "id": "4c01cfb83f33f179",
-    "extraido_en": "2026-12-20T16:12:06"
+    "extraido_en": "2026-12-21T10:59:41"
   },
   {
     "fuente": "chilepropiedades",
@@ -564,11 +543,11 @@
     "lat": null,
     "lng": null,
     "id": "49d7d103b4acbd78",
-    "extraido_en": "2026-12-20T16:12:06"
+    "extraido_en": "2026-12-21T10:59:41"
   },
   {
     "fuente": "chilepropiedades",
-    "url": "https://chilepropiedades.cl/ver-publicacion/arriendo-mensual/santiago/casa/excelente-casa-comercial-habitacional-patente-189101/148416350",
+    "url": "https://chilepropiedades.cl/ver-publicacion/arriendo-mensual/santiago/casa/propiedad-mixta-casa-bodega-autorizada-espac-189101/148416350",
     "titulo": "En Santiago",
     "precio_clp": 1400000,
     "precio_original": "$ 1.400.000",
@@ -581,15 +560,15 @@
     "barrio": "",
     "corredor": null,
     "plazo_entrega": "",
-    "imagen": "https://chilepropiedades.cl/imagenes/publicacion/0/699a3cf2-a466-4365-9575-157d39a51c11-1797011092505.jpg",
+    "imagen": "https://chilepropiedades.cl/imagenes/publicacion/0/74acd86e-60d2-4896-bbf1-3770b7f2c9ee-1797843917010.jpg",
     "lat": null,
     "lng": null,
-    "id": "68106ada76318cc6",
-    "extraido_en": "2026-12-20T16:12:06"
+    "id": "fc61ef54596704a7",
+    "extraido_en": "2026-12-21T10:59:41"
   },
   {
     "fuente": "chilepropiedades",
-    "url": "https://chilepropiedades.cl/ver-publicacion/arriendo-mensual/santiago/casa/casa-con-local-comercial-186779/144598669",
+    "url": "https://chilepropiedades.cl/ver-publicacion/arriendo-mensual/santiago/casa/amplia-casa-con-gran-local-comercial-186779/144598669",
     "titulo": "En Santiago",
     "precio_clp": 1500000,
     "precio_original": "$ 1.500.000",
@@ -602,17 +581,17 @@
     "barrio": "",
     "corredor": null,
     "plazo_entrega": "",
-    "imagen": "https://chilepropiedades.cl/imagenes/publicacion/0/0ede8b35-c73f-4df7-b60d-d9c96f0c482e-1796987823460.jpg",
+    "imagen": "https://chilepropiedades.cl/imagenes/publicacion/0/4ad31990-8bff-4195-8ad9-f3bc7b4c4ea9-1797827305516.jpg",
     "lat": null,
     "lng": null,
-    "id": "90a560ec1d870249",
-    "extraido_en": "2026-12-20T16:12:06"
+    "id": "984b32eb300cd048",
+    "extraido_en": "2026-12-21T10:59:41"
   },
   {
     "fuente": "chilepropiedades",
     "url": "https://chilepropiedades.cl/ver-publicacion/arriendo-mensual/santiago/casa/santo-domingo-plaza-de-armas/5344729",
     "titulo": "Santo domingo, plaza de armas, Santiago",
-    "precio_clp": 8318000,
+    "precio_clp": 7900000,
     "precio_original": "UF 200",
     "gastos_comunes_clp": null,
     "dormitorios": 12,
@@ -627,6 +606,6 @@
     "lat": null,
     "lng": null,
     "id": "8289a7fd88050a6e",
-    "extraido_en": "2026-12-20T16:12:06"
+    "extraido_en": "2026-12-21T10:59:41"
   }
 ]
