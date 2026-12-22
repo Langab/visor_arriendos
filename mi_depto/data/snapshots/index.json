@@ -348,15 +348,15 @@
     "subieron_precio": 88
   },
   {
-    "fecha": "2026-12-21_1956",
-    "total": 4723,
+    "fecha": "2026-12-21_2115",
+    "total": 4666,
     "match_perfecto": 86,
-    "dentro_presupuesto": 3616,
-    "tres_dorms": 2379,
-    "en_barrio": 2235,
+    "dentro_presupuesto": 3575,
+    "tres_dorms": 2370,
+    "en_barrio": 2182,
     "precio_mediano": 550000,
-    "nuevos": 508,
-    "bajaron_precio": 60,
-    "subieron_precio": 88
+    "nuevos": 511,
+    "bajaron_precio": 59,
+    "subieron_precio": 89
   }
 ]
