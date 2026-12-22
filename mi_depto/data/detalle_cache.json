@@ -90172,5 +90172,284 @@
     "piso": 5,
     "orientacion": "S",
     "corredor": true
+  },
+  "eec574b8aa07829a": {
+    "gastos_comunes_clp": 110000,
+    "antiguedad_anios": 21,
+    "admite_mascotas": true,
+    "amoblado": false,
+    "estacionamientos": 0,
+    "bodegas": 0,
+    "piso": 13,
+    "orientacion": "N",
+    "superficie_util_m2": 55,
+    "superficie_total_m2": 55,
+    "corredor": true
+  },
+  "376ccd7ac97cdf35": {
+    "gastos_comunes_clp": 0,
+    "antiguedad_anios": 36,
+    "admite_mascotas": true,
+    "amoblado": false,
+    "estacionamientos": 0,
+    "bodegas": 0,
+    "piso": 5,
+    "orientacion": "NP",
+    "superficie_util_m2": 53,
+    "superficie_total_m2": 53,
+    "corredor": true
+  },
+  "bbd06a122e44227b": {
+    "gastos_comunes_clp": 140000,
+    "antiguedad_anios": 26,
+    "admite_mascotas": true,
+    "amoblado": true,
+    "estacionamientos": 1,
+    "bodegas": 1,
+    "piso": 20,
+    "orientacion": "NO",
+    "superficie_util_m2": 54,
+    "superficie_total_m2": 57,
+    "corredor": true
+  },
+  "789f388fbe61d150": {
+    "gastos_comunes_clp": 100000,
+    "antiguedad_anios": 25,
+    "admite_mascotas": true,
+    "amoblado": false,
+    "estacionamientos": 1,
+    "bodegas": 1,
+    "piso": 10,
+    "orientacion": "P",
+    "superficie_util_m2": 42,
+    "superficie_total_m2": 45,
+    "corredor": true
+  },
+  "e8e506be2259e243": {
+    "gastos_comunes_clp": 50000,
+    "antiguedad_anios": 60,
+    "admite_mascotas": true,
+    "amoblado": false,
+    "estacionamientos": 0,
+    "bodegas": 0,
+    "piso": 1,
+    "orientacion": "N",
+    "superficie_util_m2": 60,
+    "superficie_total_m2": 60,
+    "corredor": true
+  },
+  "2736f1c04ac95d0d": {
+    "gastos_comunes_clp": 90000,
+    "antiguedad_anios": 16,
+    "admite_mascotas": false,
+    "amoblado": false,
+    "estacionamientos": 0,
+    "bodegas": 1,
+    "piso": 7,
+    "orientacion": "N",
+    "superficie_util_m2": 43,
+    "superficie_total_m2": 43,
+    "corredor": true
+  },
+  "b289ba1ec58a51a9": {
+    "gastos_comunes_clp": 60000,
+    "antiguedad_anios": 10,
+    "admite_mascotas": false,
+    "amoblado": true,
+    "estacionamientos": 0,
+    "bodegas": 0,
+    "piso": 2,
+    "orientacion": "S",
+    "superficie_util_m2": 30,
+    "superficie_total_m2": 30,
+    "corredor": true
+  },
+  "47b706ecff096400": {
+    "gastos_comunes_clp": 110000,
+    "admite_mascotas": true,
+    "amoblado": false,
+    "estacionamientos": 1,
+    "bodegas": 1,
+    "superficie_util_m2": 38,
+    "superficie_total_m2": 40,
+    "corredor": true
+  },
+  "da512eeaa68bed07": {
+    "cp_revisado": true,
+    "cp_v2": true,
+    "direccion_ficha": "Av Providencia 2133, Providencia",
+    "comuna_ficha": "Providencia",
+    "gastos_comunes_clp": 120000
+  },
+  "6c891fb19483f860": {
+    "cp_revisado": true,
+    "cp_v2": true,
+    "direccion_ficha": "Excelente ubicación , Terraza (128743), Providencia",
+    "comuna_ficha": "Providencia",
+    "gastos_comunes_clp": 80000
+  },
+  "bf09260296680a98": {
+    "cp_revisado": true,
+    "cp_v2": true,
+    "direccion_ficha": "Avenida Santa Rosa 835, Santiago",
+    "comuna_ficha": "Santiago",
+    "gastos_comunes_clp": 110000
+  },
+  "fb0b8b66dc695f89": {
+    "cp_revisado": true,
+    "cp_v2": true,
+    "direccion_ficha": "Dieciocho 715, Santiago",
+    "comuna_ficha": "Santiago",
+    "gastos_comunes_clp": 90000
+  },
+  "92be8a91a82c3628": {
+    "cp_revisado": true,
+    "cp_v2": true,
+    "direccion_ficha": "Inversión Ideal: Casa con Excelentes Vistas (194335), Ñuñoa",
+    "comuna_ficha": "Ñuñoa",
+    "gastos_comunes_clp": 130000
+  },
+  "60e18459f101b8a3": {
+    "cp_revisado": true,
+    "cp_v2": true,
+    "gastos_comunes_clp": 140000
+  },
+  "fb92c60f267c84f2": {
+    "cp_revisado": true,
+    "cp_v2": true,
+    "gastos_comunes_clp": 120000
+  },
+  "abaab897c910063e": {
+    "cp_revisado": true,
+    "cp_v2": true,
+    "gastos_comunes_clp": 140000
+  },
+  "65e6c2138f6ddbed": {
+    "cp_revisado": true,
+    "cp_v2": true,
+    "gastos_comunes_clp": 170000
+  },
+  "d7b6fbbfc9601fc9": {
+    "cp_revisado": true,
+    "cp_v2": true,
+    "direccion_ficha": "Nelson 2040, Ñuñoa",
+    "comuna_ficha": "Ñuñoa",
+    "gastos_comunes_clp": 150000
+  },
+  "7fc2c0bfdb6ba977": {
+    "gastos_comunes_clp": 82000,
+    "antiguedad_anios": 10,
+    "admite_mascotas": false,
+    "amoblado": false,
+    "estacionamientos": 0,
+    "bodegas": 0,
+    "piso": 2,
+    "orientacion": "O",
+    "superficie_util_m2": 51,
+    "superficie_total_m2": 51,
+    "corredor": true
+  },
+  "aed3971e52707db1": {
+    "gastos_comunes_clp": 150000,
+    "antiguedad_anios": 16,
+    "admite_mascotas": true,
+    "amoblado": true,
+    "estacionamientos": 0,
+    "bodegas": 0,
+    "piso": 11,
+    "orientacion": "N",
+    "superficie_util_m2": 52,
+    "superficie_total_m2": 54,
+    "corredor": true
+  },
+  "76d9c7ea4c138208": {
+    "gastos_comunes_clp": 13000,
+    "antiguedad_anios": 6,
+    "admite_mascotas": true,
+    "amoblado": false,
+    "estacionamientos": 1,
+    "bodegas": 1,
+    "piso": 8,
+    "orientacion": "S",
+    "superficie_util_m2": 46,
+    "superficie_total_m2": 48,
+    "corredor": true
+  },
+  "dcae911762b5010c": {
+    "gastos_comunes_clp": 120000,
+    "antiguedad_anios": 10,
+    "admite_mascotas": false,
+    "amoblado": false,
+    "estacionamientos": 1,
+    "bodegas": 0,
+    "piso": 6,
+    "orientacion": "NO",
+    "superficie_util_m2": 55,
+    "superficie_total_m2": 57,
+    "corredor": true
+  },
+  "6728db150a7c65a2": {
+    "gastos_comunes_clp": 95000,
+    "antiguedad_anios": 11,
+    "admite_mascotas": false,
+    "amoblado": false,
+    "estacionamientos": 1,
+    "bodegas": 0,
+    "piso": 5,
+    "orientacion": "N",
+    "superficie_util_m2": 66,
+    "superficie_total_m2": 70,
+    "corredor": true
+  },
+  "af049e7896cfbfa0": {
+    "gastos_comunes_clp": 120000,
+    "antiguedad_anios": 9,
+    "admite_mascotas": true,
+    "amoblado": false,
+    "estacionamientos": 1,
+    "bodegas": 3032,
+    "piso": 10,
+    "orientacion": "S",
+    "superficie_util_m2": 55,
+    "superficie_total_m2": 60,
+    "corredor": true
+  },
+  "e2f74585e206887b": {
+    "gastos_comunes_clp": 0,
+    "antiguedad_anios": 19,
+    "admite_mascotas": false,
+    "amoblado": false,
+    "estacionamientos": 0,
+    "bodegas": 0,
+    "piso": 3,
+    "orientacion": "P",
+    "superficie_util_m2": 50,
+    "superficie_total_m2": 55,
+    "corredor": true
+  },
+  "fd335e709216fe8d": {
+    "gastos_comunes_clp": 90000,
+    "antiguedad_anios": 3,
+    "admite_mascotas": true,
+    "amoblado": false,
+    "estacionamientos": 0,
+    "bodegas": 1,
+    "piso": 5,
+    "orientacion": "O",
+    "superficie_util_m2": 40,
+    "superficie_total_m2": 46,
+    "corredor": true
+  },
+  "a1dea5b0c1c9678f": {
+    "gastos_comunes_clp": 0,
+    "admite_mascotas": true,
+    "amoblado": false,
+    "estacionamientos": 0,
+    "bodegas": 0,
+    "piso": 1,
+    "orientacion": "O",
+    "superficie_util_m2": 50,
+    "superficie_total_m2": 50,
+    "corredor": true
   }
 }
