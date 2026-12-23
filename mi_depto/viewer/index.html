@@ -13,11 +13,11 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="style.css?v=15" />
+  <link rel="stylesheet" href="style.css?v=16" />
   <script defer src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"
           integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo=" crossorigin="anonymous"></script>
   <script defer src="data.js"></script>
-  <script defer src="app.js?v=15"></script>
+  <script defer src="app.js?v=16"></script>
 </head>
 <body data-modo="mio">
   <svg class="sprite" aria-hidden="true" focusable="false">
@@ -250,6 +250,7 @@
           <span><i class="dot done"></i>contactada</span>
         </span>
       </div>
+      <section id="vinculo" class="vinculo hidden" aria-label="Favoritos en otros equipos"></section>
       <section id="grid" class="grid" role="tabpanel" aria-labelledby="tab-lista"></section>
       <section id="map" class="map hidden" role="tabpanel" aria-labelledby="tab-mapa"></section>
       <section id="metrics" class="hidden" role="tabpanel" aria-labelledby="tab-metricas"></section>
@@ -362,7 +363,7 @@
         <ul class="met">
           <li>Las distancias son en línea recta, no caminando.</li>
           <li>No es exhaustivo: falta lo que solo está en Facebook, y TocToc entrega como máximo 260 avisos por barrio.</li>
-          <li>Favoritas y contactadas quedan en este navegador. La pestaña «Favoritos» las muestra todas, sin aplicar los filtros; si un aviso deja de salir en los portales, queda marcado «Ya no aparece».</li>
+          <li>Favoritas y contactadas quedan en este navegador. Los favoritos además se pueden compartir entre tus equipos: en la pestaña «Favoritos», «Vincular otro equipo» (se guardan en la nube bajo un código secreto). La pestaña «Favoritos» las muestra todas, sin aplicar los filtros; si un aviso deja de salir en los portales, queda marcado «Ya no aparece».</li>
         </ul>
       </div>
     </div>

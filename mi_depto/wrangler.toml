@@ -1,0 +1,10 @@
+# Mi Depto en Cloudflare Pages: sitio estático (viewer/) + functions/ con los
+# favoritos sincronizados entre equipos (base D1 «midepto-favoritos»).
+name = "midepto"
+pages_build_output_dir = "viewer"
+compatibility_date = "2026-10-01"
+
+[[d1_databases]]
+binding = "DB"
+database_name = "midepto-favoritos"
+database_id = "8dc777de-c0b6-4006-a78d-c1ba3d1329ba"

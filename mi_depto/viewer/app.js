@@ -6,7 +6,8 @@
    este archivo enlaza los que existan.
    Vistas: Lista · Favoritos · Mapa · Métricas · Ofertas · Temporal · Método.
    Favoritas y contactadas quedan en el navegador (localStorage), con
-   claves separadas por modo.
+   claves separadas por modo. Las favoritas además se sincronizan entre
+   los equipos vinculados con el mismo código (/api/favoritos).
    Todo texto que viene de los portales pasa por esc() y todo link por
    urlOk(): los avisos son contenido de terceros.
    =================================================================== */
@@ -288,6 +289,182 @@
     return { vivas, idas, perdidas: favoritos.size - vivas.length - idas.length };
   }
 
+  // ===================================================================
+  // Favoritos entre equipos: los equipos con el mismo código comparten lista
+  // (functions/api/favoritos.js). Sin código, todo queda solo en el navegador.
+  // ===================================================================
+  const CLAVE_CODIGO = CFG.ls + "codigo", CLAVE_MARCAS = CFG.ls + "favoritos-marcas";
+  const LETRAS = "23456789ABCDEFGHJKLMNPQRSTUVWXYZ";
+  const CODIGO_OK = /^[2-9A-HJ-NP-Z]{16}$/;
+  const limpiarCodigo = (s) => String(s || "").toUpperCase().replace(/[^0-9A-Z]/g, "");
+  const leerLS = (k) => { try { return localStorage.getItem(k); } catch (e) { return null; } };
+  const ponerLS = (k, v) => { try { v == null ? localStorage.removeItem(k) : localStorage.setItem(k, v); } catch (e) { /* privado */ } };
+  let codigo = CODIGO_OK.test(leerLS(CLAVE_CODIGO) || "") ? leerLS(CLAVE_CODIGO) : "";
+  // id → { a: activo, t: cuándo cambió, p: 1 si falta subirlo }
+  let marcas = new Map();
+  try { marcas = new Map(Object.entries(JSON.parse(leerLS(CLAVE_MARCAS)) || {})); } catch (e) { /* se rehace */ }
+  const guardarMarcas = () => ponerLS(CLAVE_MARCAS, JSON.stringify(Object.fromEntries(marcas)));
+  let sincEstado = "", sincVuelta = null, sincOtra = false;
+
+  function marcarFavorito(id) {
+    const t = Math.max(Date.now(), (marcas.get(id)?.t || 0) + 1);
+    marcas.set(id, { a: favoritos.has(id) ? 1 : 0, t, p: 1 });
+    guardarMarcas();
+    sincronizar();
+  }
+  function usarCodigo(c) {
+    codigo = c;
+    ponerLS(CLAVE_CODIGO, c || null);
+    // al vincular se sube todo lo de este equipo. t=1: un favorito viejo sin
+    // fecha no le gana a algo que se quitó después en otro equipo
+    favoritos.forEach((id) => { if (!marcas.has(id)) marcas.set(id, { a: 1, t: 1 }); });
+    marcas.forEach((m) => { m.p = 1; });
+    guardarMarcas();
+  }
+  // una sincronización a la vez; si algo cambia entremedio, se hace otra al final
+  function sincronizar(crear) {
+    if (!codigo) return Promise.resolve(false);
+    if (sincVuelta) { sincOtra = true; return sincVuelta; }
+    sincVuelta = (async () => {
+      let ok = false;
+      try {
+        do { sincOtra = false; ok = await unaVuelta(crear); }
+        while (ok && (sincOtra || [...marcas.values()].some((m) => m.p)));
+      } catch (e) { ok = false; sincEstado = "error"; }
+      sincVuelta = null;
+      pintarVinculo();
+      return ok;
+    })();
+    return sincVuelta;
+  }
+  async function unaVuelta(crear) {
+    const con = codigo;
+    const envio = [...marcas].filter(([, m]) => m.p).slice(0, 40).map(([id, m]) =>
+      ({ id, activo: !!m.a, t: m.t, ficha: m.a ? porId.get(id) || fichas[id] || null : null }));
+    const body = JSON.stringify({ crear: !!crear, cambios: envio });
+    const r = await fetch("/api/favoritos", { method: "POST", body, keepalive: body.length < 50000,
+      headers: { "Content-Type": "application/json", "X-Codigo": con } });
+    if (con !== codigo) return false;             // se desvinculó mientras tanto
+    if (r.status === 404) { usarCodigo(""); sincEstado = "no-existe"; return false; }
+    if (!r.ok) { sincEstado = "error"; return false; }
+    const filas = (await r.json()).favoritos;
+    if (con !== codigo) return false;
+    envio.forEach((e) => { const m = marcas.get(e.id); if (m && m.t === e.t) delete m.p; });
+    const antes = [...favoritos].join();
+    filas.forEach((f) => {
+      if (marcas.get(f.id)?.p) return;            // lo de acá es más nuevo: sube en la próxima
+      marcas.set(f.id, { a: f.activo ? 1 : 0, t: f.t });
+      f.activo ? favoritos.add(f.id) : favoritos.delete(f.id);
+      if (f.ficha && !fichas[f.id]) fichas[f.id] = { ...f.ficha, id: f.id, delta_grupo_pct: null };
+    });
+    const orden = [...favoritos].sort((x, y) => (marcas.get(x)?.t || 0) - (marcas.get(y)?.t || 0));
+    favoritos.clear(); orden.forEach((id) => favoritos.add(id));
+    saveFav(); guardarFichas(); guardarMarcas();
+    sincEstado = "ok";
+    if (orden.join() !== antes) {
+      montarStats();
+      $$("#grid .card .fav-btn").forEach((b) => b.setAttribute("aria-pressed", favoritos.has(b.closest(".card").dataset.id)));
+      if (vista === "favoritos" || F["f-favoritos"]) render();
+    }
+    return true;
+  }
+
+  const conGuiones = (c) => c.replace(/(.{4})(?=.)/g, "$1-");
+  const enlaceVinculo = () => `${location.origin}${location.pathname}#/vincular/${codigo}`;
+  let vinculoAbierto = false;
+  function pintarVinculo() {
+    const caja = $("#vinculo"); if (!caja) return;
+    caja.classList.toggle("hidden", vista !== "favoritos");
+    if (vista !== "favoritos" || caja.contains(document.activeElement) && document.activeElement.id === "vin-codigo") return;
+    const aviso = sincEstado === "no-existe" ? `<p class="vin-error" role="alert">Ese código no existe. Revísalo en el otro equipo.</p>`
+      : sincEstado === "error" ? `<p class="vin-error" role="alert">No se pudo sincronizar. Tus favoritos siguen guardados acá y se vuelve a intentar solo.</p>` : "";
+    if (!codigo) {
+      caja.innerHTML = `<div class="vin-txt"><b>Ver tus favoritos en otro equipo</b>
+          <span>Vincula tu celular o computador una vez y los favoritos quedan iguales en todos.</span></div>
+        <div class="vin-acc"><button type="button" class="btn primary" data-vin="crear">Vincular otro equipo</button></div>
+        <form class="vin-form" id="vin-form"><label for="vin-codigo">¿Ya tienes un código?</label>
+          <input id="vin-codigo" autocomplete="off" autocapitalize="characters" spellcheck="false" maxlength="24" placeholder="XXXX-XXXX-XXXX-XXXX">
+          <button type="submit" class="btn">Usar código</button></form>${aviso}`;
+      return;
+    }
+    caja.innerHTML = `<div class="vin-txt"><b>${sincEstado === "ok" ? "✓ Favoritos sincronizados" : "Favoritos vinculados"}</b>
+        <span>Lo que marques acá aparece en tus otros equipos vinculados.</span></div>
+      <div class="vin-acc"><button type="button" class="btn" data-vin="ver" aria-expanded="${vinculoAbierto}">${vinculoAbierto ? "Ocultar código" : "Vincular otro equipo"}</button>
+        <button type="button" class="link" data-vin="salir">Desvincular este</button></div>
+      ${vinculoAbierto ? `<div class="vin-panel"><div class="vin-qr" id="vin-qr"></div>
+        <div><p><b>Escanea el QR con la cámara de tu celular</b> y abre el enlace.</p>
+        <p>O entra a Favoritos en el otro equipo y escribe este código:</p>
+        <p class="vin-cod">${conGuiones(codigo)}</p>
+        <button type="button" class="btn" data-vin="copiar">Copiar enlace</button>
+        <p class="hint">Quien tenga el enlace o el código puede ver y cambiar tus favoritos: no lo publiques.</p></div></div>` : ""}${aviso}`;
+    if (vinculoAbierto) pintarQR();
+  }
+  function pintarQR() {
+    const listo = () => {
+      const el = $("#vin-qr"); if (!el || !window.qrcode || !codigo) return;
+      const qr = window.qrcode(0, "M"); qr.addData(enlaceVinculo()); qr.make();
+      el.innerHTML = qr.createSvgTag({ cellSize: 4, margin: 12, scalable: true });
+    };
+    if (window.qrcode) return listo();
+    const s = document.createElement("script");
+    s.src = "https://unpkg.com/qrcode-generator@1.4.4/qrcode.js"; s.crossOrigin = "anonymous";
+    s.integrity = "sha384-8FWZA6BGMXhsfO+BLtrJK0We6gg5o1JyO8xQm6peWDEUs17ACA5ziE/NIAkl9z2k";
+    s.onload = listo;                             // si no carga, queda el código para escribirlo
+    document.head.appendChild(s);
+  }
+  async function vincularCon(c) {
+    if (codigo && codigo !== c && !confirm("Este equipo ya está vinculado a otra lista de favoritos. ¿Cambiarlo a esta? Se juntan los favoritos de este equipo con los de la nueva lista.")) return;
+    sincEstado = "";
+    if (codigo !== c) usarCodigo(c);
+    pintarVinculo();
+    await sincronizar();
+  }
+  function montarVinculo() {
+    const caja = $("#vinculo"); if (!caja) return;
+    caja.addEventListener("click", async (e) => {
+      const b = e.target.closest("[data-vin]"); if (!b) return;
+      const que = b.dataset.vin;
+      if (que === "crear") {
+        b.disabled = true;
+        const azar = crypto.getRandomValues(new Uint8Array(16));
+        usarCodigo([...azar].map((n) => LETRAS[n % 32]).join(""));
+        if (await sincronizar(true)) vinculoAbierto = true;
+        else usarCodigo("");
+        pintarVinculo();
+      } else if (que === "ver") {
+        vinculoAbierto = !vinculoAbierto; pintarVinculo(); $("[data-vin=ver]", caja)?.focus();
+      } else if (que === "salir") {
+        if (!confirm("¿Desvincular este equipo? Tus favoritos quedan guardados acá, pero dejan de sincronizarse.")) return;
+        usarCodigo(""); sincEstado = ""; vinculoAbierto = false; pintarVinculo();
+      } else if (que === "copiar") {
+        try { await navigator.clipboard.writeText(enlaceVinculo()); b.textContent = "Enlace copiado ✓"; }
+        catch (err) { b.textContent = "No se pudo copiar"; }
+      }
+    });
+    caja.addEventListener("submit", (e) => {
+      e.preventDefault();
+      const c = limpiarCodigo($("#vin-codigo").value);
+      $("#vin-codigo").blur();
+      if (!CODIGO_OK.test(c)) { sincEstado = "no-existe"; return pintarVinculo(); }
+      vincularCon(c);
+    });
+    // al volver a la página se trae lo que hayas marcado en otro equipo
+    document.addEventListener("visibilitychange", () => { if (!document.hidden) sincronizar(); });
+    window.addEventListener("online", () => sincronizar());
+    setInterval(() => { if (!document.hidden && vista === "favoritos") sincronizar(); }, 30000);
+    window.addEventListener("hashchange", abrirEnlaceVinculo);
+  }
+  // enlace del QR: #/vincular/CODIGO
+  function abrirEnlaceVinculo() {
+    const m = /^#\/vincular\/([^/]+)$/.exec(location.hash);
+    if (!m) return false;
+    const c = limpiarCodigo(m[1]);
+    cambiarVista("favoritos");                    // también saca el código de la barra de direcciones
+    if (CODIGO_OK.test(c)) vincularCon(c);
+    else { sincEstado = "no-existe"; pintarVinculo(); }
+    return true;
+  }
+
   const esPlanB = (l) => !!l.plan_b;
   const esPlanLoco = (l) => !!l.plan_loco;
   const claseNivel = (l) => (l.match_perfecto ? "match" : esPlanB(l) ? "planb"
@@ -500,7 +677,7 @@
     const grid = $("#grid");
     grid.innerHTML = "";
     if (!items.length && vista === "favoritos") {
-      grid.innerHTML = `<div class="empty"><h3>Todavía no tienes favoritos</h3><p>Toca la estrella de un aviso y queda guardado acá, en este navegador.</p>
+      grid.innerHTML = `<div class="empty"><h3>Todavía no tienes favoritos</h3><p>Toca la estrella de un aviso y queda guardado acá.</p>
         <button type="button" class="btn" data-accion="ir-lista">Ver la lista</button></div>`;
       return;
     }
@@ -551,6 +728,7 @@
         favoritos.has(id) ? favoritos.delete(id) : favoritos.add(id);
         saveFav();
         guardarFichas();
+        marcarFavorito(id);
         b.setAttribute("aria-pressed", favoritos.has(id));
         montarStats();
         if (F["f-favoritos"] || vista === "favoritos") render();
@@ -1191,6 +1369,8 @@
     new Set(Object.values(VISTAS)).forEach((id) => $("#" + id).classList.toggle("hidden", id !== VISTAS[v]));
     $("#grid").setAttribute("aria-labelledby", v === "favoritos" ? "tab-favoritos" : "tab-lista");
     document.body.classList.toggle("en-favoritos", v === "favoritos");   // sin panel de filtros
+    pintarVinculo();
+    if (v === "favoritos") sincronizar();
     $(".result-bar").classList.toggle("hidden", v !== "lista" && v !== "mapa" && v !== "favoritos");
     $("#dock").classList.toggle("hidden", v !== "lista" && v !== "mapa");
     // "#/mapa" y no "#mapa": así el navegador no salta a la sección con ese id
@@ -1229,7 +1409,11 @@
     montarAccionesGrid();
     montarPanel();
     montarVista();
-    cambiarVista((location.hash || "").replace(/^#\/?/, ""));
+    montarVinculo();
+    if (!abrirEnlaceVinculo()) {
+      cambiarVista((location.hash || "").replace(/^#\/?/, ""));
+      sincronizar();
+    }
   }
   document.addEventListener("DOMContentLoaded", init);
 })();
