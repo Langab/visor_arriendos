@@ -140,6 +140,9 @@ body[data-modo="roomies"] .logo::before, body[data-modo="roomies"] .logo::after 
 .tab:hover { color: var(--ink); background: rgba(0,0,0,.04); }
 .tab[aria-selected="true"] { background: var(--ink); color: #fff; }
 .tab .i { width: 16px; height: 16px; }
+.tab-n { min-width: 20px; height: 20px; padding: 0 6px; border-radius: 999px; background: var(--surface-2); color: var(--ink);
+  font-size: 12px; display: inline-grid; place-items: center; font-variant-numeric: tabular-nums; }
+.tab-n:empty { display: none; }
 
 /* ------------------------- Banner update -------------------------- */
 .update-bar { display: flex; align-items: center; flex-wrap: wrap; gap: 8px 10px;
@@ -540,3 +543,9 @@ ul.met li, ol.met li { margin-bottom: 6px; }
 .dot.planloco { background: var(--planloco); }
 .badge-rel.planloco { background: var(--planloco); }
 .marker-pin.planloco { background: var(--planloco); width: 29px; height: 29px; }
+
+/* ------------------------- Pestaña Favoritos ---------------------- */
+.en-favoritos .filters, .en-favoritos #nuevos-btn { display: none; }
+.en-favoritos .layout { display: block; }
+.card.ida .thumb img, .card.ida .body { opacity: .6; }
+.ida-badge { background: var(--ink); color: #fff; border-radius: 999px; padding: 4px 9px; font-size: 11.5px; font-weight: 600; }

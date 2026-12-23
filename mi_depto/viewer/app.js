@@ -4,7 +4,7 @@
    Una sola lógica para las dos búsquedas. Cada página dice cuál es con
    <body data-modo="solo|roomies"> y trae sus propios controles de filtro;
    este archivo enlaza los que existan.
-   Vistas: Lista · Mapa · Métricas · Ofertas · Temporal · Método.
+   Vistas: Lista · Favoritos · Mapa · Métricas · Ofertas · Temporal · Método.
    Favoritas y contactadas quedan en el navegador (localStorage), con
    claves separadas por modo.
    Todo texto que viene de los portales pasa por esc() y todo link por
@@ -267,6 +267,27 @@
   const saveContact = () => guardarSet(CFG.ls + "contactadas", contactadas);
   const saveFav = () => guardarSet(CFG.ls + "favoritos", favoritos);
 
+  // Copia de cada favorita: si el aviso sale de los portales, la pestaña
+  // Favoritos igual la muestra, marcada «Ya no aparece».
+  const CLAVE_FICHAS = CFG.ls + "favoritos-fichas";
+  const porId = new Map(LISTINGS.map((l) => [l.id, l]));
+  let fichas = {};
+  try { fichas = JSON.parse(localStorage.getItem(CLAVE_FICHAS)) || {}; } catch (e) { fichas = {}; }
+  function guardarFichas() {
+    const out = {};
+    favoritos.forEach((id) => { const l = porId.get(id) || fichas[id] || LISTINGS.find((x) => x.id === id); if (l) out[id] = l; });
+    fichas = out;
+    try { localStorage.setItem(CLAVE_FICHAS, JSON.stringify(out)); } catch (e) { /* sin espacio o privado */ }
+  }
+  // la última que marcaste va primero; las que ya no aparecen, al final
+  function listaFavoritos() {
+    const ids = [...favoritos].reverse();
+    const vivas = ids.filter((id) => porId.has(id)).map((id) => porId.get(id));
+    const idas = ids.filter((id) => !porId.has(id) && fichas[id])
+      .map((id) => ({ ...fichas[id], es_nuevo: false, precio_delta: null, ya_no_aparece: true }));
+    return { vivas, idas, perdidas: favoritos.size - vivas.length - idas.length };
+  }
+
   const esPlanB = (l) => !!l.plan_b;
   const esPlanLoco = (l) => !!l.plan_loco;
   const claseNivel = (l) => (l.match_perfecto ? "match" : esPlanB(l) ? "planb"
@@ -402,7 +423,7 @@
     const esContact = contactadas.has(l.id);
     const esFav = favoritos.has(l.id);
     const card = document.createElement("article");
-    card.className = "card" + (esContact ? " contactada" : "");
+    card.className = "card" + (esContact ? " contactada" : "") + (l.ya_no_aparece ? " ida" : "");
     card.dataset.id = l.id || "";
     const titulo = l.titulo || "Departamento en arriendo";
 
@@ -446,6 +467,7 @@
         <div class="badges">
           <span class="badge-rel ${cls}">${TXT_NIVEL[cls]}</span>
           ${l.es_nuevo ? `<span class="nuevo-badge">Nuevo</span>` : ""}
+          ${l.ya_no_aparece ? `<span class="ida-badge">Ya no aparece</span>` : ""}
         </div>
         <span class="src-chip">${esc(FUENTE_NOMBRE[l.fuente] || l.fuente)}</span>
         <button type="button" class="fav-btn" data-accion="fav" aria-pressed="${esFav}"
@@ -477,6 +499,11 @@
     RES = items; mostrados = 0;
     const grid = $("#grid");
     grid.innerHTML = "";
+    if (!items.length && vista === "favoritos") {
+      grid.innerHTML = `<div class="empty"><h3>Todavía no tienes favoritos</h3><p>Toca la estrella de un aviso y queda guardado acá, en este navegador.</p>
+        <button type="button" class="btn" data-accion="ir-lista">Ver la lista</button></div>`;
+      return;
+    }
     if (!items.length) {
       grid.innerHTML = `<div class="empty"><h3>Sin resultados</h3><p>${CFG.vacio}</p>
         <button type="button" class="btn" data-accion="limpiar">Limpiar filtros</button></div>`;
@@ -516,15 +543,17 @@
       const accion = b.dataset.accion;
       if (accion === "mas") return agregarLote(true);
       if (accion === "limpiar") return limpiar();
+      if (accion === "ir-lista") return cambiarVista("lista", true);
       const card = b.closest(".card");
       const id = card?.dataset.id;
       if (!id) return;
       if (accion === "fav") {
         favoritos.has(id) ? favoritos.delete(id) : favoritos.add(id);
         saveFav();
+        guardarFichas();
         b.setAttribute("aria-pressed", favoritos.has(id));
         montarStats();
-        if (F["f-favoritos"]) render();
+        if (F["f-favoritos"] || vista === "favoritos") render();
       } else if (accion === "contact") {
         contactadas.has(id) ? contactadas.delete(id) : contactadas.add(id);
         saveContact();
@@ -937,8 +966,18 @@
   // Render principal
   // ===================================================================
   let vista = "lista";
+  // muestra todas las favoritas, sin pasar por los filtros
+  function pintarFavoritos() {
+    const { vivas, idas, perdidas } = listaFavoritos();
+    const n = vivas.length + idas.length;
+    $("#count").innerHTML = `<b>${n}</b> ${n === 1 ? "favorito" : "favoritos"}`
+      + (idas.length ? ` · ${idas.length} ya no ${idas.length === 1 ? "aparece" : "aparecen"}` : "")
+      + (perdidas ? ` · ${perdidas} de antes sin datos` : "");
+    pintarLista([...vivas, ...idas]);
+  }
   function render() {
     leerFiltros();
+    if (vista === "favoritos") return pintarFavoritos();
     const items = aplicar();
     const nMatch = items.filter((l) => l.match_perfecto).length;
     const nB = items.filter(esPlanB).length;
@@ -985,6 +1024,7 @@
       <div class="stat"><b>${total}</b><span>avisos</span></div>
       <div class="stat hl"><b>${match}</b><span>match</span></div>
       <div class="stat"><b>${favoritos.size}</b><span>favoritas</span></div>`;
+    $("#tab-fav-n").textContent = favoritos.size || "";
   }
 
   // ===================================================================
@@ -1138,7 +1178,7 @@
   // ===================================================================
   // Vistas (pestañas) + el modo recuerda la vista al cambiar de búsqueda
   // ===================================================================
-  const VISTAS = { lista: "grid", mapa: "map", metricas: "metrics", ofertas: "ofertas", temporal: "temporal", metodo: "metodo" };
+  const VISTAS = { lista: "grid", favoritos: "grid", mapa: "map", metricas: "metrics", ofertas: "ofertas", temporal: "temporal", metodo: "metodo" };
   function cambiarVista(v, foco) {
     if (!VISTAS[v]) v = "lista";
     vista = v;
@@ -1148,8 +1188,10 @@
       b.tabIndex = on ? 0 : -1;
       if (on && foco) b.focus();
     });
-    Object.entries(VISTAS).forEach(([k, id]) => $("#" + id).classList.toggle("hidden", k !== v));
-    $(".result-bar").classList.toggle("hidden", v !== "lista" && v !== "mapa");
+    new Set(Object.values(VISTAS)).forEach((id) => $("#" + id).classList.toggle("hidden", id !== VISTAS[v]));
+    $("#grid").setAttribute("aria-labelledby", v === "favoritos" ? "tab-favoritos" : "tab-lista");
+    document.body.classList.toggle("en-favoritos", v === "favoritos");   // sin panel de filtros
+    $(".result-bar").classList.toggle("hidden", v !== "lista" && v !== "mapa" && v !== "favoritos");
     $("#dock").classList.toggle("hidden", v !== "lista" && v !== "mapa");
     // "#/mapa" y no "#mapa": así el navegador no salta a la sección con ese id
     try { history.replaceState(null, "", v === "lista" ? location.pathname : "#/" + v); } catch (e) { /* file:// */ }
@@ -1180,6 +1222,7 @@
       $("#grid").innerHTML = `<div class="empty"><h3>Todavía no hay datos</h3><p>La primera extracción de esta búsqueda aún no corre.</p></div>`;
       return;
     }
+    guardarFichas();
     montarBannerActualizacion();
     actualizarContadores();
     montarFiltros();

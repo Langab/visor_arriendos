@@ -13,11 +13,11 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="style.css?v=14" />
+  <link rel="stylesheet" href="style.css?v=15" />
   <script defer src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"
           integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo=" crossorigin="anonymous"></script>
   <script defer src="data.js"></script>
-  <script defer src="app.js?v=14"></script>
+  <script defer src="app.js?v=15"></script>
 </head>
 <body data-modo="mio">
   <svg class="sprite" aria-hidden="true" focusable="false">
@@ -53,6 +53,7 @@
   <div class="tabs-row">
     <div class="tabs" id="view-toggle" role="tablist" aria-label="Vistas">
       <button type="button" class="tab" role="tab" id="tab-lista" data-view="lista" aria-controls="grid" aria-selected="true"><svg class="i" aria-hidden="true"><use href="#i-list"/></svg>Lista</button>
+      <button type="button" class="tab" role="tab" id="tab-favoritos" data-view="favoritos" aria-controls="grid" aria-selected="false" tabindex="-1"><svg class="i" aria-hidden="true"><use href="#i-star"/></svg>Favoritos <span class="tab-n" id="tab-fav-n"></span></button>
       <button type="button" class="tab" role="tab" id="tab-mapa" data-view="mapa" aria-controls="map" aria-selected="false" tabindex="-1"><svg class="i" aria-hidden="true"><use href="#i-map"/></svg>Mapa</button>
       <button type="button" class="tab" role="tab" id="tab-metricas" data-view="metricas" aria-controls="metrics" aria-selected="false" tabindex="-1"><svg class="i" aria-hidden="true"><use href="#i-chart"/></svg>Métricas</button>
       <button type="button" class="tab" role="tab" id="tab-ofertas" data-view="ofertas" aria-controls="ofertas" aria-selected="false" tabindex="-1"><svg class="i" aria-hidden="true"><use href="#i-tag"/></svg>Ofertas</button>
@@ -361,7 +362,7 @@
         <ul class="met">
           <li>Las distancias son en línea recta, no caminando.</li>
           <li>No es exhaustivo: falta lo que solo está en Facebook, y TocToc entrega como máximo 260 avisos por barrio.</li>
-          <li>Favoritas y contactadas quedan en este navegador.</li>
+          <li>Favoritas y contactadas quedan en este navegador. La pestaña «Favoritos» las muestra todas, sin aplicar los filtros; si un aviso deja de salir en los portales, queda marcado «Ya no aparece».</li>
         </ul>
       </div>
     </div>
