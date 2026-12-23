@@ -18,7 +18,7 @@
     "lat": null,
     "lng": null,
     "id": "b506f5e431e0b4e7",
-    "extraido_en": "2026-12-23T10:53:03"
+    "extraido_en": "2026-12-23T15:58:50"
   },
   {
     "fuente": "portalinmobiliario",
@@ -39,7 +39,7 @@
     "lat": null,
     "lng": null,
     "id": "fb16d963557524b4",
-    "extraido_en": "2026-12-23T10:53:48"
+    "extraido_en": "2026-12-23T15:59:07"
   },
   {
     "fuente": "portalinmobiliario",
@@ -60,7 +60,7 @@
     "lat": null,
     "lng": null,
     "id": "3b1675339fa0bc0e",
-    "extraido_en": "2026-12-23T10:54:08"
+    "extraido_en": "2026-12-23T15:59:27"
   },
   {
     "fuente": "portalinmobiliario",
@@ -81,7 +81,7 @@
     "lat": null,
     "lng": null,
     "id": "9c12d48d559a8fef",
-    "extraido_en": "2026-12-23T10:54:08"
+    "extraido_en": "2026-12-23T15:59:27"
   },
   {
     "fuente": "portalinmobiliario",
@@ -102,7 +102,7 @@
     "lat": null,
     "lng": null,
     "id": "8acbf2007db81b2e",
-    "extraido_en": "2026-12-23T10:54:08"
+    "extraido_en": "2026-12-23T15:59:27"
   },
   {
     "fuente": "portalinmobiliario",
@@ -123,7 +123,7 @@
     "lat": null,
     "lng": null,
     "id": "606b0465dcc99e81",
-    "extraido_en": "2026-12-23T10:54:08"
+    "extraido_en": "2026-12-23T15:59:27"
   },
   {
     "fuente": "portalinmobiliario",
@@ -144,7 +144,7 @@
     "lat": null,
     "lng": null,
     "id": "0c78acbc0a457b84",
-    "extraido_en": "2026-12-23T10:54:08"
+    "extraido_en": "2026-12-23T15:59:27"
   },
   {
     "fuente": "portalinmobiliario",
@@ -165,7 +165,7 @@
     "lat": null,
     "lng": null,
     "id": "bd1540b6ed288525",
-    "extraido_en": "2026-12-23T10:54:08"
+    "extraido_en": "2026-12-23T15:59:27"
   },
   {
     "fuente": "portalinmobiliario",
@@ -186,28 +186,7 @@
     "lat": null,
     "lng": null,
     "id": "2acdcd68ad8c353a",
-    "extraido_en": "2026-12-23T10:54:08"
-  },
-  {
-    "fuente": "portalinmobiliario",
-    "url": "https://portalinmobiliario.com/MLC-2512982003-casa-5-dormitorios-en-santiago-concha-sector-centrico-_JM",
-    "titulo": "Casa 5 Dormitorios En Santiago Concha, Sector Céntrico",
-    "precio_clp": 890000,
-    "precio_original": "$ 890.000",
-    "gastos_comunes_clp": null,
-    "dormitorios": 5,
-    "banos": 2,
-    "superficie_m2": 165.0,
-    "direccion": "Santiago Concha, 1200, Bogotá - Sierra Bella, Santiago",
-    "comuna": "Santiago",
-    "barrio": "",
-    "corredor": null,
-    "plazo_entrega": "",
-    "imagen": "https://http2.mlstatic.com/D_NQ_NP_2X_653773-MLC123968660569_122026-E-casa-5-dormitorios-en-santiago-concha-sector-centrico.webp",
-    "lat": null,
-    "lng": null,
-    "id": "344d0ab73303e3d7",
-    "extraido_en": "2026-12-23T10:54:08"
+    "extraido_en": "2026-12-23T15:59:27"
   },
   {
     "fuente": "portalinmobiliario",
@@ -228,7 +207,28 @@
     "lat": null,
     "lng": null,
     "id": "25d8ae212f3c72a4",
-    "extraido_en": "2026-12-23T10:54:08"
+    "extraido_en": "2026-12-23T15:59:27"
+  },
+  {
+    "fuente": "portalinmobiliario",
+    "url": "https://portalinmobiliario.com/MLC-2512982003-casa-5-dormitorios-en-santiago-concha-sector-centrico-_JM",
+    "titulo": "Casa 5 Dormitorios En Santiago Concha, Sector Céntrico",
+    "precio_clp": 890000,
+    "precio_original": "$ 890.000",
+    "gastos_comunes_clp": null,
+    "dormitorios": 5,
+    "banos": 2,
+    "superficie_m2": 165.0,
+    "direccion": "Santiago Concha, 1200, Bogotá - Sierra Bella, Santiago",
+    "comuna": "Santiago",
+    "barrio": "",
+    "corredor": null,
+    "plazo_entrega": "",
+    "imagen": "https://http2.mlstatic.com/D_NQ_NP_2X_653773-MLC123968660569_122026-E-casa-5-dormitorios-en-santiago-concha-sector-centrico.webp",
+    "lat": null,
+    "lng": null,
+    "id": "344d0ab73303e3d7",
+    "extraido_en": "2026-12-23T15:59:27"
   },
   {
     "fuente": "portalinmobiliario",
@@ -249,7 +249,7 @@
     "lat": null,
     "lng": null,
     "id": "6e0cf83dcff02659",
-    "extraido_en": "2026-12-23T10:54:08"
+    "extraido_en": "2026-12-23T15:59:27"
   },
   {
     "fuente": "portalinmobiliario",
@@ -270,7 +270,7 @@
     "lat": null,
     "lng": null,
     "id": "f7a49635f6cf970a",
-    "extraido_en": "2026-12-23T10:54:08"
+    "extraido_en": "2026-12-23T15:59:27"
   },
   {
     "fuente": "portalinmobiliario",
@@ -291,7 +291,7 @@
     "lat": null,
     "lng": null,
     "id": "009ad2afbae3ad8e",
-    "extraido_en": "2026-12-23T10:54:08"
+    "extraido_en": "2026-12-23T15:59:27"
   },
   {
     "fuente": "portalinmobiliario",
@@ -312,7 +312,7 @@
     "lat": null,
     "lng": null,
     "id": "ff43fecf4cfd43ab",
-    "extraido_en": "2026-12-23T10:54:08"
+    "extraido_en": "2026-12-23T15:59:27"
   },
   {
     "fuente": "portalinmobiliario",
@@ -333,7 +333,7 @@
     "lat": null,
     "lng": null,
     "id": "c4307e0933393eb7",
-    "extraido_en": "2026-12-23T10:54:08"
+    "extraido_en": "2026-12-23T15:59:27"
   },
   {
     "fuente": "portalinmobiliario",
@@ -354,7 +354,28 @@
     "lat": null,
     "lng": null,
     "id": "e02f0e7028cbe25a",
-    "extraido_en": "2026-12-23T10:54:08"
+    "extraido_en": "2026-12-23T15:59:27"
+  },
+  {
+    "fuente": "portalinmobiliario",
+    "url": "https://portalinmobiliario.com/MLC-2447487017-se-arrienda-casa-ubicada-en-el-sector-de-av-matta-750000-_JM",
+    "titulo": "Se Arrienda Casa Ubicada En El Sector De Av. Matta 750.000",
+    "precio_clp": 750000,
+    "precio_original": "$ 750.000",
+    "gastos_comunes_clp": null,
+    "dormitorios": 3,
+    "banos": 1,
+    "superficie_m2": 110.0,
+    "direccion": "Santiago, San Diego",
+    "comuna": "Santiago",
+    "barrio": "",
+    "corredor": null,
+    "plazo_entrega": "",
+    "imagen": "https://http2.mlstatic.com/D_NQ_NP_2X_757911-MLC122298259605_112026-E-se-arrienda-casa-ubicada-en-el-sector-de-av-matta-750000.webp",
+    "lat": null,
+    "lng": null,
+    "id": "b4bed138388562b8",
+    "extraido_en": "2026-12-23T15:59:27"
   },
   {
     "fuente": "portalinmobiliario",
@@ -375,7 +396,28 @@
     "lat": null,
     "lng": null,
     "id": "635ebe5c7bd9b9dc",
-    "extraido_en": "2026-12-23T10:54:08"
+    "extraido_en": "2026-12-23T15:59:27"
+  },
+  {
+    "fuente": "portalinmobiliario",
+    "url": "https://portalinmobiliario.com/MLC-4835856348-casa-rogelio-ugarte-id-186225-_JM",
+    "titulo": "Casa Rogelio Ugarte Id: 186225",
+    "precio_clp": 700000,
+    "precio_original": "$ 700.000",
+    "gastos_comunes_clp": null,
+    "dormitorios": 3,
+    "banos": 1,
+    "superficie_m2": 100.0,
+    "direccion": "Rogelio Ugarte, Bogotá - Sierra Bella, Santiago",
+    "comuna": "Santiago",
+    "barrio": "",
+    "corredor": null,
+    "plazo_entrega": "",
+    "imagen": "https://http2.mlstatic.com/D_NQ_NP_2X_633265-MLC124426889947_122026-E-casa-rogelio-ugarte-id-186225.webp",
+    "lat": null,
+    "lng": null,
+    "id": "10c175f8ba0d5170",
+    "extraido_en": "2026-12-23T15:59:27"
   },
   {
     "fuente": "portalinmobiliario",
@@ -396,28 +438,7 @@
     "lat": null,
     "lng": null,
     "id": "855ace86ec6ebe43",
-    "extraido_en": "2026-12-23T10:54:08"
-  },
-  {
-    "fuente": "portalinmobiliario",
-    "url": "https://portalinmobiliario.com/MLC-2400605857-casa-en-arriendo-3d-1b-barrio-matta--_JM",
-    "titulo": "Casa En Arriendo 3d 1b  Barrio Matta .",
-    "precio_clp": 800000,
-    "precio_original": "$ 800.000",
-    "gastos_comunes_clp": null,
-    "dormitorios": 3,
-    "banos": 1,
-    "superficie_m2": 220.0,
-    "direccion": "Bogotá - Sierra Bella, Santiago",
-    "comuna": "Santiago",
-    "barrio": "",
-    "corredor": null,
-    "plazo_entrega": "",
-    "imagen": "https://http2.mlstatic.com/D_NQ_NP_2X_932303-MLC119187589352_112026-E-casa-en-arriendo-3d-1b-barrio-matta-.webp",
-    "lat": null,
-    "lng": null,
-    "id": "99a164b760c9ea46",
-    "extraido_en": "2026-12-23T10:54:08"
+    "extraido_en": "2026-12-23T15:59:27"
   },
   {
     "fuente": "portalinmobiliario",
@@ -438,7 +459,7 @@
     "lat": null,
     "lng": null,
     "id": "da4f9179719987fc",
-    "extraido_en": "2026-12-23T10:54:08"
+    "extraido_en": "2026-12-23T15:59:27"
   },
   {
     "fuente": "portalinmobiliario",
@@ -459,7 +480,7 @@
     "lat": null,
     "lng": null,
     "id": "3f439cff14284efe",
-    "extraido_en": "2026-12-23T10:54:08"
+    "extraido_en": "2026-12-23T15:59:27"
   },
   {
     "fuente": "portalinmobiliario",
@@ -480,7 +501,7 @@
     "lat": null,
     "lng": null,
     "id": "c372dc063c54b2f1",
-    "extraido_en": "2026-12-23T10:54:08"
+    "extraido_en": "2026-12-23T15:59:27"
   },
   {
     "fuente": "portalinmobiliario",
@@ -501,7 +522,7 @@
     "lat": null,
     "lng": null,
     "id": "6a9c4698fe195261",
-    "extraido_en": "2026-12-23T10:54:08"
+    "extraido_en": "2026-12-23T15:59:27"
   },
   {
     "fuente": "portalinmobiliario",
@@ -522,7 +543,7 @@
     "lat": null,
     "lng": null,
     "id": "a5fa6e825bb4e950",
-    "extraido_en": "2026-12-23T10:54:08"
+    "extraido_en": "2026-12-23T15:59:27"
   },
   {
     "fuente": "portalinmobiliario",
@@ -543,7 +564,7 @@
     "lat": null,
     "lng": null,
     "id": "975014e88b19487c",
-    "extraido_en": "2026-12-23T10:54:08"
+    "extraido_en": "2026-12-23T15:59:27"
   },
   {
     "fuente": "portalinmobiliario",
@@ -564,7 +585,7 @@
     "lat": null,
     "lng": null,
     "id": "8d409ac0af40de14",
-    "extraido_en": "2026-12-23T10:54:08"
+    "extraido_en": "2026-12-23T15:59:27"
   },
   {
     "fuente": "portalinmobiliario",
@@ -585,7 +606,7 @@
     "lat": null,
     "lng": null,
     "id": "74d5c5e1e281596f",
-    "extraido_en": "2026-12-23T10:54:08"
+    "extraido_en": "2026-12-23T15:59:27"
   },
   {
     "fuente": "portalinmobiliario",
@@ -606,6 +627,6 @@
     "lat": null,
     "lng": null,
     "id": "117cf339aadc914e",
-    "extraido_en": "2026-12-23T10:54:08"
+    "extraido_en": "2026-12-23T15:59:27"
   }
 ]

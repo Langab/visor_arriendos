@@ -90814,5 +90814,19 @@
     "piso": 21,
     "superficie_util_m2": 70,
     "superficie_total_m2": 70
+  },
+  "5f4fa367c631dd2c": {
+    "cp_revisado": true,
+    "cp_v2": true,
+    "direccion_ficha": "Santa Isabel 765, Santiago",
+    "comuna_ficha": "Santiago",
+    "gastos_comunes_clp": 70000
+  },
+  "8a8c309ac03d57f5": {
+    "cp_revisado": true,
+    "cp_v2": true,
+    "direccion_ficha": "Tucapel 233, Ñuñoa",
+    "comuna_ficha": "Ñuñoa",
+    "gastos_comunes_clp": 120000
   }
 }
