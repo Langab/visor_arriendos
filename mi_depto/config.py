@@ -30,6 +30,10 @@ Traducido a criterios:
   - (15-12-2026) «agrega al match parque bustamante» → la zona ideal es calle
     Lastarria O el eje del Parque Bustamante (≤ 600 m de cualquiera).
 
+  - (23-12-2026) mandó dos avisos y pidió enfocar la búsqueda en eso y en sus
+    favoritos, y descartar Santa Isabel / Marín (al poniente de Vicuña Mackenna
+    y al sur de Diagonal Paraguay) → zona_descartada() y gusto.py.
+
 Match  = 2+ dormitorios y 1+ baño, ≤ $700.000 total y a ≤ 600 m de
          calle Lastarria o del Parque Bustamante.
 Plan B = lo mismo en otro de los barrios de siempre.
@@ -41,6 +45,8 @@ config y todas las salidas quedan dentro de mi_depto/.
 import math as _math
 import os
 import re as _re
+
+import gusto
 
 # ---------------------------------------------------------------------------
 # Criterios de búsqueda
@@ -139,6 +145,20 @@ DIAGONAL_PARAGUAY = {
         (-33.44278, -70.63699), (-33.44192, -70.63410), (-33.44184, -70.63382),
     ],
 }
+# (23-12-2026) «No me interesan esas en Santa Isabel, Marín o toda esa zona que
+# queda bajo Vicuña Mackenna; máximo algo cerca de Diagonal Paraguay, más al sur
+# no. Para el sector de Parque Bustamante, como la de Alarife Gamboa, sí».
+# Se descarta lo que está al poniente de Vicuña Mackenna Y a más de una cuadra al
+# sur de Diagonal Paraguay. Eje de Vicuña Mackenna: OpenStreetMap (23-12-2026).
+VICUNA_MACKENNA = [
+    (-33.4360, -70.63542), (-33.4380, -70.63507), (-33.4400, -70.63442),
+    (-33.4420, -70.63387), (-33.4440, -70.63322), (-33.4460, -70.63271),
+    (-33.4480, -70.63210), (-33.4500, -70.63141), (-33.4520, -70.63090),
+    (-33.4550, -70.63002), (-33.4600, -70.62870), (-33.4650, -70.62728),
+]
+VICUNA_MARGEN_M = 20        # media calzada: lo que da a la avenida cuenta como poniente
+DIAGONAL_MARGEN_M = 100     # «cerca de Diagonal Paraguay»: una cuadra
+
 ZONA_IDEAL_M = 600      # "en la zona": unas 5–6 cuadras de radio
 
 # El aviso de referencia (Padre Luis de Valdivia 346)
@@ -172,6 +192,9 @@ META_EXTRA = {
     "zona_ideal_m": ZONA_IDEAL_M,
     "zona_cerca_m": ZONA_CERCA_M,
     "ejemplo": EJEMPLO,
+    "gusto_min": gusto.GUSTO_MIN,
+    "gusto_max_clp": gusto.GUSTO_MAX_CLP,
+    "vicuna_mackenna": [list(p) for p in VICUNA_MACKENNA[:8]],
     "torres_san_borja": [list(p) for p in TORRES_SAN_BORJA],
 }
 
@@ -196,7 +219,6 @@ BARRIOS_PI = [
     ("barrio-lastarria-santiago-santiago-metropolitana", "santiago"),
     ("plaza-italia-providencia-santiago-metropolitana", "providencia"),
     ("bellavista-providencia-santiago-metropolitana", "providencia"),
-    ("santa-isabel-santiago-santiago-metropolitana", "santiago"),
     ("barrio-italia-providencia-santiago-metropolitana", "providencia"),
     ("pedro-de-valdivia-providencia-santiago-metropolitana", "providencia"),
     ("los-leones-providencia-santiago-metropolitana", "providencia"),
@@ -246,10 +268,38 @@ def distancia_zona_ideal(lat, lng):
     return mejor[0], int(round(mejor[1]))
 
 
+def _interpolar(puntos, x):
+    """y en x sobre una línea de puntos (x, y) ordenada; plana en los extremos."""
+    if x <= puntos[0][0]:
+        return puntos[0][1]
+    for (x0, y0), (x1, y1) in zip(puntos, puntos[1:]):
+        if x <= x1:
+            return y0 + (y1 - y0) * (x - x0) / (x1 - x0)
+    return puntos[-1][1]
+
+
+_VICUNA_POR_LAT = sorted(VICUNA_MACKENNA)
+_DIAGONAL_POR_LNG = sorted((lng, lat) for lat, lng in DIAGONAL_PARAGUAY["Diagonal Paraguay"])
+
+
+def zona_descartada(lat, lng) -> bool:
+    """Al poniente de Vicuña Mackenna y al sur de Diagonal Paraguay."""
+    if lat is None or lng is None:
+        return False
+    borde_sur = _interpolar(_DIAGONAL_POR_LNG, lng) - DIAGONAL_MARGEN_M / 111_320.0
+    if lat >= borde_sur:
+        return False
+    eje = _interpolar(_VICUNA_POR_LAT, lat)
+    al_oriente_m = (lng - eje) * 111_320.0 * _math.cos(_math.radians(lat))
+    return al_oriente_m < VICUNA_MARGEN_M
+
+
 _RE_SIN_LIVING = _re.compile(r"\bloft\b|sin\s+living|2\s+ambientes|\bestudio\b|\bstudio\b|"
                             r"monoambiente|mono\s+ambiente", _re.I)
 # el título contradice los dormitorios del portal ("2D" con título "1d 1b")
 _RE_SAN_BORJA = _re.compile(r"san\s*borja", _re.I)   # «Torres San Borja», «San Borja, 3 dorm»…
+# «Consulta / Oficina 3 privados»: se publica como depto de 3D y no lo es
+_RE_OFICINA = _re.compile(r"^\s*(consulta|oficina)|\bprivados\b|consulta\s*/\s*oficina", _re.I)
 _RE_TITULO_1D = _re.compile(r"\b1\s*d\b|\b1\s*dorm|\b1\s*hab|\bestudio\b|\bstudio\b", _re.I)
 
 
@@ -279,9 +329,14 @@ def AJUSTAR_LISTING(l: dict) -> None:
     l["zona_ref"] = ref
     l["zona_dist_m"] = dist
     l["ejemplo_dist_m"] = d_ej
-    l["zona_ideal"] = dist is not None and dist <= ZONA_IDEAL_M
-    l["zona_cerca"] = dist is not None and dist <= ZONA_CERCA_M
-    l["en_sector"] = bool(l.get("en_barrio_objetivo") or l["zona_cerca"])
+    if l.get("ubicacion_aprox") or l.get("lat") is None:
+        descartada = l.get("barrio") == "Santa Isabel"   # sin punto en el mapa: por barrio
+    else:
+        descartada = zona_descartada(l["lat"], l["lng"])
+    l["zona_descartada"] = descartada
+    l["zona_ideal"] = dist is not None and dist <= ZONA_IDEAL_M and not descartada
+    l["zona_cerca"] = dist is not None and dist <= ZONA_CERCA_M and not descartada
+    l["en_sector"] = bool(l.get("en_barrio_objetivo") or l["zona_cerca"]) and not descartada
 
     # Edificios de renta con varias tipologías ("1 a 3 dormitorios, desde $X"):
     # el precio publicado es el de la unidad más chica, así que cuenta esa.
@@ -302,7 +357,8 @@ def AJUSTAR_LISTING(l: dict) -> None:
     # "tipo_ok": living + al menos una pieza. Se guarda también en
     # dos_piezas (nombre histórico que lee el visor).
     banos = l.get("banos")
-    tipo_ok = (dorm is not None and dorm >= DORMITORIOS_MIN and not l["sin_living"]
+    es_oficina = bool(_RE_OFICINA.search(titulo))
+    tipo_ok = (not es_oficina and dorm is not None and dorm >= DORMITORIOS_MIN and not l["sin_living"]
                and not l["tipologias_dudosas"]
                and (banos is None or banos >= BANOS_MIN))
     l["tipo_ok"] = tipo_ok
@@ -319,7 +375,7 @@ def AJUSTAR_LISTING(l: dict) -> None:
         total and total <= PLAN_LOCO_MAX_CLP and l["zona_ideal"]
         and dorm is not None and dorm >= PLAN_LOCO_DORM
         and banos is not None and banos >= PLAN_LOCO_BANOS
-        and not l["sin_living"] and not l["tipologias_dudosas"])
+        and not l["sin_living"] and not l["tipologias_dudosas"] and not es_oficina)
     l["parecido_ejemplo"] = bool(l["match_perfecto"] and d_ej is not None
                                  and d_ej <= EJEMPLO_RADIO_M)
 
@@ -346,4 +402,10 @@ def AJUSTAR_LISTING(l: dict) -> None:
         score += 4
     if torre:
         score += 4          # «como en el que vivo»
-    l["relevancia"] = min(score, 100)
+    if descartada:
+        score = min(score, 20)
+    # (23-12-2026) «enfocar las búsquedas diarias» en lo que le ha gustado: los
+    # avisos de la zona se ordenan por parecido a sus ejemplos (ver gusto.py) y
+    # el resto va siempre después.
+    gusto.puntuar(l)
+    l["relevancia"] = l["gusto"] if l["gusto"] is not None else min(score * 35 // 100, 35)

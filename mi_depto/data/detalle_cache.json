@@ -90793,5 +90793,26 @@
     "cp_v2": true,
     "direccion_ficha": "San Eugenio, 1209, Ñuñoa",
     "comuna_ficha": "Ñuñoa"
+  },
+  "32c1bff9f1c4134b": {
+    "gastos_comunes_clp": 85000,
+    "admite_mascotas": false,
+    "amoblado": false,
+    "estacionamientos": 0,
+    "bodegas": 0,
+    "orientacion": "NO",
+    "superficie_util_m2": 74,
+    "superficie_total_m2": 74
+  },
+  "3f18577259852769": {
+    "gastos_comunes_clp": 160000,
+    "antiguedad_anios": 54,
+    "admite_mascotas": false,
+    "amoblado": false,
+    "estacionamientos": 0,
+    "bodegas": 0,
+    "piso": 21,
+    "superficie_util_m2": 70,
+    "superficie_total_m2": 70
   }
 }

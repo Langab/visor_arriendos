@@ -71,16 +71,17 @@ MAX_PAGINAS_POR_BARRIO = 8    # páginas por barrio objetivo (cobertura fina)
 # La búsqueda por comuna sola se queda en las primeras páginas y pierde el resto;
 # buscar por barrio garantiza cubrir TODA tu zona. (slug, comuna)
 BARRIOS_PI = [
+    # (23-12-2026) PI corta tras unas pocas páginas: primero lo que le interesa
+    # a Mi Depto (Lastarria → Bustamante → Salvador); Santa Isabel, al final.
     ("barrio-lastarria-santiago-santiago-metropolitana", "santiago"),
-    # (16-12-2026) Lastarria → Baquedano y Salvador / Clínica Santa María
     ("plaza-italia-providencia-santiago-metropolitana", "providencia"),
     ("bellavista-providencia-santiago-metropolitana", "providencia"),
-    ("santa-isabel-santiago-santiago-metropolitana", "santiago"),
+    ("salvador-providencia-santiago-metropolitana", "providencia"),
     ("barrio-italia-providencia-santiago-metropolitana", "providencia"),
+    ("manuel-montt-providencia-santiago-metropolitana", "providencia"),
     ("pedro-de-valdivia-providencia-santiago-metropolitana", "providencia"),
     ("los-leones-providencia-santiago-metropolitana", "providencia"),
-    ("manuel-montt-providencia-santiago-metropolitana", "providencia"),
-    ("salvador-providencia-santiago-metropolitana", "providencia"),
+    ("santa-isabel-santiago-santiago-metropolitana", "santiago"),
 ]
 
 # ---------------------------------------------------------------------------

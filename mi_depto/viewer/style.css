@@ -23,6 +23,7 @@
   --bad:       #94594f;   /* rojo agrisado */
   --done:      #6c6a91;   /* violeta agrisado */
   --planb:     #3d6a87;
+  --gusto:     #a8324a;   /* granate: a tu gusto */
   --planloco:  #8a3f7a;   /* ciruela: plan loco (3D+ 2B+, ≤ $900.000) */   /* azul pizarra: distinto de parcial (ámbar) */
   --shadow:    0 1px 2px rgba(20,20,24,.07), 0 8px 24px rgba(20,20,24,.07);
   --shadow-h:  0 6px 16px rgba(20,20,24,.12), 0 16px 40px rgba(20,20,24,.12);
@@ -540,6 +541,14 @@ ul.met li, ol.met li { margin-bottom: 6px; }
 .match-btn.planloco .match-count { background: var(--planloco); }
 .match-btn.planloco[aria-pressed="true"] { background: var(--planloco); border-color: var(--planloco); color: #fff; }
 .match-btn.planloco[aria-pressed="true"] .match-count { background: rgba(255,255,255,.25); }
+.match-btn.gusto { border-color: var(--gusto); background: var(--surface); padding: 10px 14px; }
+.match-btn.gusto .match-emoji { background: transparent; border: 1.5px solid var(--gusto); }
+.match-btn.gusto .match-emoji::after { background: var(--gusto); }
+.match-btn.gusto .match-count { background: var(--gusto); }
+.match-btn.gusto[aria-pressed="true"] { background: var(--gusto); border-color: var(--gusto); color: #fff; }
+.match-btn.gusto[aria-pressed="true"] .match-count { background: rgba(255,255,255,.25); }
+.dot.gusto, .badge-rel.gusto, .marker-pin.gusto { background: var(--gusto); }
+.spec.tag-gusto { color: var(--gusto); border-color: var(--gusto); font-weight: 600; }
 .dot.planloco { background: var(--planloco); }
 .badge-rel.planloco { background: var(--planloco); }
 .marker-pin.planloco { background: var(--planloco); width: 29px; height: 29px; }

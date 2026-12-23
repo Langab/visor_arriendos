@@ -179,17 +179,25 @@ def main():
     except Exception:
         print("⚠ enrich_cp falló (sigo con GC estimados):")
         traceback.print_exc()
-    consolidate.consolidar(geo=not args.sin_geo, snapshot=not args.enrich)
+    listings = consolidate.consolidar(geo=not args.sin_geo, snapshot=False)
+    # «a tu gusto»: compara las fotos de los avisos de la zona con las de los ejemplos
+    try:
+        import gusto
+        gusto.actualizar(listings)
+    except Exception:
+        print("⚠ gusto falló (sigo con el puntaje de fotos neutro):")
+        traceback.print_exc()
     if args.enrich:
         print("\n" + "=" * 60 + "\nENRIQUECIENDO FICHAS (Playwright)\n" + "=" * 60)
         try:
             import enrich_pi
             sys.argv = ["enrich_pi.py", "--limit", "250"]
             enrich_pi.main()
-            consolidate.consolidar(geo=not args.sin_geo)  # reconsolida con detalle
         except Exception:
             print("⚠ enriquecimiento falló (¿instalaste playwright?). Sigo sin él:")
             traceback.print_exc()
+    # consolidación final, con fotos y detalle: es la que saca la foto del día
+    consolidate.consolidar(geo=not args.sin_geo)
     print(f"\n✅ Mi Depto listo en {time.time() - t0:.0f}s. "
           f"Abre mi_depto/viewer/index.html para ver el resultado.")
 

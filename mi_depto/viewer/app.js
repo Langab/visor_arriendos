@@ -206,6 +206,9 @@
       if (l.tipologias_dudosas) s.push(["tag-warn", `${dormTxt(l) || "?"} · dormitorios dudosos`]);
       else if (l.sin_living) s.push(["tag-no", (d != null ? d + "D · " : "") + "studio / loft"]);
       else if (d != null) s.push(d >= 2 ? ["tag-ok", d + "D ✓"] : ["tag-no", fmtDorm(d)]);
+      if (l.gusto != null) s.push([l.a_tu_gusto ? "tag-gusto" : "", `♥ gusto ${l.gusto}/100`]);
+      if (l.a_tu_gusto && !l.dentro_presupuesto) s.push(["tag-warn", `pasa el tope por ${clp(l.total_estimado_clp - (META.presupuesto_max || 700000))}`]);
+      if (l.zona_descartada) s.push(["tag-no", "zona descartada"]);
       if (l.parecido_ejemplo) s.push(["tag-zona", "★ como el ejemplo"]);
       if (l.torre_san_borja) s.push(["tag-zona", "▲ Torre San Borja"]);
       if (l.arrastrado) s.push(["tag-warn", `no salió hoy (portal bloqueó) · visto ${l.visto_ult || "antes"}`]);
@@ -237,7 +240,8 @@
     kpis(L) {
       const m = L.filter((x) => x.match_perfecto);
       return [
-        [m.length, "Match (zona ideal)", "hl"],
+        [L.filter((x) => x.a_tu_gusto).length, "A tu gusto (parecidos a tus favoritos)", "hl"],
+        [m.length, "Match (zona ideal)"],
         [L.filter((x) => x.plan_b).length, "Plan B (otros barrios de siempre)"],
         [L.filter((x) => x.plan_loco).length, "Plan loco (3D+ 2B+, ≤ $900.000, zona ideal)"],
         [m.filter((x) => x.zona_dist_m <= 300).length, "Match a ≤ 300 m"],
@@ -467,9 +471,10 @@
 
   const esPlanB = (l) => !!l.plan_b;
   const esPlanLoco = (l) => !!l.plan_loco;
+  const esGusto = (l) => !!l.a_tu_gusto;
   const claseNivel = (l) => (l.match_perfecto ? "match" : esPlanB(l) ? "planb"
-    : esPlanLoco(l) ? "planloco" : CFG.nivel(l));
-  const TXT_NIVEL = { match: "Match", planb: "Plan B", planloco: "Plan loco", good: "Calza", mid: "Parcial", bad: "Fuera" };
+    : esPlanLoco(l) ? "planloco" : esGusto(l) ? "gusto" : CFG.nivel(l));
+  const TXT_NIVEL = { match: "Match", planb: "Plan B", planloco: "Plan loco", gusto: "A tu gusto", good: "Calza", mid: "Parcial", bad: "Fuera" };
 
   // ===================================================================
   // Filtros: el estado se lee de los controles (los defaults viven en el HTML)
@@ -491,6 +496,7 @@
   function leerFiltros() {
     const r = Object.fromEntries(RANGOS.map((id) => [id, rango(id)]));
     F.texto = ($("#f-texto")?.value || "").trim().toLowerCase();
+    F.topeInicial = $("#f-precio")?.value === $("#f-precio")?.defaultValue;
     F.totalMax = sinTope(r["f-precio"]) ? Infinity : r["f-precio"].v;
     F.arriendoMax = sinTope(r["f-arriendo"]) ? Infinity : r["f-arriendo"].v;
     F.gcMax = sinTope(r["f-gc"]) ? Infinity : r["f-gc"].v;
@@ -505,6 +511,7 @@
     F.match = $("#match-btn")?.getAttribute("aria-pressed") === "true";
     F.planb = $("#planb-btn")?.getAttribute("aria-pressed") === "true";
     F.planloco = $("#planloco-btn")?.getAttribute("aria-pressed") === "true";
+    F.gusto = $("#gusto-btn")?.getAttribute("aria-pressed") === "true";
   }
 
   // cuántos filtros se apartan de lo que trae la página por defecto (para la barra de abajo)
@@ -521,12 +528,13 @@
 
   function aplicar() {
     const out = LISTINGS.filter((l) => {
-      if (F.match || F.planb || F.planloco) {
+      if (F.match || F.planb || F.planloco || F.gusto) {
         if (!((F.match && l.match_perfecto) || (F.planb && esPlanB(l))
-          || (F.planloco && esPlanLoco(l)))) return false;
+          || (F.planloco && esPlanLoco(l)) || (F.gusto && esGusto(l)))) return false;
       }
-      // con «plan loco» activo, sus avisos (hasta $900.000) no los corta el tope de precio
-      const libre = F.planloco && esPlanLoco(l);
+      // con «plan loco» o «a tu gusto» activos, sus avisos no los corta el tope de precio
+      // (los «a tu gusto» se ven también al abrir la página, mientras no muevas el tope)
+      const libre = (F.planloco && esPlanLoco(l)) || (esGusto(l) && (F.gusto || F.topeInicial));
       if (F.texto) {
         const h = `${l.titulo || ""} ${l.direccion || ""} ${l.barrio || ""}`.toLowerCase();
         if (!h.includes(F.texto)) return false;
@@ -770,6 +778,10 @@
           icon: L.divIcon({ className: "", html: `<span class="zona-label">${esc(nombre)}</span>`, iconSize: null }) }).addTo(map);
       });
     }
+    // Vicuña Mackenna: al poniente y al sur de Diagonal Paraguay se descarta
+    if (Array.isArray(META.vicuna_mackenna)) {
+      L.polyline(META.vicuna_mackenna, { color: "#94594f", weight: 2, opacity: .7, interactive: false }).addTo(map);
+    }
     // el aviso de referencia (Mi depto)
     const ej = META.ejemplo;
     if (ej && ej.lat != null) {
@@ -785,7 +797,7 @@
   function pinIcon(nv) {
     return L.divIcon({ className: "", html: `<div class="marker-pin ${nv}"></div>`, iconSize: [26, 26], iconAnchor: [13, 26], popupAnchor: [0, -24] });
   }
-  const PRIORIDAD = { match: 5, planb: 4, good: 3, mid: 2, bad: 1, done: 0 };
+  const PRIORIDAD = { match: 5, gusto: 5, planloco: 4, planb: 4, good: 3, mid: 2, bad: 1, done: 0 };
   function pintarMapa(items) {
     if (!map && !initMapa()) return 0;
     capa.clearLayers();
@@ -812,8 +824,8 @@
       bounds.push([l.lat, l.lng]);
     });
     // el encuadre se centra en lo que sirve (match y plan B; si no hay, lo que calza)
-    let utiles = conGeo.filter((l) => ["match", "planb", "planloco"].includes(claseNivel(l)) && !l.ubicacion_aprox);
-    if (utiles.length < 5) utiles = conGeo.filter((l) => ["match", "planb", "planloco", "good"].includes(claseNivel(l)) && !l.ubicacion_aprox);
+    let utiles = conGeo.filter((l) => ["match", "gusto", "planb", "planloco"].includes(claseNivel(l)) && !l.ubicacion_aprox);
+    if (utiles.length < 5) utiles = conGeo.filter((l) => ["match", "gusto", "planb", "planloco", "good"].includes(claseNivel(l)) && !l.ubicacion_aprox);
     if (utiles.length >= 5 && utiles.length < conGeo.length) {
       bounds.length = 0;
       utiles.forEach((l) => bounds.push([l.lat, l.lng]));
@@ -1191,6 +1203,7 @@
     $("#match-count").textContent = nMatch;
     $("#dock-match-n").textContent = nMatch;
     if ($("#planb-count")) $("#planb-count").textContent = LISTINGS.filter(esPlanB).length;
+    if ($("#gusto-count")) $("#gusto-count").textContent = LISTINGS.filter(esGusto).length;
     if ($("#planloco-count")) $("#planloco-count").textContent = LISTINGS.filter(esPlanLoco).length;
     refrescarContadoresTemporales();
     montarStats();
@@ -1287,6 +1300,7 @@
     ["#nuevos-btn", "#dock-nuevos"].forEach((sel) => $(sel)?.addEventListener("click", alternarNuevos));
     $("#update-bar")?.addEventListener("click", (e) => { if (e.target.closest(".ub-tag.nuevo")) alternarNuevos(); });
     $("#planloco-btn")?.addEventListener("click", () => toggle($("#planloco-btn")));
+    $("#gusto-btn")?.addEventListener("click", () => toggle($("#gusto-btn")));
     $("#reset").addEventListener("click", limpiar);
   }
 
@@ -1301,7 +1315,7 @@
       el.value = def.value;
     });
     $$(".chip[aria-pressed='true']").forEach((c) => c.setAttribute("aria-pressed", "false"));
-    ["#match-btn", "#dock-match", "#planb-btn", "#planloco-btn"].forEach((s) => $(s)?.setAttribute("aria-pressed", "false"));
+    ["#match-btn", "#dock-match", "#planb-btn", "#planloco-btn", "#gusto-btn"].forEach((s) => $(s)?.setAttribute("aria-pressed", "false"));
     render();
   }
 
