@@ -90828,5 +90828,159 @@
     "direccion_ficha": "Tucapel 233, Ñuñoa",
     "comuna_ficha": "Ñuñoa",
     "gastos_comunes_clp": 120000
+  },
+  "060a2ceeb63b7d8f": {
+    "gastos_comunes_clp": 117000,
+    "admite_mascotas": true,
+    "amoblado": false,
+    "estacionamientos": 0,
+    "bodegas": 1,
+    "piso": 12,
+    "orientacion": "S",
+    "superficie_util_m2": 58,
+    "superficie_total_m2": 58,
+    "corredor": true
+  },
+  "339e64f7bf05d39f": {
+    "gastos_comunes_clp": 50000,
+    "antiguedad_anios": 60,
+    "admite_mascotas": false,
+    "amoblado": false,
+    "estacionamientos": 0,
+    "bodegas": 0,
+    "orientacion": "NO",
+    "superficie_util_m2": 72,
+    "superficie_total_m2": 72,
+    "corredor": true
+  },
+  "77ef1572a54f7264": {
+    "gastos_comunes_clp": 80000,
+    "admite_mascotas": false,
+    "amoblado": true,
+    "estacionamientos": 0,
+    "bodegas": 0,
+    "piso": 4,
+    "orientacion": "O",
+    "superficie_util_m2": 69,
+    "superficie_total_m2": 75,
+    "corredor": true
+  },
+  "92ceee9448e31c93": {
+    "cp_revisado": true,
+    "cp_v2": true,
+    "direccion_ficha": "Arriendo con compraventa (194501), Ñuñoa",
+    "comuna_ficha": "Ñuñoa",
+    "gastos_comunes_clp": 10000
+  },
+  "b22e7749fcabd7f1": {
+    "cp_revisado": true,
+    "cp_v2": true,
+    "direccion_ficha": "Dpto 2d + 1b + est + bod - a pasos de metro irarrazaval, Ñuñoa",
+    "comuna_ficha": "Ñuñoa",
+    "gastos_comunes_clp": 95000
+  },
+  "15a21228c3b1f8c3": {
+    "cp_revisado": true,
+    "cp_v2": true,
+    "direccion_ficha": "zañartu 2075, Ñuñoa",
+    "comuna_ficha": "Ñuñoa",
+    "gastos_comunes_clp": 100000
+  },
+  "d4eef6cee835e63a": {
+    "cp_revisado": true,
+    "cp_v2": true,
+    "direccion_ficha": "Avenida Rodrigo de Araya 2480, Ñuñoa",
+    "comuna_ficha": "Ñuñoa",
+    "gastos_comunes_clp": 150000
+  },
+  "2a4c6a2362bc9f3a": {
+    "cp_revisado": true,
+    "cp_v2": true,
+    "gastos_comunes_clp": 165000
+  },
+  "142f0158387dbfc0": {
+    "cp_revisado": true,
+    "cp_v2": true,
+    "direccion_ficha": "Chile España, 451, Ñuñoa",
+    "comuna_ficha": "Ñuñoa"
+  },
+  "2eda601b10735bd0": {
+    "cp_revisado": true,
+    "cp_v2": true,
+    "direccion_ficha": "Arriendo Depto 2D 1B Portal Ñuñoa (194439), Ñuñoa",
+    "comuna_ficha": "Ñuñoa",
+    "gastos_comunes_clp": 95000
+  },
+  "b506f5e431e0b4e7": {
+    "gastos_comunes_clp": 0,
+    "antiguedad_anios": 6,
+    "amoblado": false,
+    "estacionamientos": 0,
+    "orientacion": "N",
+    "superficie_util_m2": 55,
+    "superficie_total_m2": 55,
+    "corredor": true
+  },
+  "64527ec0ed17b02b": {
+    "gastos_comunes_clp": 113000,
+    "antiguedad_anios": 50,
+    "admite_mascotas": false,
+    "amoblado": false,
+    "estacionamientos": 0,
+    "bodegas": 0,
+    "piso": 13,
+    "orientacion": "NO",
+    "superficie_util_m2": 120,
+    "superficie_total_m2": 120,
+    "corredor": true
+  },
+  "949226732df39ccc": {
+    "gastos_comunes_clp": 160000,
+    "antiguedad_anios": 0,
+    "admite_mascotas": true,
+    "amoblado": false,
+    "estacionamientos": 1,
+    "bodegas": 0,
+    "piso": 8,
+    "orientacion": "SO",
+    "superficie_util_m2": 56,
+    "superficie_total_m2": 60,
+    "corredor": true
+  },
+  "f5caa6cb3ef16a8e": {
+    "gastos_comunes_clp": 225000,
+    "antiguedad_anios": 21,
+    "admite_mascotas": true,
+    "amoblado": false,
+    "estacionamientos": 1,
+    "bodegas": 1,
+    "piso": 11,
+    "superficie_util_m2": 60,
+    "superficie_total_m2": 64,
+    "corredor": true
+  },
+  "fa66257d0ea6ba22": {
+    "gastos_comunes_clp": 150000,
+    "antiguedad_anios": 0,
+    "admite_mascotas": false,
+    "amoblado": false,
+    "estacionamientos": 0,
+    "bodegas": 0,
+    "orientacion": "NO",
+    "superficie_util_m2": 58,
+    "superficie_total_m2": 62,
+    "corredor": true
+  },
+  "5ca0331435642c99": {
+    "gastos_comunes_clp": 140000,
+    "admite_mascotas": true,
+    "amoblado": false,
+    "estacionamientos": 1,
+    "bodegas": 0,
+    "piso": 6,
+    "orientacion": "O",
+    "superficie_util_m2": 50,
+    "superficie_total_m2": 58,
+    "corredor": true
   }
 }

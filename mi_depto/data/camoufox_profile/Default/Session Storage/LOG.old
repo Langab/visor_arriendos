@@ -1,3 +1,16 @@
-2026/12/23-21:08:21.809 4b5161 Reusing MANIFEST /Users/langa/Proyectos_automaticos/visor_arriendos/mi_depto/data/camoufox_profile/Default/Session Storage/MANIFEST-000001
-2026/12/23-21:08:21.809 4b5161 Recovering log #8
-2026/12/23-21:08:21.810 4b5161 Reusing old log /Users/langa/Proyectos_automaticos/visor_arriendos/mi_depto/data/camoufox_profile/Default/Session Storage/000008.log 
+2026/12/24-11:06:21.044 4d100d Reusing MANIFEST /Users/langa/Proyectos_automaticos/visor_arriendos/mi_depto/data/camoufox_profile/Default/Session Storage/MANIFEST-000001
+2026/12/24-11:06:21.045 4d100d Recovering log #8
+2026/12/24-11:06:21.045 4d100d Level-0 table #11: started
+2026/12/24-11:06:21.049 4d100d Level-0 table #11: 15928 bytes OK
+2026/12/24-11:06:21.050 4d100d Recovering log #11
+2026/12/24-11:06:21.050 4d100d Reusing old log /Users/langa/Proyectos_automaticos/visor_arriendos/mi_depto/data/camoufox_profile/Default/Session Storage/000011.log 
+2026/12/24-11:06:21.052 4d100d Delete type=2 #12
+2026/12/24-11:06:21.052 4d100d Delete type=0 #8
+2026/12/24-11:06:21.056 4d1011 Compacting 4@0 + 0@1 files
+2026/12/24-11:06:21.058 4d1011 Generated table #12@0: 3 keys, 241 bytes
+2026/12/24-11:06:21.058 4d1011 Compacted 4@0 + 0@1 files => 241 bytes
+2026/12/24-11:06:21.059 4d1011 compacted to: files[ 0 1 0 0 0 0 0 ]
+2026/12/24-11:06:21.060 4d1011 Delete type=2 #3
+2026/12/24-11:06:21.060 4d1011 Delete type=2 #6
+2026/12/24-11:06:21.060 4d1011 Delete type=2 #11
+2026/12/24-11:06:21.060 4d1011 Delete type=2 #9
