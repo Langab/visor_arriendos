@@ -180,6 +180,13 @@ def main():
         print("⚠ enrich_cp falló (sigo con GC estimados):")
         traceback.print_exc()
     listings = consolidate.consolidar(geo=not args.sin_geo, snapshot=False)
+    # gastos comunes que Portal Inmobiliario dice en la descripción (API oficial)
+    try:
+        import enrich_ml
+        enrich_ml.actualizar(listings)
+    except Exception:
+        print("⚠ enrich_ml falló (sigo con GC estimados):")
+        traceback.print_exc()
     # «a tu gusto»: compara las fotos de los avisos de la zona con las de los ejemplos
     try:
         import gusto

@@ -119,8 +119,18 @@ def _parse_moneda(precio_original: str):
     return "CLP", None
 
 
+def _cargar_gc_descripcion() -> dict:
+    """Gastos comunes leídos del texto del aviso (hoy solo mi_depto/enrich_ml.py)."""
+    try:
+        with open(os.path.join(config.DATA_DIR, "gc_descripcion.json"), encoding="utf-8") as f:
+            return json.load(f)
+    except (OSError, ValueError):
+        return {}
+
+
 def enriquecer(listings: list[dict]) -> list[dict]:
     detalle = _cargar_detalle()
+    gc_desc = _cargar_gc_descripcion()
     # Hook opcional por proyecto: permite redefinir match/relevancia con otros
     # criterios (Área Gris: sin amoblar, sin estacionamiento, sin bodega).
     hook = getattr(config, "AJUSTAR_LISTING", None)
@@ -143,6 +153,13 @@ def enriquecer(listings: list[dict]) -> list[dict]:
             l["gastos_comunes_clp"] = d["gastos_comunes_clp"]
         if d.get("corredor") is not None:
             l["corredor"] = d["corredor"]
+
+        # Sin gastos comunes en la ficha: los que diga la descripción del aviso
+        # (0 si dice que van incluidos en el arriendo).
+        if not l.get("gastos_comunes_clp"):
+            g = gc_desc.get(l.get("id", ""), {})
+            if g.get("gc") or g.get("incluidos"):
+                l["gastos_comunes_clp"] = g.get("gc") or 0
 
         # Gastos comunes: usa el real si existe, si no estima
         gc = l.get("gastos_comunes_clp")
