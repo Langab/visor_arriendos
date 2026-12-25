@@ -52573,5 +52573,17 @@
     "superficie_util_m2": 69,
     "superficie_total_m2": 75,
     "corredor": true
+  },
+  "187336d5f6500bb2": {
+    "gastos_comunes_clp": 0,
+    "admite_mascotas": false,
+    "amoblado": true,
+    "estacionamientos": 0,
+    "bodegas": 0,
+    "piso": 8,
+    "orientacion": "NO",
+    "superficie_util_m2": 60,
+    "superficie_total_m2": 62,
+    "corredor": true
   }
 }
