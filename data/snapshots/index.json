@@ -1368,7 +1368,7 @@
     "subieron_precio": 86
   },
   {
-    "fecha": "2026-12-24_1622",
+    "fecha": "2026-12-24_2122",
     "total": 4712,
     "match_perfecto": 74,
     "dentro_presupuesto": 3988,
@@ -1376,7 +1376,7 @@
     "en_barrio": 2248,
     "precio_mediano": 567020,
     "nuevos": 175,
-    "bajaron_precio": 19,
+    "bajaron_precio": 20,
     "subieron_precio": 78
   }
 ]

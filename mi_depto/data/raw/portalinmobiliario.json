@@ -6570,7 +6570,7 @@
   "lat": null,
   "lng": null,
   "id": "5acd78e4d20ed707",
-  "extraido_en": "2026-12-24T10:26:07"
+  "extraido_en": "2026-12-24T21:02:01"
  },
  {
   "fuente": "portalinmobiliario",
@@ -6612,7 +6612,7 @@
   "lat": null,
   "lng": null,
   "id": "087e0ef4cb90965d",
-  "extraido_en": "2026-12-24T10:26:07"
+  "extraido_en": "2026-12-24T21:02:03"
  },
  {
   "fuente": "portalinmobiliario",
@@ -16440,7 +16440,7 @@
   "lat": null,
   "lng": null,
   "id": "1e5f001900cec4f2",
-  "extraido_en": "2026-12-24T10:29:50"
+  "extraido_en": "2026-12-24T21:02:01"
  },
  {
   "fuente": "portalinmobiliario",
@@ -16461,7 +16461,7 @@
   "lat": null,
   "lng": null,
   "id": "add9bd38bd6ba109",
-  "extraido_en": "2026-12-24T10:29:50"
+  "extraido_en": "2026-12-24T21:02:01"
  },
  {
   "fuente": "portalinmobiliario",
@@ -16482,7 +16482,7 @@
   "lat": null,
   "lng": null,
   "id": "6c95c060a1f2dcde",
-  "extraido_en": "2026-12-24T10:29:50"
+  "extraido_en": "2026-12-24T21:02:01"
  },
  {
   "fuente": "portalinmobiliario",
@@ -16503,7 +16503,7 @@
   "lat": null,
   "lng": null,
   "id": "f65394d1e79928c4",
-  "extraido_en": "2026-12-24T10:29:50"
+  "extraido_en": "2026-12-24T21:02:01"
  },
  {
   "fuente": "portalinmobiliario",
@@ -16524,7 +16524,7 @@
   "lat": null,
   "lng": null,
   "id": "8c0634d941be5ec8",
-  "extraido_en": "2026-12-24T10:29:50"
+  "extraido_en": "2026-12-24T21:02:01"
  },
  {
   "fuente": "portalinmobiliario",
@@ -16545,7 +16545,7 @@
   "lat": null,
   "lng": null,
   "id": "e64fac0b7d4aca94",
-  "extraido_en": "2026-12-24T10:29:50"
+  "extraido_en": "2026-12-24T21:02:01"
  },
  {
   "fuente": "portalinmobiliario",
@@ -16566,7 +16566,7 @@
   "lat": null,
   "lng": null,
   "id": "16dda2e9bdf05b19",
-  "extraido_en": "2026-12-24T10:29:50"
+  "extraido_en": "2026-12-24T21:02:01"
  },
  {
   "fuente": "portalinmobiliario",
@@ -16587,7 +16587,7 @@
   "lat": null,
   "lng": null,
   "id": "9fa7d7fdcc105697",
-  "extraido_en": "2026-12-24T10:29:50"
+  "extraido_en": "2026-12-24T21:02:01"
  },
  {
   "fuente": "portalinmobiliario",
@@ -16608,7 +16608,7 @@
   "lat": null,
   "lng": null,
   "id": "415d721eee5d8f92",
-  "extraido_en": "2026-12-24T10:29:50"
+  "extraido_en": "2026-12-24T21:02:01"
  },
  {
   "fuente": "portalinmobiliario",
@@ -16629,7 +16629,7 @@
   "lat": null,
   "lng": null,
   "id": "7b70286546bccd87",
-  "extraido_en": "2026-12-24T10:29:50"
+  "extraido_en": "2026-12-24T21:02:01"
  },
  {
   "fuente": "portalinmobiliario",
@@ -16650,7 +16650,7 @@
   "lat": null,
   "lng": null,
   "id": "8355988bcc005cc1",
-  "extraido_en": "2026-12-24T10:29:50"
+  "extraido_en": "2026-12-24T21:02:01"
  },
  {
   "fuente": "portalinmobiliario",
@@ -16671,7 +16671,7 @@
   "lat": null,
   "lng": null,
   "id": "b35bc9330991c5f9",
-  "extraido_en": "2026-12-24T10:29:50"
+  "extraido_en": "2026-12-24T21:02:01"
  },
  {
   "fuente": "portalinmobiliario",
@@ -16692,7 +16692,7 @@
   "lat": null,
   "lng": null,
   "id": "94eb96a81148d0f3",
-  "extraido_en": "2026-12-24T10:29:50"
+  "extraido_en": "2026-12-24T21:02:01"
  },
  {
   "fuente": "portalinmobiliario",
@@ -16713,7 +16713,7 @@
   "lat": null,
   "lng": null,
   "id": "7ac3968937e72cdc",
-  "extraido_en": "2026-12-24T10:29:50"
+  "extraido_en": "2026-12-24T21:02:01"
  },
  {
   "fuente": "portalinmobiliario",
@@ -16722,7 +16722,7 @@
   "precio_clp": 310000,
   "precio_original": "$ 310.000",
   "gastos_comunes_clp": null,
-  "dormitorios": 1,
+  "dormitorios": null,
   "banos": 1,
   "superficie_m2": 20.0,
   "direccion": "Av. Ejército Libertador 50, Santiago, Ejército - Toesca, Santiago",
@@ -16734,7 +16734,7 @@
   "lat": null,
   "lng": null,
   "id": "309c7e94841d398c",
-  "extraido_en": "2026-12-24T10:29:50"
+  "extraido_en": "2026-12-24T21:02:01"
  },
  {
   "fuente": "portalinmobiliario",
@@ -16755,14 +16755,14 @@
   "lat": null,
   "lng": null,
   "id": "1d76ea58c5bd56c9",
-  "extraido_en": "2026-12-24T10:29:50"
+  "extraido_en": "2026-12-24T21:02:01"
  },
  {
   "fuente": "portalinmobiliario",
   "url": "https://portalinmobiliario.com/MLC-2534762048-carrera-capital-_JM",
   "titulo": "Carrera Capital",
-  "precio_clp": 323000,
-  "precio_original": "$ 323.000",
+  "precio_clp": 314000,
+  "precio_original": "$ 314.000",
   "gastos_comunes_clp": null,
   "dormitorios": 1,
   "banos": 1,
@@ -16776,7 +16776,7 @@
   "lat": null,
   "lng": null,
   "id": "4eeb93ece90c5717",
-  "extraido_en": "2026-12-24T10:29:50"
+  "extraido_en": "2026-12-24T21:02:01"
  },
  {
   "fuente": "portalinmobiliario",
@@ -16797,7 +16797,7 @@
   "lat": null,
   "lng": null,
   "id": "2abaacaa197a8c35",
-  "extraido_en": "2026-12-24T10:29:50"
+  "extraido_en": "2026-12-24T21:02:01"
  },
  {
   "fuente": "portalinmobiliario",
@@ -16818,7 +16818,7 @@
   "lat": null,
   "lng": null,
   "id": "06b0e25a3ccbb9c4",
-  "extraido_en": "2026-12-24T10:29:50"
+  "extraido_en": "2026-12-24T21:02:01"
  },
  {
   "fuente": "portalinmobiliario",
@@ -16839,7 +16839,7 @@
   "lat": null,
   "lng": null,
   "id": "3f9ee9839d646448",
-  "extraido_en": "2026-12-24T10:29:50"
+  "extraido_en": "2026-12-24T21:02:01"
  },
  {
   "fuente": "portalinmobiliario",
@@ -16860,7 +16860,7 @@
   "lat": null,
   "lng": null,
   "id": "07b45c1936d3a943",
-  "extraido_en": "2026-12-24T10:29:50"
+  "extraido_en": "2026-12-24T21:02:01"
  },
  {
   "fuente": "portalinmobiliario",
@@ -16881,7 +16881,7 @@
   "lat": null,
   "lng": null,
   "id": "5f1e59e00b84a6a0",
-  "extraido_en": "2026-12-24T10:29:50"
+  "extraido_en": "2026-12-24T21:02:01"
  },
  {
   "fuente": "portalinmobiliario",
@@ -16902,7 +16902,7 @@
   "lat": null,
   "lng": null,
   "id": "6377b84fa64f6272",
-  "extraido_en": "2026-12-24T10:29:50"
+  "extraido_en": "2026-12-24T21:02:01"
  },
  {
   "fuente": "portalinmobiliario",
@@ -16923,7 +16923,7 @@
   "lat": null,
   "lng": null,
   "id": "c27e46d2bdec4050",
-  "extraido_en": "2026-12-24T10:29:50"
+  "extraido_en": "2026-12-24T21:02:01"
  },
  {
   "fuente": "portalinmobiliario",
@@ -16944,7 +16944,7 @@
   "lat": null,
   "lng": null,
   "id": "9b6a5824b701117e",
-  "extraido_en": "2026-12-24T10:29:50"
+  "extraido_en": "2026-12-24T21:02:01"
  },
  {
   "fuente": "portalinmobiliario",
@@ -16965,7 +16965,7 @@
   "lat": null,
   "lng": null,
   "id": "cdff17880a15f062",
-  "extraido_en": "2026-12-24T10:29:50"
+  "extraido_en": "2026-12-24T21:02:01"
  },
  {
   "fuente": "portalinmobiliario",
@@ -16986,7 +16986,7 @@
   "lat": null,
   "lng": null,
   "id": "efebf62077f20d91",
-  "extraido_en": "2026-12-24T10:29:50"
+  "extraido_en": "2026-12-24T21:02:01"
  },
  {
   "fuente": "portalinmobiliario",
@@ -17007,13 +17007,13 @@
   "lat": null,
   "lng": null,
   "id": "b85312281c4d8e65",
-  "extraido_en": "2026-12-24T10:29:50"
+  "extraido_en": "2026-12-24T21:02:01"
  },
  {
   "fuente": "portalinmobiliario",
   "url": "https://portalinmobiliario.com/MLC-2231324083-edificio-centro-oriente-_JM",
   "titulo": "Edificio Centro Oriente",
-  "precio_clp": 276500,
+  "precio_clp": 291354,
   "precio_original": "UF 7",
   "gastos_comunes_clp": null,
   "dormitorios": 1,
@@ -17028,7 +17028,7 @@
   "lat": null,
   "lng": null,
   "id": "7b60cb82f01e33d0",
-  "extraido_en": "2026-12-24T10:29:50"
+  "extraido_en": "2026-12-24T21:02:03"
  },
  {
   "fuente": "portalinmobiliario",
@@ -17049,7 +17049,7 @@
   "lat": null,
   "lng": null,
   "id": "f34be771451242e8",
-  "extraido_en": "2026-12-24T10:29:50"
+  "extraido_en": "2026-12-24T21:02:03"
  },
  {
   "fuente": "portalinmobiliario",
@@ -17091,7 +17091,7 @@
   "lat": null,
   "lng": null,
   "id": "a43256c9b3dd5c7d",
-  "extraido_en": "2026-12-24T10:29:50"
+  "extraido_en": "2026-12-24T21:02:03"
  },
  {
   "fuente": "portalinmobiliario",
@@ -17112,7 +17112,7 @@
   "lat": null,
   "lng": null,
   "id": "f392a56e0ed5ddb8",
-  "extraido_en": "2026-12-24T10:29:50"
+  "extraido_en": "2026-12-24T21:02:03"
  },
  {
   "fuente": "portalinmobiliario",
@@ -17133,7 +17133,7 @@
   "lat": null,
   "lng": null,
   "id": "7b2bffe24e56dd8e",
-  "extraido_en": "2026-12-24T10:29:50"
+  "extraido_en": "2026-12-24T21:02:03"
  },
  {
   "fuente": "portalinmobiliario",
@@ -17154,7 +17154,7 @@
   "lat": null,
   "lng": null,
   "id": "4e28fbd5f5a91b3b",
-  "extraido_en": "2026-12-24T10:29:50"
+  "extraido_en": "2026-12-24T21:02:03"
  },
  {
   "fuente": "portalinmobiliario",
@@ -17171,11 +17171,11 @@
   "barrio": "",
   "corredor": null,
   "plazo_entrega": "",
-  "imagen": "https://http2.mlstatic.com/D_NQ_NP_2X_819484-MLC121479288213_112026-E-edificio-av-alameda-libertador-bernardo-ohiggins-vista-su.webp",
+  "imagen": "https://http2.mlstatic.com/D_NQ_NP_2X_610109-MLC124488909049_122026-E-edificio-av-alameda-libertador-bernardo-ohiggins-vista-su.webp",
   "lat": null,
   "lng": null,
   "id": "10ceb1bdef70bbb0",
-  "extraido_en": "2026-12-24T10:29:50"
+  "extraido_en": "2026-12-24T21:02:03"
  },
  {
   "fuente": "portalinmobiliario",
@@ -17196,7 +17196,7 @@
   "lat": null,
   "lng": null,
   "id": "2904c0e3fe1761a5",
-  "extraido_en": "2026-12-24T10:29:50"
+  "extraido_en": "2026-12-24T21:02:03"
  },
  {
   "fuente": "portalinmobiliario",
@@ -17217,7 +17217,7 @@
   "lat": null,
   "lng": null,
   "id": "5a755ac6f5c1c974",
-  "extraido_en": "2026-12-24T10:29:50"
+  "extraido_en": "2026-12-24T21:02:03"
  },
  {
   "fuente": "portalinmobiliario",
@@ -17238,7 +17238,7 @@
   "lat": null,
   "lng": null,
   "id": "ef5d206374380946",
-  "extraido_en": "2026-12-24T10:29:50"
+  "extraido_en": "2026-12-24T21:02:03"
  },
  {
   "fuente": "portalinmobiliario",
@@ -17259,7 +17259,7 @@
   "lat": null,
   "lng": null,
   "id": "01154440633a3b92",
-  "extraido_en": "2026-12-24T10:29:50"
+  "extraido_en": "2026-12-24T21:02:03"
  },
  {
   "fuente": "portalinmobiliario",
@@ -17301,7 +17301,7 @@
   "lat": null,
   "lng": null,
   "id": "7957076b79f5bff2",
-  "extraido_en": "2026-12-24T10:29:50"
+  "extraido_en": "2026-12-24T21:02:03"
  },
  {
   "fuente": "portalinmobiliario",
@@ -17322,7 +17322,7 @@
   "lat": null,
   "lng": null,
   "id": "d2796e0a3ab2ce49",
-  "extraido_en": "2026-12-24T10:29:50"
+  "extraido_en": "2026-12-24T21:02:03"
  },
  {
   "fuente": "portalinmobiliario",
@@ -17343,7 +17343,7 @@
   "lat": null,
   "lng": null,
   "id": "f35c8bae006d666c",
-  "extraido_en": "2026-12-24T10:29:50"
+  "extraido_en": "2026-12-24T21:02:03"
  },
  {
   "fuente": "portalinmobiliario",
@@ -17427,7 +17427,7 @@
   "lat": null,
   "lng": null,
   "id": "295b3f9d1e890e64",
-  "extraido_en": "2026-12-24T10:30:07"
+  "extraido_en": "2026-12-24T21:02:03"
  },
  {
   "fuente": "portalinmobiliario",
@@ -17553,7 +17553,7 @@
   "lat": null,
   "lng": null,
   "id": "3eb7b1a17af092bb",
-  "extraido_en": "2026-12-24T10:30:07"
+  "extraido_en": "2026-12-24T21:02:03"
  },
  {
   "fuente": "portalinmobiliario",
@@ -17637,7 +17637,7 @@
   "lat": null,
   "lng": null,
   "id": "a392aa4eae4fcaa7",
-  "extraido_en": "2026-12-24T10:30:07"
+  "extraido_en": "2026-12-24T21:02:03"
  },
  {
   "fuente": "portalinmobiliario",
@@ -20053,5 +20053,26 @@
   "lng": null,
   "id": "5b757254b1f1192d",
   "extraido_en": "2026-12-24T10:30:38"
+ },
+ {
+  "fuente": "portalinmobiliario",
+  "url": "https://portalinmobiliario.com/MLC-2403622535-edificio-av-alameda-libertador-bernardo-ohiggins-vista-no-_JM",
+  "titulo": "Edificio Av. Alameda Libertador Bernardo O'higgins Vista No",
+  "precio_clp": 285000,
+  "precio_original": "$ 285.000",
+  "gastos_comunes_clp": null,
+  "dormitorios": null,
+  "banos": 1,
+  "superficie_m2": 24.0,
+  "direccion": "Av. Alameda Libertador Bernardo O'Higgins 2488, Barrio República, Santiago",
+  "comuna": "Santiago",
+  "barrio": "",
+  "corredor": null,
+  "plazo_entrega": "",
+  "imagen": "https://http2.mlstatic.com/D_NQ_NP_2X_929065-MLC120425426150_112026-E-edificio-av-alameda-libertador-bernardo-ohiggins-vista-no.webp",
+  "lat": null,
+  "lng": null,
+  "id": "97a9b36dbcdcb5ab",
+  "extraido_en": "2026-12-24T21:02:03"
  }
 ]
