@@ -33,7 +33,7 @@
  },
  "423f7bb9da9073fe": {
   "estado": "activa",
-  "fecha": "2026-12-25"
+  "fecha": "2026-12-26"
  },
  "26202906160e3231": {
   "estado": "activa",
@@ -317,7 +317,7 @@
  },
  "a2f30de05e461f11": {
   "estado": "activa",
-  "fecha": "2026-12-21"
+  "fecha": "2026-12-26"
  },
  "e32e2d61c86ca285": {
   "estado": "activa",
@@ -342,5 +342,9 @@
  "ed38119662e87500": {
   "estado": "finalizada",
   "fecha": "2026-12-24"
+ },
+ "024110d329c6565a": {
+  "estado": "finalizada",
+  "fecha": "2026-12-26"
  }
 }

@@ -91013,5 +91013,91 @@
     "superficie_util_m2": 48,
     "superficie_total_m2": 48,
     "corredor": true
+  },
+  "a12ada7cfa919edc": {
+    "gastos_comunes_clp": 90000,
+    "antiguedad_anios": 50,
+    "admite_mascotas": true,
+    "amoblado": false,
+    "estacionamientos": 0,
+    "bodegas": 0,
+    "piso": 18,
+    "orientacion": "P",
+    "superficie_util_m2": 60,
+    "superficie_total_m2": 60,
+    "corredor": true
+  },
+  "41fdca6cbedf8d98": {
+    "gastos_comunes_clp": 150000,
+    "antiguedad_anios": 20,
+    "admite_mascotas": false,
+    "amoblado": true,
+    "estacionamientos": 0,
+    "bodegas": 0,
+    "piso": 11,
+    "orientacion": "NP",
+    "superficie_util_m2": 72,
+    "superficie_total_m2": 72,
+    "corredor": true
+  },
+  "305d377475a6c430": {
+    "gastos_comunes_clp": 130000,
+    "admite_mascotas": false,
+    "amoblado": true,
+    "estacionamientos": 0,
+    "bodegas": 0,
+    "piso": 18,
+    "orientacion": "N",
+    "superficie_util_m2": 72,
+    "superficie_total_m2": 75,
+    "corredor": true
+  },
+  "f1019c668fbf31ae": {
+    "gastos_comunes_clp": 110000,
+    "admite_mascotas": false,
+    "amoblado": true,
+    "estacionamientos": 0,
+    "bodegas": 0,
+    "piso": 11,
+    "orientacion": "N",
+    "superficie_util_m2": 70,
+    "superficie_total_m2": 70,
+    "corredor": true
+  },
+  "ed88b2506fe863db": {
+    "gastos_comunes_clp": 80000,
+    "antiguedad_anios": 86,
+    "admite_mascotas": true,
+    "amoblado": false,
+    "estacionamientos": 0,
+    "bodegas": 0,
+    "piso": 3,
+    "orientacion": "P",
+    "superficie_util_m2": 72,
+    "superficie_total_m2": 72,
+    "corredor": true
+  },
+  "4d725218d1bea51a": {
+    "gastos_comunes_clp": 68000,
+    "antiguedad_anios": 30,
+    "admite_mascotas": true,
+    "amoblado": false,
+    "estacionamientos": 0,
+    "bodegas": 0,
+    "piso": 3,
+    "orientacion": "N",
+    "superficie_util_m2": 115,
+    "superficie_total_m2": 115,
+    "corredor": true
+  },
+  "4957ca6ccefdfd37": {
+    "gastos_comunes_clp": 0,
+    "admite_mascotas": true,
+    "amoblado": false,
+    "estacionamientos": 0,
+    "bodegas": 0,
+    "superficie_util_m2": 115,
+    "superficie_total_m2": 115,
+    "corredor": true
   }
 }

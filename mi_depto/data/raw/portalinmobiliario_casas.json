@@ -3,7 +3,7 @@
     "fuente": "portalinmobiliario",
     "url": "https://portalinmobiliario.com/MLC-4756831812-arriendo-casa-2hab-1ba-providencia-_JM",
     "titulo": "Arriendo Casa 2hab 1ba Providencia",
-    "precio_clp": 666080,
+    "precio_clp": 632000,
     "precio_original": "UF 16",
     "gastos_comunes_clp": null,
     "dormitorios": 2,
@@ -18,7 +18,7 @@
     "lat": null,
     "lng": null,
     "id": "b506f5e431e0b4e7",
-    "extraido_en": "2026-12-25T12:33:00"
+    "extraido_en": "2026-12-26T10:42:16"
   },
   {
     "fuente": "portalinmobiliario",
@@ -39,7 +39,7 @@
     "lat": null,
     "lng": null,
     "id": "fb16d963557524b4",
-    "extraido_en": "2026-12-25T12:33:22"
+    "extraido_en": "2026-12-26T10:42:41"
   },
   {
     "fuente": "portalinmobiliario",
@@ -60,7 +60,7 @@
     "lat": null,
     "lng": null,
     "id": "9c12d48d559a8fef",
-    "extraido_en": "2026-12-25T12:33:39"
+    "extraido_en": "2026-12-26T10:43:02"
   },
   {
     "fuente": "portalinmobiliario",
@@ -81,28 +81,7 @@
     "lat": null,
     "lng": null,
     "id": "3b1675339fa0bc0e",
-    "extraido_en": "2026-12-25T12:33:39"
-  },
-  {
-    "fuente": "portalinmobiliario",
-    "url": "https://portalinmobiliario.com/MLC-4839096236-en-arriendo-casa-uso-comercial-6d2b-espineira-2826-santaigo-_JM",
-    "titulo": "En Arriendo Casa Uso Comercial 6d2b Espiñeira 2826, Santaigo",
-    "precio_clp": 870000,
-    "precio_original": "$ 870.000",
-    "gastos_comunes_clp": null,
-    "dormitorios": 7,
-    "banos": 2,
-    "superficie_m2": 200.0,
-    "direccion": "Espiñeira, 2826, Club Hípico, Santiago",
-    "comuna": "Santiago",
-    "barrio": "",
-    "corredor": null,
-    "plazo_entrega": "",
-    "imagen": "https://http2.mlstatic.com/D_NQ_NP_2X_733706-MLC124483290533_122026-E-en-arriendo-casa-uso-comercial-6d2b-espineira-2826-santaigo.webp",
-    "lat": null,
-    "lng": null,
-    "id": "322c4e89c3b2ad34",
-    "extraido_en": "2026-12-25T12:33:39"
+    "extraido_en": "2026-12-26T10:43:02"
   },
   {
     "fuente": "portalinmobiliario",
@@ -123,7 +102,28 @@
     "lat": null,
     "lng": null,
     "id": "8acbf2007db81b2e",
-    "extraido_en": "2026-12-25T12:33:39"
+    "extraido_en": "2026-12-26T10:43:02"
+  },
+  {
+    "fuente": "portalinmobiliario",
+    "url": "https://portalinmobiliario.com/MLC-4839096236-en-arriendo-casa-uso-comercial-6d2b-espineira-2826-santaigo-_JM",
+    "titulo": "En Arriendo Casa Uso Comercial 6d2b Espiñeira 2826, Santaigo",
+    "precio_clp": 870000,
+    "precio_original": "$ 870.000",
+    "gastos_comunes_clp": null,
+    "dormitorios": 7,
+    "banos": 2,
+    "superficie_m2": 200.0,
+    "direccion": "Espiñeira, 2826, Club Hípico, Santiago",
+    "comuna": "Santiago",
+    "barrio": "",
+    "corredor": null,
+    "plazo_entrega": "",
+    "imagen": "https://http2.mlstatic.com/D_NQ_NP_2X_733706-MLC124483290533_122026-E-en-arriendo-casa-uso-comercial-6d2b-espineira-2826-santaigo.webp",
+    "lat": null,
+    "lng": null,
+    "id": "322c4e89c3b2ad34",
+    "extraido_en": "2026-12-26T10:43:02"
   },
   {
     "fuente": "portalinmobiliario",
@@ -144,28 +144,7 @@
     "lat": null,
     "lng": null,
     "id": "f08533e94dbe53f0",
-    "extraido_en": "2026-12-25T12:33:39"
-  },
-  {
-    "fuente": "portalinmobiliario",
-    "url": "https://portalinmobiliario.com/MLC-2506251457-casa-2d-2b-santiago-173832-_JM",
-    "titulo": "Casa 2d + 2b Santiago (173832)",
-    "precio_clp": 650000,
-    "precio_original": "$ 650.000",
-    "gastos_comunes_clp": null,
-    "dormitorios": 2,
-    "banos": 2,
-    "superficie_m2": 81.0,
-    "direccion": "CASA 2D + 2B SANTIAGO, Bogotá - Sierra Bella, Santiago",
-    "comuna": "Santiago",
-    "barrio": "",
-    "corredor": null,
-    "plazo_entrega": "",
-    "imagen": "https://http2.mlstatic.com/D_NQ_NP_2X_869821-MLC124317023275_122026-E-casa-2d-2b-santiago-173832.webp",
-    "lat": null,
-    "lng": null,
-    "id": "bd1540b6ed288525",
-    "extraido_en": "2026-12-25T12:33:39"
+    "extraido_en": "2026-12-26T10:43:02"
   },
   {
     "fuente": "portalinmobiliario",
@@ -186,7 +165,28 @@
     "lat": null,
     "lng": null,
     "id": "0c78acbc0a457b84",
-    "extraido_en": "2026-12-25T12:33:39"
+    "extraido_en": "2026-12-26T10:43:02"
+  },
+  {
+    "fuente": "portalinmobiliario",
+    "url": "https://portalinmobiliario.com/MLC-2506251457-casa-2d-2b-santiago-173832-_JM",
+    "titulo": "Casa 2d + 2b Santiago (173832)",
+    "precio_clp": 650000,
+    "precio_original": "$ 650.000",
+    "gastos_comunes_clp": null,
+    "dormitorios": 2,
+    "banos": 2,
+    "superficie_m2": 81.0,
+    "direccion": "CASA 2D + 2B SANTIAGO, Bogotá - Sierra Bella, Santiago",
+    "comuna": "Santiago",
+    "barrio": "",
+    "corredor": null,
+    "plazo_entrega": "",
+    "imagen": "https://http2.mlstatic.com/D_NQ_NP_2X_869821-MLC124317023275_122026-E-casa-2d-2b-santiago-173832.webp",
+    "lat": null,
+    "lng": null,
+    "id": "bd1540b6ed288525",
+    "extraido_en": "2026-12-26T10:43:02"
   },
   {
     "fuente": "portalinmobiliario",
@@ -207,28 +207,7 @@
     "lat": null,
     "lng": null,
     "id": "25d8ae212f3c72a4",
-    "extraido_en": "2026-12-25T12:33:39"
-  },
-  {
-    "fuente": "portalinmobiliario",
-    "url": "https://portalinmobiliario.com/MLC-2512982003-casa-5-dormitorios-en-santiago-concha-sector-centrico-_JM",
-    "titulo": "Casa 5 Dormitorios En Santiago Concha, Sector Céntrico",
-    "precio_clp": 890000,
-    "precio_original": "$ 890.000",
-    "gastos_comunes_clp": null,
-    "dormitorios": 5,
-    "banos": 2,
-    "superficie_m2": 165.0,
-    "direccion": "Santiago Concha, 1200, Bogotá - Sierra Bella, Santiago",
-    "comuna": "Santiago",
-    "barrio": "",
-    "corredor": null,
-    "plazo_entrega": "",
-    "imagen": "https://http2.mlstatic.com/D_NQ_NP_2X_653773-MLC123968660569_122026-E-casa-5-dormitorios-en-santiago-concha-sector-centrico.webp",
-    "lat": null,
-    "lng": null,
-    "id": "344d0ab73303e3d7",
-    "extraido_en": "2026-12-25T12:33:39"
+    "extraido_en": "2026-12-26T10:43:02"
   },
   {
     "fuente": "portalinmobiliario",
@@ -249,7 +228,28 @@
     "lat": null,
     "lng": null,
     "id": "6e0cf83dcff02659",
-    "extraido_en": "2026-12-25T12:33:39"
+    "extraido_en": "2026-12-26T10:43:02"
+  },
+  {
+    "fuente": "portalinmobiliario",
+    "url": "https://portalinmobiliario.com/MLC-2512982003-casa-5-dormitorios-en-santiago-concha-sector-centrico-_JM",
+    "titulo": "Casa 5 Dormitorios En Santiago Concha, Sector Céntrico",
+    "precio_clp": 890000,
+    "precio_original": "$ 890.000",
+    "gastos_comunes_clp": null,
+    "dormitorios": 5,
+    "banos": 2,
+    "superficie_m2": 165.0,
+    "direccion": "Santiago Concha, 1200, Bogotá - Sierra Bella, Santiago",
+    "comuna": "Santiago",
+    "barrio": "",
+    "corredor": null,
+    "plazo_entrega": "",
+    "imagen": "https://http2.mlstatic.com/D_NQ_NP_2X_653773-MLC123968660569_122026-E-casa-5-dormitorios-en-santiago-concha-sector-centrico.webp",
+    "lat": null,
+    "lng": null,
+    "id": "344d0ab73303e3d7",
+    "extraido_en": "2026-12-26T10:43:02"
   },
   {
     "fuente": "portalinmobiliario",
@@ -270,7 +270,7 @@
     "lat": null,
     "lng": null,
     "id": "009ad2afbae3ad8e",
-    "extraido_en": "2026-12-25T12:33:39"
+    "extraido_en": "2026-12-26T10:43:02"
   },
   {
     "fuente": "portalinmobiliario",
@@ -291,7 +291,7 @@
     "lat": null,
     "lng": null,
     "id": "ff43fecf4cfd43ab",
-    "extraido_en": "2026-12-25T12:33:39"
+    "extraido_en": "2026-12-26T10:43:02"
   },
   {
     "fuente": "portalinmobiliario",
@@ -312,7 +312,7 @@
     "lat": null,
     "lng": null,
     "id": "f7a49635f6cf970a",
-    "extraido_en": "2026-12-25T12:33:39"
+    "extraido_en": "2026-12-26T10:43:02"
   },
   {
     "fuente": "portalinmobiliario",
@@ -333,7 +333,7 @@
     "lat": null,
     "lng": null,
     "id": "c4307e0933393eb7",
-    "extraido_en": "2026-12-25T12:33:39"
+    "extraido_en": "2026-12-26T10:43:02"
   },
   {
     "fuente": "portalinmobiliario",
@@ -354,7 +354,7 @@
     "lat": null,
     "lng": null,
     "id": "d53b570631fb1360",
-    "extraido_en": "2026-12-25T12:33:39"
+    "extraido_en": "2026-12-26T10:43:02"
   },
   {
     "fuente": "portalinmobiliario",
@@ -375,7 +375,7 @@
     "lat": null,
     "lng": null,
     "id": "e02f0e7028cbe25a",
-    "extraido_en": "2026-12-25T12:33:39"
+    "extraido_en": "2026-12-26T10:43:02"
   },
   {
     "fuente": "portalinmobiliario",
@@ -396,7 +396,7 @@
     "lat": null,
     "lng": null,
     "id": "b4bed138388562b8",
-    "extraido_en": "2026-12-25T12:33:39"
+    "extraido_en": "2026-12-26T10:43:02"
   },
   {
     "fuente": "portalinmobiliario",
@@ -417,91 +417,7 @@
     "lat": null,
     "lng": null,
     "id": "635ebe5c7bd9b9dc",
-    "extraido_en": "2026-12-25T12:33:39"
-  },
-  {
-    "fuente": "portalinmobiliario",
-    "url": "https://portalinmobiliario.com/MLC-4835856348-casa-rogelio-ugarte-id-186225-_JM",
-    "titulo": "Casa Rogelio Ugarte Id: 186225",
-    "precio_clp": 700000,
-    "precio_original": "$ 700.000",
-    "gastos_comunes_clp": null,
-    "dormitorios": 3,
-    "banos": 1,
-    "superficie_m2": 100.0,
-    "direccion": "Rogelio Ugarte, Bogotá - Sierra Bella, Santiago",
-    "comuna": "Santiago",
-    "barrio": "",
-    "corredor": null,
-    "plazo_entrega": "",
-    "imagen": "https://http2.mlstatic.com/D_NQ_NP_2X_633265-MLC124426889947_122026-E-casa-rogelio-ugarte-id-186225.webp",
-    "lat": null,
-    "lng": null,
-    "id": "10c175f8ba0d5170",
-    "extraido_en": "2026-12-25T12:33:39"
-  },
-  {
-    "fuente": "portalinmobiliario",
-    "url": "https://portalinmobiliario.com/MLC-2351296633-arriendo-solo-para-uso-comercial-_JM",
-    "titulo": "Arriendo Solo Para Uso Comercial",
-    "precio_clp": 880000,
-    "precio_original": "$ 880.000",
-    "gastos_comunes_clp": null,
-    "dormitorios": 5,
-    "banos": 3,
-    "superficie_m2": 150.0,
-    "direccion": "Lira 1200 - 1500, Santiago, Bogotá - Sierra Bella, Santiago",
-    "comuna": "Santiago",
-    "barrio": "",
-    "corredor": null,
-    "plazo_entrega": "",
-    "imagen": "https://http2.mlstatic.com/D_NQ_NP_2X_876766-MLC119775426705_102026-E-arriendo-solo-para-uso-comercial.webp",
-    "lat": null,
-    "lng": null,
-    "id": "da4f9179719987fc",
-    "extraido_en": "2026-12-25T12:33:39"
-  },
-  {
-    "fuente": "portalinmobiliario",
-    "url": "https://portalinmobiliario.com/MLC-2308605883-depto-semi-amoblado-2d-2b-1e-full-electric-buena-ubicacion-_JM",
-    "titulo": "Depto. Semi Amoblado 2d 2b 1e Full Electric Buena Ubicación",
-    "precio_clp": 500000,
-    "precio_original": "$ 500.000",
-    "gastos_comunes_clp": null,
-    "dormitorios": 2,
-    "banos": 2,
-    "superficie_m2": 70.0,
-    "direccion": "Av. Sta. Rosa 634, Santiago, Barrio Diez De Julio, Santiago",
-    "comuna": "Santiago",
-    "barrio": "",
-    "corredor": null,
-    "plazo_entrega": "",
-    "imagen": "https://http2.mlstatic.com/D_NQ_NP_2X_965294-MLC114932860702_082026-E-depto-semi-amoblado-2d-2b-1e-full-electric-buena-ubicacion.webp",
-    "lat": null,
-    "lng": null,
-    "id": "3f439cff14284efe",
-    "extraido_en": "2026-12-25T12:33:39"
-  },
-  {
-    "fuente": "portalinmobiliario",
-    "url": "https://portalinmobiliario.com/MLC-4730330308-casa-en-arriendo-vivienda-o-comercio-stgo-centro-_JM",
-    "titulo": "Casa En Arriendo: Vivienda O Comercio, Stgo Centro",
-    "precio_clp": 800000,
-    "precio_original": "$ 800.000",
-    "gastos_comunes_clp": null,
-    "dormitorios": 2,
-    "banos": 1,
-    "superficie_m2": 89.0,
-    "direccion": "Club Hípico, 300 - 600, Barrio República, Santiago",
-    "comuna": "Santiago",
-    "barrio": "",
-    "corredor": null,
-    "plazo_entrega": "",
-    "imagen": "https://http2.mlstatic.com/D_NQ_NP_2X_787154-MLC122591652463_112026-E-casa-en-arriendo-vivienda-o-comercio-stgo-centro.webp",
-    "lat": null,
-    "lng": null,
-    "id": "c372dc063c54b2f1",
-    "extraido_en": "2026-12-25T12:33:39"
+    "extraido_en": "2026-12-26T10:43:02"
   },
   {
     "fuente": "portalinmobiliario",
@@ -522,7 +438,91 @@
     "lat": null,
     "lng": null,
     "id": "6a9c4698fe195261",
-    "extraido_en": "2026-12-25T12:33:39"
+    "extraido_en": "2026-12-26T10:43:02"
+  },
+  {
+    "fuente": "portalinmobiliario",
+    "url": "https://portalinmobiliario.com/MLC-4835856348-casa-rogelio-ugarte-id-186225-_JM",
+    "titulo": "Casa Rogelio Ugarte Id: 186225",
+    "precio_clp": 700000,
+    "precio_original": "$ 700.000",
+    "gastos_comunes_clp": null,
+    "dormitorios": 3,
+    "banos": 1,
+    "superficie_m2": 100.0,
+    "direccion": "Rogelio Ugarte, Bogotá - Sierra Bella, Santiago",
+    "comuna": "Santiago",
+    "barrio": "",
+    "corredor": null,
+    "plazo_entrega": "",
+    "imagen": "https://http2.mlstatic.com/D_NQ_NP_2X_633265-MLC124426889947_122026-E-casa-rogelio-ugarte-id-186225.webp",
+    "lat": null,
+    "lng": null,
+    "id": "10c175f8ba0d5170",
+    "extraido_en": "2026-12-26T10:43:02"
+  },
+  {
+    "fuente": "portalinmobiliario",
+    "url": "https://portalinmobiliario.com/MLC-2351296633-arriendo-solo-para-uso-comercial-_JM",
+    "titulo": "Arriendo Solo Para Uso Comercial",
+    "precio_clp": 880000,
+    "precio_original": "$ 880.000",
+    "gastos_comunes_clp": null,
+    "dormitorios": 5,
+    "banos": 3,
+    "superficie_m2": 150.0,
+    "direccion": "Lira 1200 - 1500, Santiago, Bogotá - Sierra Bella, Santiago",
+    "comuna": "Santiago",
+    "barrio": "",
+    "corredor": null,
+    "plazo_entrega": "",
+    "imagen": "https://http2.mlstatic.com/D_NQ_NP_2X_876766-MLC119775426705_102026-E-arriendo-solo-para-uso-comercial.webp",
+    "lat": null,
+    "lng": null,
+    "id": "da4f9179719987fc",
+    "extraido_en": "2026-12-26T10:43:02"
+  },
+  {
+    "fuente": "portalinmobiliario",
+    "url": "https://portalinmobiliario.com/MLC-2308605883-depto-semi-amoblado-2d-2b-1e-full-electric-buena-ubicacion-_JM",
+    "titulo": "Depto. Semi Amoblado 2d 2b 1e Full Electric Buena Ubicación",
+    "precio_clp": 500000,
+    "precio_original": "$ 500.000",
+    "gastos_comunes_clp": null,
+    "dormitorios": 2,
+    "banos": 2,
+    "superficie_m2": 70.0,
+    "direccion": "Av. Sta. Rosa 634, Santiago, Barrio Diez De Julio, Santiago",
+    "comuna": "Santiago",
+    "barrio": "",
+    "corredor": null,
+    "plazo_entrega": "",
+    "imagen": "https://http2.mlstatic.com/D_NQ_NP_2X_965294-MLC114932860702_082026-E-depto-semi-amoblado-2d-2b-1e-full-electric-buena-ubicacion.webp",
+    "lat": null,
+    "lng": null,
+    "id": "3f439cff14284efe",
+    "extraido_en": "2026-12-26T10:43:02"
+  },
+  {
+    "fuente": "portalinmobiliario",
+    "url": "https://portalinmobiliario.com/MLC-4730330308-casa-en-arriendo-vivienda-o-comercio-stgo-centro-_JM",
+    "titulo": "Casa En Arriendo: Vivienda O Comercio, Stgo Centro",
+    "precio_clp": 800000,
+    "precio_original": "$ 800.000",
+    "gastos_comunes_clp": null,
+    "dormitorios": 2,
+    "banos": 1,
+    "superficie_m2": 89.0,
+    "direccion": "Club Hípico, 300 - 600, Barrio República, Santiago",
+    "comuna": "Santiago",
+    "barrio": "",
+    "corredor": null,
+    "plazo_entrega": "",
+    "imagen": "https://http2.mlstatic.com/D_NQ_NP_2X_787154-MLC122591652463_112026-E-casa-en-arriendo-vivienda-o-comercio-stgo-centro.webp",
+    "lat": null,
+    "lng": null,
+    "id": "c372dc063c54b2f1",
+    "extraido_en": "2026-12-26T10:43:02"
   },
   {
     "fuente": "portalinmobiliario",
@@ -543,13 +543,13 @@
     "lat": null,
     "lng": null,
     "id": "a5fa6e825bb4e950",
-    "extraido_en": "2026-12-25T12:33:39"
+    "extraido_en": "2026-12-26T10:43:02"
   },
   {
     "fuente": "portalinmobiliario",
     "url": "https://portalinmobiliario.com/MLC-2462276767-espectacular-casa-de-2-pisos-en-cite-barrio-franklin-_JM",
     "titulo": "Espectacular Casa De 2 Pisos En Cité Barrio Franklin",
-    "precio_clp": 374670,
+    "precio_clp": 355500,
     "precio_original": "UF 9",
     "gastos_comunes_clp": null,
     "dormitorios": 2,
@@ -564,7 +564,7 @@
     "lat": null,
     "lng": null,
     "id": "975014e88b19487c",
-    "extraido_en": "2026-12-25T12:33:39"
+    "extraido_en": "2026-12-26T10:43:02"
   },
   {
     "fuente": "portalinmobiliario",
@@ -585,13 +585,13 @@
     "lat": null,
     "lng": null,
     "id": "8d409ac0af40de14",
-    "extraido_en": "2026-12-25T12:33:39"
+    "extraido_en": "2026-12-26T10:43:02"
   },
   {
     "fuente": "portalinmobiliario",
     "url": "https://portalinmobiliario.com/MLC-4737282134-espectacular-casa-remodelada-club-hipico-blanco-encalada-_JM",
     "titulo": "Espectacular Casa Remodelada Club Hípico / Blanco Encalada",
-    "precio_clp": 374670,
+    "precio_clp": 355500,
     "precio_original": "UF 9",
     "gastos_comunes_clp": null,
     "dormitorios": 2,
@@ -606,7 +606,7 @@
     "lat": null,
     "lng": null,
     "id": "74d5c5e1e281596f",
-    "extraido_en": "2026-12-25T12:33:39"
+    "extraido_en": "2026-12-26T10:43:02"
   },
   {
     "fuente": "portalinmobiliario",
@@ -627,6 +627,6 @@
     "lat": null,
     "lng": null,
     "id": "117cf339aadc914e",
-    "extraido_en": "2026-12-25T12:33:39"
+    "extraido_en": "2026-12-26T10:43:02"
   }
 ]
