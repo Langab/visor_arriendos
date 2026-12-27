@@ -926,5 +926,21 @@
  "09298f9205ddc61a": {
   "gc": 135000,
   "incluidos": false
+ },
+ "a0aee1aa5b02e53c": {
+  "gc": 50000,
+  "incluidos": false
+ },
+ "20b57571837238d6": {
+  "gc": 100000,
+  "incluidos": false
+ },
+ "7c6fc049071cb134": {
+  "gc": 190000,
+  "incluidos": false
+ },
+ "ee87441b476fd31c": {
+  "gc": null,
+  "incluidos": false
  }
 }

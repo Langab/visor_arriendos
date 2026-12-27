@@ -29,7 +29,7 @@
  },
  "ae2e099015db3fe9": {
   "estado": "activa",
-  "fecha": "2026-12-17"
+  "fecha": "2026-12-27"
  },
  "0ab19d9a63c563af": {
   "estado": "activa",
@@ -41,15 +41,15 @@
  },
  "8d2695a0330d6457": {
   "estado": "activa",
-  "fecha": "2026-12-18"
+  "fecha": "2026-12-27"
  },
  "a107552cdae1b819": {
   "estado": "finalizada",
   "fecha": "2026-12-19"
  },
  "024110d329c6565a": {
-  "estado": "activa",
-  "fecha": "2026-12-17"
+  "estado": "finalizada",
+  "fecha": "2026-12-27"
  },
  "9f792c53c434443b": {
   "estado": "activa",
@@ -69,7 +69,7 @@
  },
  "9bf1e7d567871671": {
   "estado": "activa",
-  "fecha": "2026-12-18"
+  "fecha": "2026-12-27"
  },
  "dc729fb76284532d": {
   "estado": "finalizada",
@@ -94,5 +94,49 @@
  "374dd60dd4d8e818": {
   "estado": "finalizada",
   "fecha": "2026-12-25"
+ },
+ "060a2ceeb63b7d8f": {
+  "estado": "activa",
+  "fecha": "2026-12-27"
+ },
+ "187336d5f6500bb2": {
+  "estado": "activa",
+  "fecha": "2026-12-27"
+ },
+ "ddd0e4a3238b5c4a": {
+  "estado": "activa",
+  "fecha": "2026-12-27"
+ },
+ "77a50cffaa0c4408": {
+  "estado": "activa",
+  "fecha": "2026-12-27"
+ },
+ "c47e781bd8327353": {
+  "estado": "activa",
+  "fecha": "2026-12-27"
+ },
+ "305d377475a6c430": {
+  "estado": "activa",
+  "fecha": "2026-12-27"
+ },
+ "41fdca6cbedf8d98": {
+  "estado": "activa",
+  "fecha": "2026-12-27"
+ },
+ "968079649053538b": {
+  "estado": "activa",
+  "fecha": "2026-12-27"
+ },
+ "f1019c668fbf31ae": {
+  "estado": "activa",
+  "fecha": "2026-12-27"
+ },
+ "77ef1572a54f7264": {
+  "estado": "finalizada",
+  "fecha": "2026-12-27"
+ },
+ "c4bd2f7bde4ec791": {
+  "estado": "activa",
+  "fecha": "2026-12-27"
  }
 }

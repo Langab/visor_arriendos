@@ -91099,5 +91099,89 @@
     "superficie_util_m2": 115,
     "superficie_total_m2": 115,
     "corredor": true
+  },
+  "d473d32289e3fa0c": {
+    "gastos_comunes_clp": 250000,
+    "antiguedad_anios": 54,
+    "admite_mascotas": true,
+    "amoblado": false,
+    "estacionamientos": 0,
+    "bodegas": 0,
+    "piso": 10,
+    "orientacion": "SP",
+    "superficie_util_m2": 72,
+    "superficie_total_m2": 72,
+    "corredor": true
+  },
+  "c4bd2f7bde4ec791": {
+    "gastos_comunes_clp": 30000,
+    "antiguedad_anios": 65,
+    "admite_mascotas": false,
+    "amoblado": false,
+    "estacionamientos": 0,
+    "bodegas": 0,
+    "piso": 4,
+    "orientacion": "NP",
+    "superficie_util_m2": 84,
+    "superficie_total_m2": 84,
+    "corredor": true
+  },
+  "d2fd2e1b8b1ba995": {
+    "gastos_comunes_clp": 100000,
+    "antiguedad_anios": 16,
+    "admite_mascotas": false,
+    "amoblado": true,
+    "estacionamientos": 1,
+    "bodegas": 0,
+    "piso": 9,
+    "orientacion": "NO",
+    "superficie_util_m2": 75,
+    "superficie_total_m2": 79,
+    "corredor": true
+  },
+  "12fa50bd145b5794": {
+    "gastos_comunes_clp": 100000,
+    "antiguedad_anios": 0,
+    "admite_mascotas": false,
+    "amoblado": false,
+    "estacionamientos": 0,
+    "bodegas": 0,
+    "piso": 3,
+    "orientacion": "S",
+    "superficie_util_m2": 48,
+    "superficie_total_m2": 48,
+    "corredor": true
+  },
+  "501cf8eebcbeb0d4": {
+    "gastos_comunes_clp": 70000,
+    "antiguedad_anios": 4,
+    "admite_mascotas": true,
+    "amoblado": false,
+    "estacionamientos": 1,
+    "bodegas": 1,
+    "piso": 4,
+    "orientacion": "N",
+    "superficie_util_m2": 40,
+    "superficie_total_m2": 40,
+    "corredor": true
+  },
+  "4bdd3ebe37e99889": {
+    "gastos_comunes_clp": 100000,
+    "admite_mascotas": false,
+    "amoblado": false,
+    "estacionamientos": 0,
+    "bodegas": 1,
+    "piso": 2,
+    "orientacion": "S",
+    "superficie_util_m2": 45,
+    "superficie_total_m2": 45,
+    "corredor": true
+  },
+  "947716ec62a9bcb8": {
+    "cp_revisado": true,
+    "cp_v2": true,
+    "direccion_ficha": "Zañartu, 1606, Ñuñoa",
+    "comuna_ficha": "Ñuñoa",
+    "gastos_comunes_clp": 86000
   }
 }

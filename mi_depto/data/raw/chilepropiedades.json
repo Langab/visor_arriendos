@@ -18,7 +18,7 @@
     "lat": null,
     "lng": null,
     "id": "b6979ff6ac9bc86a",
-    "extraido_en": "2026-12-26T10:09:54"
+    "extraido_en": "2026-12-27T10:05:58"
   },
   {
     "fuente": "chilepropiedades",
@@ -39,7 +39,7 @@
     "lat": null,
     "lng": null,
     "id": "27a5222b809bb50d",
-    "extraido_en": "2026-12-26T10:09:54"
+    "extraido_en": "2026-12-27T10:05:58"
   },
   {
     "fuente": "chilepropiedades",
@@ -60,7 +60,7 @@
     "lat": null,
     "lng": null,
     "id": "50863d54e02e55c0",
-    "extraido_en": "2026-12-26T10:09:54"
+    "extraido_en": "2026-12-27T10:05:58"
   },
   {
     "fuente": "chilepropiedades",
@@ -81,7 +81,7 @@
     "lat": null,
     "lng": null,
     "id": "6f1081cc397ff55e",
-    "extraido_en": "2026-12-26T10:09:54"
+    "extraido_en": "2026-12-27T10:05:58"
   },
   {
     "fuente": "chilepropiedades",
@@ -102,7 +102,7 @@
     "lat": null,
     "lng": null,
     "id": "b138ce6b591dfc19",
-    "extraido_en": "2026-12-26T10:09:54"
+    "extraido_en": "2026-12-27T10:05:58"
   },
   {
     "fuente": "chilepropiedades",
@@ -123,7 +123,7 @@
     "lat": null,
     "lng": null,
     "id": "2f52aee697f84d65",
-    "extraido_en": "2026-12-26T10:09:54"
+    "extraido_en": "2026-12-27T10:05:58"
   },
   {
     "fuente": "chilepropiedades",
@@ -144,7 +144,7 @@
     "lat": null,
     "lng": null,
     "id": "0a2b7f3c7f99a4dd",
-    "extraido_en": "2026-12-26T10:09:54"
+    "extraido_en": "2026-12-27T10:05:58"
   },
   {
     "fuente": "chilepropiedades",
@@ -165,7 +165,7 @@
     "lat": null,
     "lng": null,
     "id": "065d2dd328cc5eac",
-    "extraido_en": "2026-12-26T10:09:54"
+    "extraido_en": "2026-12-27T10:05:58"
   },
   {
     "fuente": "chilepropiedades",
@@ -186,7 +186,7 @@
     "lat": null,
     "lng": null,
     "id": "791797ca85826d3e",
-    "extraido_en": "2026-12-26T10:09:54"
+    "extraido_en": "2026-12-27T10:05:58"
   },
   {
     "fuente": "chilepropiedades",
@@ -207,7 +207,49 @@
     "lat": null,
     "lng": null,
     "id": "d9e890d6706c6128",
-    "extraido_en": "2026-12-26T10:09:54"
+    "extraido_en": "2026-12-27T10:05:58"
+  },
+  {
+    "fuente": "chilepropiedades",
+    "url": "https://chilepropiedades.cl/ver-publicacion/arriendo-mensual/providencia/departamento/depto-arriendo-plaza-las-lilas-el-bosque-metro-194737/154751045",
+    "titulo": "En Providencia",
+    "precio_clp": 750000,
+    "precio_original": "$ 750.000",
+    "gastos_comunes_clp": null,
+    "dormitorios": 1,
+    "banos": 1,
+    "superficie_m2": 44.0,
+    "direccion": "En Providencia",
+    "comuna": "Providencia",
+    "barrio": "",
+    "corredor": null,
+    "plazo_entrega": "",
+    "imagen": "https://chilepropiedades.cl/imagenes/publicacion/0/162e4a83-5fd3-4b42-b496-d9bbbbac79ee-1798366124305.jpg",
+    "lat": null,
+    "lng": null,
+    "id": "2fb859878599464e",
+    "extraido_en": "2026-12-27T10:06:00"
+  },
+  {
+    "fuente": "chilepropiedades",
+    "url": "https://chilepropiedades.cl/ver-publicacion/arriendo-mensual/providencia/departamento/excelente-conectividad-en-providencia-194742/154743644",
+    "titulo": "En Providencia",
+    "precio_clp": 430000,
+    "precio_original": "$ 430.000",
+    "gastos_comunes_clp": null,
+    "dormitorios": 1,
+    "banos": 1,
+    "superficie_m2": 35.0,
+    "direccion": "En Providencia",
+    "comuna": "Providencia",
+    "barrio": "",
+    "corredor": null,
+    "plazo_entrega": "",
+    "imagen": "https://chilepropiedades.cl/imagenes/publicacion/0/7dfcb83a-464f-4a01-a225-cc9c862c6b28-1798353843437.jpg",
+    "lat": null,
+    "lng": null,
+    "id": "96ff100b78045481",
+    "extraido_en": "2026-12-27T10:06:00"
   },
   {
     "fuente": "chilepropiedades",
@@ -228,14 +270,14 @@
     "lat": null,
     "lng": null,
     "id": "0e17428397589b20",
-    "extraido_en": "2026-12-26T10:09:57"
+    "extraido_en": "2026-12-27T10:06:00"
   },
   {
     "fuente": "chilepropiedades",
     "url": "https://chilepropiedades.cl/ver-publicacion/arriendo-mensual/providencia/departamento/carmen-sylva-2300-2400/76523493",
     "titulo": "Departamento en Arriendo en Carmen Sylva 2300 - 2400",
-    "precio_clp": 632000,
-    "precio_original": "UF 16",
+    "precio_clp": 671500,
+    "precio_original": "UF 17",
     "gastos_comunes_clp": null,
     "dormitorios": 1,
     "banos": 1,
@@ -249,7 +291,7 @@
     "lat": null,
     "lng": null,
     "id": "f00876073dc7992c",
-    "extraido_en": "2026-12-26T10:09:57"
+    "extraido_en": "2026-12-27T10:06:00"
   },
   {
     "fuente": "chilepropiedades",
@@ -270,14 +312,14 @@
     "lat": null,
     "lng": null,
     "id": "43819ce43d2eb738",
-    "extraido_en": "2026-12-26T10:09:57"
+    "extraido_en": "2026-12-27T10:06:00"
   },
   {
     "fuente": "chilepropiedades",
     "url": "https://chilepropiedades.cl/ver-publicacion/arriendo-mensual/providencia/departamento/amplio-y-comodo-depto-a-2-cuadras-del-metro-194645/154376171",
     "titulo": "En Providencia",
-    "precio_clp": 310000,
-    "precio_original": "$ 310.000",
+    "precio_clp": 300000,
+    "precio_original": "$ 300.000",
     "gastos_comunes_clp": null,
     "dormitorios": 1,
     "banos": 1,
@@ -291,7 +333,7 @@
     "lat": null,
     "lng": null,
     "id": "116d1e6d70a7d7f4",
-    "extraido_en": "2026-12-26T10:09:57"
+    "extraido_en": "2026-12-27T10:06:00"
   },
   {
     "fuente": "chilepropiedades",
@@ -312,7 +354,7 @@
     "lat": null,
     "lng": null,
     "id": "ea9091bb0f9cebfb",
-    "extraido_en": "2026-12-26T10:09:57"
+    "extraido_en": "2026-12-27T10:06:00"
   },
   {
     "fuente": "chilepropiedades",
@@ -333,7 +375,7 @@
     "lat": null,
     "lng": null,
     "id": "9f8b0c4556518a53",
-    "extraido_en": "2026-12-26T10:09:57"
+    "extraido_en": "2026-12-27T10:06:00"
   },
   {
     "fuente": "chilepropiedades",
@@ -354,7 +396,7 @@
     "lat": null,
     "lng": null,
     "id": "f5dbb7ecef5c3517",
-    "extraido_en": "2026-12-26T10:09:57"
+    "extraido_en": "2026-12-27T10:06:00"
   },
   {
     "fuente": "chilepropiedades",
@@ -375,28 +417,7 @@
     "lat": null,
     "lng": null,
     "id": "f4b8e54f780d264a",
-    "extraido_en": "2026-12-26T10:09:57"
-  },
-  {
-    "fuente": "chilepropiedades",
-    "url": "https://chilepropiedades.cl/ver-publicacion/arriendo-mensual/providencia/departamento/avenida-luis-thayer-ojeda-1153/154286933",
-    "titulo": "2D 2B con Amplia Terraza, 1e y 1B, 90 M2 en Barrio las Lilas",
-    "precio_clp": 1250000,
-    "precio_original": "$ 1.250.000",
-    "gastos_comunes_clp": null,
-    "dormitorios": 2,
-    "banos": 2,
-    "superficie_m2": 90.0,
-    "direccion": "2D 2B con Amplia Terraza, 1e y 1B, 90 M2 en Barrio las Lilas",
-    "comuna": "Providencia",
-    "barrio": "",
-    "corredor": null,
-    "plazo_entrega": "",
-    "imagen": "https://chilepropiedades.cl/imagenes/publicacion/0/35172a1f-fbb4-4818-b8e6-5c7fd4e486c0-1798078398525.jpg",
-    "lat": null,
-    "lng": null,
-    "id": "cf202648aaa093ac",
-    "extraido_en": "2026-12-26T10:09:57"
+    "extraido_en": "2026-12-27T10:06:00"
   },
   {
     "fuente": "chilepropiedades",
@@ -417,7 +438,7 @@
     "lat": null,
     "lng": null,
     "id": "3cf744f41e2a94d2",
-    "extraido_en": "2026-12-26T10:09:57"
+    "extraido_en": "2026-12-27T10:06:03"
   },
   {
     "fuente": "chilepropiedades",
@@ -438,28 +459,7 @@
     "lat": null,
     "lng": null,
     "id": "4d8948230ffd8313",
-    "extraido_en": "2026-12-26T10:09:59"
-  },
-  {
-    "fuente": "chilepropiedades",
-    "url": "https://chilepropiedades.cl/ver-publicacion/arriendo-mensual/providencia/departamento/ricardo-lyon-1171/154278796",
-    "titulo": "Garantía y Comisión en 3 Cuotas Arriendo Depto 1D1B",
-    "precio_clp": 712890,
-    "precio_original": "$ 712.890",
-    "gastos_comunes_clp": null,
-    "dormitorios": 1,
-    "banos": 1,
-    "superficie_m2": 45.26,
-    "direccion": "Garantía y Comisión en 3 Cuotas Arriendo Depto 1D1B",
-    "comuna": "Providencia",
-    "barrio": "",
-    "corredor": null,
-    "plazo_entrega": "",
-    "imagen": "https://chilepropiedades.cl/imagenes/publicacion/0/3a513526-782a-4874-abdc-1f8ebc858712-1798065129152.jpg",
-    "lat": null,
-    "lng": null,
-    "id": "a588f2ccfba76f68",
-    "extraido_en": "2026-12-26T10:09:59"
+    "extraido_en": "2026-12-27T10:06:03"
   },
   {
     "fuente": "chilepropiedades",
@@ -480,7 +480,7 @@
     "lat": null,
     "lng": null,
     "id": "4382bd8ae1ddf6e8",
-    "extraido_en": "2026-12-26T10:09:59"
+    "extraido_en": "2026-12-27T10:06:03"
   },
   {
     "fuente": "chilepropiedades",
@@ -501,7 +501,7 @@
     "lat": null,
     "lng": null,
     "id": "1a3bf9d9eb774d53",
-    "extraido_en": "2026-12-26T10:09:59"
+    "extraido_en": "2026-12-27T10:06:03"
   },
   {
     "fuente": "chilepropiedades",
@@ -522,7 +522,7 @@
     "lat": null,
     "lng": null,
     "id": "a378af5e0e4f042b",
-    "extraido_en": "2026-12-26T10:09:59"
+    "extraido_en": "2026-12-27T10:06:03"
   },
   {
     "fuente": "chilepropiedades",
@@ -543,7 +543,7 @@
     "lat": null,
     "lng": null,
     "id": "d12771844fe5ad75",
-    "extraido_en": "2026-12-26T10:09:59"
+    "extraido_en": "2026-12-27T10:06:03"
   },
   {
     "fuente": "chilepropiedades",
@@ -564,7 +564,7 @@
     "lat": null,
     "lng": null,
     "id": "55a2f452fa4cdf06",
-    "extraido_en": "2026-12-26T10:09:59"
+    "extraido_en": "2026-12-27T10:06:03"
   },
   {
     "fuente": "chilepropiedades",
@@ -585,7 +585,7 @@
     "lat": null,
     "lng": null,
     "id": "2be62398ecb8e7c4",
-    "extraido_en": "2026-12-26T10:09:59"
+    "extraido_en": "2026-12-27T10:06:03"
   },
   {
     "fuente": "chilepropiedades",
@@ -606,7 +606,7 @@
     "lat": null,
     "lng": null,
     "id": "ef611a5eb6c5a209",
-    "extraido_en": "2026-12-26T10:09:59"
+    "extraido_en": "2026-12-27T10:06:03"
   },
   {
     "fuente": "chilepropiedades",
@@ -627,7 +627,7 @@
     "lat": null,
     "lng": null,
     "id": "4ca5c0314465cb70",
-    "extraido_en": "2026-12-26T10:09:59"
+    "extraido_en": "2026-12-27T10:06:03"
   },
   {
     "fuente": "chilepropiedades",
@@ -648,7 +648,7 @@
     "lat": null,
     "lng": null,
     "id": "b307dc110cbf40ec",
-    "extraido_en": "2026-12-26T10:10:02"
+    "extraido_en": "2026-12-27T10:06:05"
   },
   {
     "fuente": "chilepropiedades",
@@ -669,7 +669,7 @@
     "lat": null,
     "lng": null,
     "id": "20d6f93912d39d28",
-    "extraido_en": "2026-12-26T10:10:02"
+    "extraido_en": "2026-12-27T10:06:05"
   },
   {
     "fuente": "chilepropiedades",
@@ -690,7 +690,7 @@
     "lat": null,
     "lng": null,
     "id": "8b85dd382cbd67dd",
-    "extraido_en": "2026-12-26T10:10:02"
+    "extraido_en": "2026-12-27T10:06:05"
   },
   {
     "fuente": "chilepropiedades",
@@ -711,7 +711,7 @@
     "lat": null,
     "lng": null,
     "id": "a301c1206e53a682",
-    "extraido_en": "2026-12-26T10:10:02"
+    "extraido_en": "2026-12-27T10:06:05"
   },
   {
     "fuente": "chilepropiedades",
@@ -732,7 +732,7 @@
     "lat": null,
     "lng": null,
     "id": "45343ac53854b56c",
-    "extraido_en": "2026-12-26T10:10:02"
+    "extraido_en": "2026-12-27T10:06:05"
   },
   {
     "fuente": "chilepropiedades",
@@ -753,7 +753,7 @@
     "lat": null,
     "lng": null,
     "id": "bce8f9a5c2dd9d69",
-    "extraido_en": "2026-12-26T10:10:02"
+    "extraido_en": "2026-12-27T10:06:05"
   },
   {
     "fuente": "chilepropiedades",
@@ -774,7 +774,7 @@
     "lat": null,
     "lng": null,
     "id": "1aafff43d4955605",
-    "extraido_en": "2026-12-26T10:10:02"
+    "extraido_en": "2026-12-27T10:06:05"
   },
   {
     "fuente": "chilepropiedades",
@@ -795,7 +795,7 @@
     "lat": null,
     "lng": null,
     "id": "8e2144d80edba293",
-    "extraido_en": "2026-12-26T10:10:02"
+    "extraido_en": "2026-12-27T10:06:05"
   },
   {
     "fuente": "chilepropiedades",
@@ -816,7 +816,7 @@
     "lat": null,
     "lng": null,
     "id": "5241818aeac114e6",
-    "extraido_en": "2026-12-26T10:10:02"
+    "extraido_en": "2026-12-27T10:06:05"
   },
   {
     "fuente": "chilepropiedades",
@@ -837,7 +837,7 @@
     "lat": null,
     "lng": null,
     "id": "64ed4f918f4fa01d",
-    "extraido_en": "2026-12-26T10:10:02"
+    "extraido_en": "2026-12-27T10:06:05"
   },
   {
     "fuente": "chilepropiedades",
@@ -858,7 +858,7 @@
     "lat": null,
     "lng": null,
     "id": "6912084fb991dc98",
-    "extraido_en": "2026-12-26T10:10:04"
+    "extraido_en": "2026-12-27T10:06:08"
   },
   {
     "fuente": "chilepropiedades",
@@ -879,7 +879,7 @@
     "lat": null,
     "lng": null,
     "id": "188bfd35329a914c",
-    "extraido_en": "2026-12-26T10:10:04"
+    "extraido_en": "2026-12-27T10:06:08"
   },
   {
     "fuente": "chilepropiedades",
@@ -900,7 +900,7 @@
     "lat": null,
     "lng": null,
     "id": "da512eeaa68bed07",
-    "extraido_en": "2026-12-26T10:10:04"
+    "extraido_en": "2026-12-27T10:06:08"
   },
   {
     "fuente": "chilepropiedades",
@@ -921,7 +921,7 @@
     "lat": null,
     "lng": null,
     "id": "5866b970519867ac",
-    "extraido_en": "2026-12-26T10:10:04"
+    "extraido_en": "2026-12-27T10:06:08"
   },
   {
     "fuente": "chilepropiedades",
@@ -942,7 +942,7 @@
     "lat": null,
     "lng": null,
     "id": "418811ab7239da69",
-    "extraido_en": "2026-12-26T10:10:04"
+    "extraido_en": "2026-12-27T10:06:08"
   },
   {
     "fuente": "chilepropiedades",
@@ -963,7 +963,7 @@
     "lat": null,
     "lng": null,
     "id": "98ede6ecc03f3401",
-    "extraido_en": "2026-12-26T10:10:04"
+    "extraido_en": "2026-12-27T10:06:08"
   },
   {
     "fuente": "chilepropiedades",
@@ -984,7 +984,7 @@
     "lat": null,
     "lng": null,
     "id": "06f7b0aa1f4e5219",
-    "extraido_en": "2026-12-26T10:10:04"
+    "extraido_en": "2026-12-27T10:06:08"
   },
   {
     "fuente": "chilepropiedades",
@@ -1005,7 +1005,7 @@
     "lat": null,
     "lng": null,
     "id": "978c4292345dff61",
-    "extraido_en": "2026-12-26T10:10:04"
+    "extraido_en": "2026-12-27T10:06:08"
   },
   {
     "fuente": "chilepropiedades",
@@ -1026,7 +1026,7 @@
     "lat": null,
     "lng": null,
     "id": "912db318cfcd1059",
-    "extraido_en": "2026-12-26T10:10:04"
+    "extraido_en": "2026-12-27T10:06:08"
   },
   {
     "fuente": "chilepropiedades",
@@ -1047,49 +1047,7 @@
     "lat": null,
     "lng": null,
     "id": "5cfc49c7d29736f7",
-    "extraido_en": "2026-12-26T10:10:04"
-  },
-  {
-    "fuente": "chilepropiedades",
-    "url": "https://chilepropiedades.cl/ver-publicacion/arriendo-mensual/santiago/departamento/marcoleta-444/151256366",
-    "titulo": "Excelente Depto. Calle Marcoleta 444 C/Diagonal Paraguay.",
-    "precio_clp": 385000,
-    "precio_original": "$ 385.000",
-    "gastos_comunes_clp": null,
-    "dormitorios": 1,
-    "banos": 1,
-    "superficie_m2": 43.0,
-    "direccion": "Excelente Depto. Calle Marcoleta 444 C/Diagonal Paraguay.",
-    "comuna": "Santiago",
-    "barrio": "",
-    "corredor": null,
-    "plazo_entrega": "",
-    "imagen": "https://chilepropiedades.cl/imagenes/publicacion/0/b28ae764-5045-4594-9b66-535c7f6edd65.jpeg",
-    "lat": null,
-    "lng": null,
-    "id": "8fbcd617e2ddbf7c",
-    "extraido_en": "2026-12-26T10:10:07"
-  },
-  {
-    "fuente": "chilepropiedades",
-    "url": "https://chilepropiedades.cl/ver-publicacion/arriendo-mensual/santiago/departamento/avenida-vicuna-mackenna-2004/153416670",
-    "titulo": "Avenida Vicuña Mackenna 2004, Santiago",
-    "precio_clp": 480000,
-    "precio_original": "$ 480.000",
-    "gastos_comunes_clp": null,
-    "dormitorios": 2,
-    "banos": 2,
-    "superficie_m2": 50.0,
-    "direccion": "Avenida Vicuña Mackenna 2004, Santiago",
-    "comuna": "Santiago",
-    "barrio": "",
-    "corredor": null,
-    "plazo_entrega": "",
-    "imagen": "https://chilepropiedades.cl/imagenes/publicacion/0/684549f3-ff07-4efd-905a-cf47e9eb7893.jpeg",
-    "lat": null,
-    "lng": null,
-    "id": "6c27171b37d42dad",
-    "extraido_en": "2026-12-26T10:10:07"
+    "extraido_en": "2026-12-27T10:06:08"
   },
   {
     "fuente": "chilepropiedades",
@@ -1110,7 +1068,49 @@
     "lat": null,
     "lng": null,
     "id": "ec91706620ae9c4a",
-    "extraido_en": "2026-12-26T10:10:07"
+    "extraido_en": "2026-12-27T10:06:11"
+  },
+  {
+    "fuente": "chilepropiedades",
+    "url": "https://chilepropiedades.cl/ver-publicacion/arriendo-mensual/santiago/departamento/marcoleta-444/151256366",
+    "titulo": "Excelente Depto. Calle Marcoleta 444 C/Diagonal Paraguay.",
+    "precio_clp": 385000,
+    "precio_original": "$ 385.000",
+    "gastos_comunes_clp": null,
+    "dormitorios": 1,
+    "banos": 1,
+    "superficie_m2": 43.0,
+    "direccion": "Excelente Depto. Calle Marcoleta 444 C/Diagonal Paraguay.",
+    "comuna": "Santiago",
+    "barrio": "",
+    "corredor": null,
+    "plazo_entrega": "",
+    "imagen": "https://chilepropiedades.cl/imagenes/publicacion/0/b28ae764-5045-4594-9b66-535c7f6edd65.jpeg",
+    "lat": null,
+    "lng": null,
+    "id": "8fbcd617e2ddbf7c",
+    "extraido_en": "2026-12-27T10:06:11"
+  },
+  {
+    "fuente": "chilepropiedades",
+    "url": "https://chilepropiedades.cl/ver-publicacion/arriendo-mensual/santiago/departamento/avenida-vicuna-mackenna-2004/153416670",
+    "titulo": "Avenida Vicuña Mackenna 2004, Santiago",
+    "precio_clp": 480000,
+    "precio_original": "$ 480.000",
+    "gastos_comunes_clp": null,
+    "dormitorios": 2,
+    "banos": 2,
+    "superficie_m2": 50.0,
+    "direccion": "Avenida Vicuña Mackenna 2004, Santiago",
+    "comuna": "Santiago",
+    "barrio": "",
+    "corredor": null,
+    "plazo_entrega": "",
+    "imagen": "https://chilepropiedades.cl/imagenes/publicacion/0/684549f3-ff07-4efd-905a-cf47e9eb7893.jpeg",
+    "lat": null,
+    "lng": null,
+    "id": "6c27171b37d42dad",
+    "extraido_en": "2026-12-27T10:06:11"
   },
   {
     "fuente": "chilepropiedades",
@@ -1131,7 +1131,7 @@
     "lat": null,
     "lng": null,
     "id": "5f4fa367c631dd2c",
-    "extraido_en": "2026-12-26T10:10:07"
+    "extraido_en": "2026-12-27T10:06:11"
   },
   {
     "fuente": "chilepropiedades",
@@ -1152,7 +1152,7 @@
     "lat": null,
     "lng": null,
     "id": "bf09260296680a98",
-    "extraido_en": "2026-12-26T10:10:07"
+    "extraido_en": "2026-12-27T10:06:11"
   },
   {
     "fuente": "chilepropiedades",
@@ -1173,7 +1173,7 @@
     "lat": null,
     "lng": null,
     "id": "fb0b8b66dc695f89",
-    "extraido_en": "2026-12-26T10:10:07"
+    "extraido_en": "2026-12-27T10:06:11"
   },
   {
     "fuente": "chilepropiedades",
@@ -1194,7 +1194,7 @@
     "lat": null,
     "lng": null,
     "id": "f56da4a83120a8d0",
-    "extraido_en": "2026-12-26T10:10:07"
+    "extraido_en": "2026-12-27T10:06:11"
   },
   {
     "fuente": "chilepropiedades",
@@ -1215,7 +1215,7 @@
     "lat": null,
     "lng": null,
     "id": "5ca48b99bdd48799",
-    "extraido_en": "2026-12-26T10:10:07"
+    "extraido_en": "2026-12-27T10:06:11"
   },
   {
     "fuente": "chilepropiedades",
@@ -1236,7 +1236,7 @@
     "lat": null,
     "lng": null,
     "id": "5f04bbd5de283f89",
-    "extraido_en": "2026-12-26T10:10:07"
+    "extraido_en": "2026-12-27T10:06:11"
   },
   {
     "fuente": "chilepropiedades",
@@ -1257,7 +1257,7 @@
     "lat": null,
     "lng": null,
     "id": "711024bb53c74edb",
-    "extraido_en": "2026-12-26T10:10:07"
+    "extraido_en": "2026-12-27T10:06:11"
   },
   {
     "fuente": "chilepropiedades",
@@ -1278,7 +1278,7 @@
     "lat": null,
     "lng": null,
     "id": "34de34d0508792f2",
-    "extraido_en": "2026-12-26T10:10:09"
+    "extraido_en": "2026-12-27T10:06:13"
   },
   {
     "fuente": "chilepropiedades",
@@ -1299,7 +1299,7 @@
     "lat": null,
     "lng": null,
     "id": "ec011282e995cdb3",
-    "extraido_en": "2026-12-26T10:10:09"
+    "extraido_en": "2026-12-27T10:06:13"
   },
   {
     "fuente": "chilepropiedades",
@@ -1320,7 +1320,7 @@
     "lat": null,
     "lng": null,
     "id": "6c9f06d1d7230039",
-    "extraido_en": "2026-12-26T10:10:09"
+    "extraido_en": "2026-12-27T10:06:13"
   },
   {
     "fuente": "chilepropiedades",
@@ -1341,7 +1341,7 @@
     "lat": null,
     "lng": null,
     "id": "7b388f51c02fcc7d",
-    "extraido_en": "2026-12-26T10:10:09"
+    "extraido_en": "2026-12-27T10:06:13"
   },
   {
     "fuente": "chilepropiedades",
@@ -1362,7 +1362,7 @@
     "lat": null,
     "lng": null,
     "id": "d41251cbf3bfb600",
-    "extraido_en": "2026-12-26T10:10:09"
+    "extraido_en": "2026-12-27T10:06:13"
   },
   {
     "fuente": "chilepropiedades",
@@ -1383,7 +1383,7 @@
     "lat": null,
     "lng": null,
     "id": "61af2729071c4518",
-    "extraido_en": "2026-12-26T10:10:09"
+    "extraido_en": "2026-12-27T10:06:13"
   },
   {
     "fuente": "chilepropiedades",
@@ -1404,7 +1404,7 @@
     "lat": null,
     "lng": null,
     "id": "6d95ce3de396635f",
-    "extraido_en": "2026-12-26T10:10:09"
+    "extraido_en": "2026-12-27T10:06:13"
   },
   {
     "fuente": "chilepropiedades",
@@ -1425,7 +1425,7 @@
     "lat": null,
     "lng": null,
     "id": "6e3089fe18bdfbf8",
-    "extraido_en": "2026-12-26T10:10:09"
+    "extraido_en": "2026-12-27T10:06:13"
   },
   {
     "fuente": "chilepropiedades",
@@ -1446,7 +1446,7 @@
     "lat": null,
     "lng": null,
     "id": "3d368a1194ce2936",
-    "extraido_en": "2026-12-26T10:10:09"
+    "extraido_en": "2026-12-27T10:06:13"
   },
   {
     "fuente": "chilepropiedades",
@@ -1467,7 +1467,7 @@
     "lat": null,
     "lng": null,
     "id": "8974300560f63ad4",
-    "extraido_en": "2026-12-26T10:10:09"
+    "extraido_en": "2026-12-27T10:06:13"
   },
   {
     "fuente": "chilepropiedades",
@@ -1488,7 +1488,7 @@
     "lat": null,
     "lng": null,
     "id": "30e9d6a1f498b091",
-    "extraido_en": "2026-12-26T10:10:12"
+    "extraido_en": "2026-12-27T10:06:16"
   },
   {
     "fuente": "chilepropiedades",
@@ -1509,7 +1509,7 @@
     "lat": null,
     "lng": null,
     "id": "34707ee5fa1b3828",
-    "extraido_en": "2026-12-26T10:10:12"
+    "extraido_en": "2026-12-27T10:06:16"
   },
   {
     "fuente": "chilepropiedades",
@@ -1530,7 +1530,7 @@
     "lat": null,
     "lng": null,
     "id": "bd8abec146cad405",
-    "extraido_en": "2026-12-26T10:10:12"
+    "extraido_en": "2026-12-27T10:06:16"
   },
   {
     "fuente": "chilepropiedades",
@@ -1551,7 +1551,7 @@
     "lat": null,
     "lng": null,
     "id": "f8a0823cdeb01dea",
-    "extraido_en": "2026-12-26T10:10:12"
+    "extraido_en": "2026-12-27T10:06:16"
   },
   {
     "fuente": "chilepropiedades",
@@ -1572,7 +1572,7 @@
     "lat": null,
     "lng": null,
     "id": "51d4301744949404",
-    "extraido_en": "2026-12-26T10:10:12"
+    "extraido_en": "2026-12-27T10:06:16"
   },
   {
     "fuente": "chilepropiedades",
@@ -1593,7 +1593,7 @@
     "lat": null,
     "lng": null,
     "id": "f329cf57f8bc39a2",
-    "extraido_en": "2026-12-26T10:10:12"
+    "extraido_en": "2026-12-27T10:06:16"
   },
   {
     "fuente": "chilepropiedades",
@@ -1614,7 +1614,7 @@
     "lat": null,
     "lng": null,
     "id": "f5017df8ead67204",
-    "extraido_en": "2026-12-26T10:10:12"
+    "extraido_en": "2026-12-27T10:06:16"
   },
   {
     "fuente": "chilepropiedades",
@@ -1635,7 +1635,7 @@
     "lat": null,
     "lng": null,
     "id": "9726f665740a15d5",
-    "extraido_en": "2026-12-26T10:10:12"
+    "extraido_en": "2026-12-27T10:06:16"
   },
   {
     "fuente": "chilepropiedades",
@@ -1656,7 +1656,7 @@
     "lat": null,
     "lng": null,
     "id": "00aefb391d2d96c1",
-    "extraido_en": "2026-12-26T10:10:12"
+    "extraido_en": "2026-12-27T10:06:16"
   },
   {
     "fuente": "chilepropiedades",
@@ -1677,7 +1677,7 @@
     "lat": null,
     "lng": null,
     "id": "d0ee5b0dccf0efca",
-    "extraido_en": "2026-12-26T10:10:12"
+    "extraido_en": "2026-12-27T10:06:16"
   },
   {
     "fuente": "chilepropiedades",
@@ -1698,7 +1698,7 @@
     "lat": null,
     "lng": null,
     "id": "46578b718b0e8f3c",
-    "extraido_en": "2026-12-26T10:10:14"
+    "extraido_en": "2026-12-27T10:06:18"
   },
   {
     "fuente": "chilepropiedades",
@@ -1719,7 +1719,7 @@
     "lat": null,
     "lng": null,
     "id": "2ed676c4f8b68be9",
-    "extraido_en": "2026-12-26T10:10:14"
+    "extraido_en": "2026-12-27T10:06:18"
   },
   {
     "fuente": "chilepropiedades",
@@ -1740,7 +1740,7 @@
     "lat": null,
     "lng": null,
     "id": "9bb1f17fd1e97a75",
-    "extraido_en": "2026-12-26T10:10:14"
+    "extraido_en": "2026-12-27T10:06:18"
   },
   {
     "fuente": "chilepropiedades",
@@ -1761,7 +1761,7 @@
     "lat": null,
     "lng": null,
     "id": "88782a39aad08ee7",
-    "extraido_en": "2026-12-26T10:10:14"
+    "extraido_en": "2026-12-27T10:06:18"
   },
   {
     "fuente": "chilepropiedades",
@@ -1782,7 +1782,7 @@
     "lat": null,
     "lng": null,
     "id": "370b32d69b20dc3c",
-    "extraido_en": "2026-12-26T10:10:14"
+    "extraido_en": "2026-12-27T10:06:18"
   },
   {
     "fuente": "chilepropiedades",
@@ -1803,7 +1803,7 @@
     "lat": null,
     "lng": null,
     "id": "41d62dbf6d48a619",
-    "extraido_en": "2026-12-26T10:10:14"
+    "extraido_en": "2026-12-27T10:06:18"
   },
   {
     "fuente": "chilepropiedades",
@@ -1824,7 +1824,7 @@
     "lat": null,
     "lng": null,
     "id": "4f9e840622f62aba",
-    "extraido_en": "2026-12-26T10:10:14"
+    "extraido_en": "2026-12-27T10:06:18"
   },
   {
     "fuente": "chilepropiedades",
@@ -1845,7 +1845,7 @@
     "lat": null,
     "lng": null,
     "id": "7311048825638627",
-    "extraido_en": "2026-12-26T10:10:14"
+    "extraido_en": "2026-12-27T10:06:18"
   },
   {
     "fuente": "chilepropiedades",
@@ -1866,7 +1866,7 @@
     "lat": null,
     "lng": null,
     "id": "e66f31ecc1607e57",
-    "extraido_en": "2026-12-26T10:10:14"
+    "extraido_en": "2026-12-27T10:06:18"
   },
   {
     "fuente": "chilepropiedades",
@@ -1887,7 +1887,7 @@
     "lat": null,
     "lng": null,
     "id": "005b55b59ee6acc3",
-    "extraido_en": "2026-12-26T10:10:14"
+    "extraido_en": "2026-12-27T10:06:18"
   },
   {
     "fuente": "chilepropiedades",
@@ -1908,7 +1908,7 @@
     "lat": null,
     "lng": null,
     "id": "ceb719a2ca16b778",
-    "extraido_en": "2026-12-26T10:10:17"
+    "extraido_en": "2026-12-27T10:06:21"
   },
   {
     "fuente": "chilepropiedades",
@@ -1929,7 +1929,7 @@
     "lat": null,
     "lng": null,
     "id": "abc1930677d650f1",
-    "extraido_en": "2026-12-26T10:10:17"
+    "extraido_en": "2026-12-27T10:06:21"
   },
   {
     "fuente": "chilepropiedades",
@@ -1950,7 +1950,7 @@
     "lat": null,
     "lng": null,
     "id": "75e688c84e2d9513",
-    "extraido_en": "2026-12-26T10:10:17"
+    "extraido_en": "2026-12-27T10:06:21"
   },
   {
     "fuente": "chilepropiedades",
@@ -1971,7 +1971,7 @@
     "lat": null,
     "lng": null,
     "id": "f25903ac046a6f44",
-    "extraido_en": "2026-12-26T10:10:17"
+    "extraido_en": "2026-12-27T10:06:21"
   },
   {
     "fuente": "chilepropiedades",
@@ -1992,7 +1992,7 @@
     "lat": null,
     "lng": null,
     "id": "8528632acbf9c0fb",
-    "extraido_en": "2026-12-26T10:10:17"
+    "extraido_en": "2026-12-27T10:06:21"
   },
   {
     "fuente": "chilepropiedades",
@@ -2013,7 +2013,7 @@
     "lat": null,
     "lng": null,
     "id": "e30bbc8486cfc116",
-    "extraido_en": "2026-12-26T10:10:17"
+    "extraido_en": "2026-12-27T10:06:21"
   },
   {
     "fuente": "chilepropiedades",
@@ -2034,7 +2034,7 @@
     "lat": null,
     "lng": null,
     "id": "f0ebedd8a66e8a84",
-    "extraido_en": "2026-12-26T10:10:17"
+    "extraido_en": "2026-12-27T10:06:21"
   },
   {
     "fuente": "chilepropiedades",
@@ -2055,7 +2055,7 @@
     "lat": null,
     "lng": null,
     "id": "c500974837173d35",
-    "extraido_en": "2026-12-26T10:10:17"
+    "extraido_en": "2026-12-27T10:06:21"
   },
   {
     "fuente": "chilepropiedades",
@@ -2076,7 +2076,7 @@
     "lat": null,
     "lng": null,
     "id": "3cbde62025551cb9",
-    "extraido_en": "2026-12-26T10:10:17"
+    "extraido_en": "2026-12-27T10:06:21"
   },
   {
     "fuente": "chilepropiedades",
@@ -2097,7 +2097,28 @@
     "lat": null,
     "lng": null,
     "id": "935b01412ea93edd",
-    "extraido_en": "2026-12-26T10:10:17"
+    "extraido_en": "2026-12-27T10:06:21"
+  },
+  {
+    "fuente": "chilepropiedades",
+    "url": "https://chilepropiedades.cl/ver-publicacion/arriendo-mensual/nunoa/departamento/ortuzar-299/149548086",
+    "titulo": "Departamento Disponible para Arriendo Barrio Ortúzar Ñuñoa",
+    "precio_clp": 550000,
+    "precio_original": "$ 550.000",
+    "gastos_comunes_clp": null,
+    "dormitorios": 1,
+    "banos": 1,
+    "superficie_m2": 40.0,
+    "direccion": "Departamento Disponible para Arriendo Barrio Ortúzar Ñuñoa",
+    "comuna": "Ñuñoa",
+    "barrio": "",
+    "corredor": null,
+    "plazo_entrega": "",
+    "imagen": "https://chilepropiedades.cl/imagenes/publicacion/0/dbe826f3-751f-47e3-acd8-c424723870fe.jpeg",
+    "lat": null,
+    "lng": null,
+    "id": "22a1c8cd12550e80",
+    "extraido_en": "2026-12-27T10:06:24"
   },
   {
     "fuente": "chilepropiedades",
@@ -2118,28 +2139,7 @@
     "lat": null,
     "lng": null,
     "id": "2d3a9f237a39831d",
-    "extraido_en": "2026-12-26T10:10:19"
-  },
-  {
-    "fuente": "chilepropiedades",
-    "url": "https://chilepropiedades.cl/ver-publicacion/arriendo-mensual/nunoa/departamento/ortuzar-299/149548086",
-    "titulo": "Departamento Disponible para Arriendo Barrio Ortúzar Ñuñoa",
-    "precio_clp": 570000,
-    "precio_original": "$ 570.000",
-    "gastos_comunes_clp": null,
-    "dormitorios": 1,
-    "banos": 1,
-    "superficie_m2": 40.0,
-    "direccion": "Departamento Disponible para Arriendo Barrio Ortúzar Ñuñoa",
-    "comuna": "Ñuñoa",
-    "barrio": "",
-    "corredor": null,
-    "plazo_entrega": "",
-    "imagen": "https://chilepropiedades.cl/imagenes/publicacion/0/dbe826f3-751f-47e3-acd8-c424723870fe.jpeg",
-    "lat": null,
-    "lng": null,
-    "id": "22a1c8cd12550e80",
-    "extraido_en": "2026-12-26T10:10:19"
+    "extraido_en": "2026-12-27T10:06:24"
   },
   {
     "fuente": "chilepropiedades",
@@ -2160,7 +2160,7 @@
     "lat": null,
     "lng": null,
     "id": "74c4b0e80bbe5c4a",
-    "extraido_en": "2026-12-26T10:10:19"
+    "extraido_en": "2026-12-27T10:06:24"
   },
   {
     "fuente": "chilepropiedades",
@@ -2181,7 +2181,7 @@
     "lat": null,
     "lng": null,
     "id": "516dad6993cbc7b8",
-    "extraido_en": "2026-12-26T10:10:19"
+    "extraido_en": "2026-12-27T10:06:24"
   },
   {
     "fuente": "chilepropiedades",
@@ -2202,7 +2202,7 @@
     "lat": null,
     "lng": null,
     "id": "6ec786a95026c8ec",
-    "extraido_en": "2026-12-26T10:10:19"
+    "extraido_en": "2026-12-27T10:06:24"
   },
   {
     "fuente": "chilepropiedades",
@@ -2223,7 +2223,7 @@
     "lat": null,
     "lng": null,
     "id": "27a56a472a0d3646",
-    "extraido_en": "2026-12-26T10:10:19"
+    "extraido_en": "2026-12-27T10:06:24"
   },
   {
     "fuente": "chilepropiedades",
@@ -2244,7 +2244,7 @@
     "lat": null,
     "lng": null,
     "id": "c4ffca2f1d943e90",
-    "extraido_en": "2026-12-26T10:10:19"
+    "extraido_en": "2026-12-27T10:06:24"
   },
   {
     "fuente": "chilepropiedades",
@@ -2265,7 +2265,7 @@
     "lat": null,
     "lng": null,
     "id": "0ae29722d15a2f99",
-    "extraido_en": "2026-12-26T10:10:19"
+    "extraido_en": "2026-12-27T10:06:24"
   },
   {
     "fuente": "chilepropiedades",
@@ -2286,7 +2286,7 @@
     "lat": null,
     "lng": null,
     "id": "739e83eb28fe0cc3",
-    "extraido_en": "2026-12-26T10:10:19"
+    "extraido_en": "2026-12-27T10:06:24"
   },
   {
     "fuente": "chilepropiedades",
@@ -2307,7 +2307,7 @@
     "lat": null,
     "lng": null,
     "id": "4fd590a3ff6b085f",
-    "extraido_en": "2026-12-26T10:10:19"
+    "extraido_en": "2026-12-27T10:06:24"
   },
   {
     "fuente": "chilepropiedades",
@@ -2328,7 +2328,7 @@
     "lat": null,
     "lng": null,
     "id": "6ac795e04b6f44c4",
-    "extraido_en": "2026-12-26T10:10:22"
+    "extraido_en": "2026-12-27T10:06:26"
   },
   {
     "fuente": "chilepropiedades",
@@ -2349,7 +2349,7 @@
     "lat": null,
     "lng": null,
     "id": "0c5ee1b4e118cd36",
-    "extraido_en": "2026-12-26T10:10:22"
+    "extraido_en": "2026-12-27T10:06:26"
   },
   {
     "fuente": "chilepropiedades",
@@ -2370,7 +2370,7 @@
     "lat": null,
     "lng": null,
     "id": "d6737507e0f6b9f5",
-    "extraido_en": "2026-12-26T10:10:22"
+    "extraido_en": "2026-12-27T10:06:26"
   },
   {
     "fuente": "chilepropiedades",
@@ -2391,7 +2391,7 @@
     "lat": null,
     "lng": null,
     "id": "98a5769238e34022",
-    "extraido_en": "2026-12-26T10:10:22"
+    "extraido_en": "2026-12-27T10:06:26"
   },
   {
     "fuente": "chilepropiedades",
@@ -2412,7 +2412,7 @@
     "lat": null,
     "lng": null,
     "id": "8b3ce9d26c7e7dfa",
-    "extraido_en": "2026-12-26T10:10:22"
+    "extraido_en": "2026-12-27T10:06:26"
   },
   {
     "fuente": "chilepropiedades",
@@ -2433,7 +2433,154 @@
     "lat": null,
     "lng": null,
     "id": "780145144684090f",
-    "extraido_en": "2026-12-26T10:10:22"
+    "extraido_en": "2026-12-27T10:06:26"
+  },
+  {
+    "fuente": "chilepropiedades",
+    "url": "https://chilepropiedades.cl/ver-publicacion/arriendo-mensual/nunoa/departamento/guillermo-mann-con-vic-mackenna-nuevo-194739/154749292",
+    "titulo": "En Ñuñoa",
+    "precio_clp": 275000,
+    "precio_original": "$ 275.000",
+    "gastos_comunes_clp": null,
+    "dormitorios": 1,
+    "banos": 1,
+    "superficie_m2": 25.0,
+    "direccion": "En Ñuñoa",
+    "comuna": "Ñuñoa",
+    "barrio": "",
+    "corredor": null,
+    "plazo_entrega": "",
+    "imagen": "https://chilepropiedades.cl/imagenes/publicacion/0/9550b28a-ad42-4e77-9b1b-038733abe06b-1798363754112.jpg",
+    "lat": null,
+    "lng": null,
+    "id": "f1ba3aaeafc48b9c",
+    "extraido_en": "2026-12-27T10:06:26"
+  },
+  {
+    "fuente": "chilepropiedades",
+    "url": "https://chilepropiedades.cl/ver-publicacion/arriendo-mensual/nunoa/departamento/comodo-hogar-con-vistas-al-entorno-194766/154748493",
+    "titulo": "En Ñuñoa",
+    "precio_clp": 920000,
+    "precio_original": "$ 920.000",
+    "gastos_comunes_clp": null,
+    "dormitorios": 3,
+    "banos": 2,
+    "superficie_m2": 84.0,
+    "direccion": "En Ñuñoa",
+    "comuna": "Ñuñoa",
+    "barrio": "",
+    "corredor": null,
+    "plazo_entrega": "",
+    "imagen": "https://chilepropiedades.cl/imagenes/publicacion/0/d38ff1af-d12f-4199-ae6c-b002b790060f-1798362225779.jpg",
+    "lat": null,
+    "lng": null,
+    "id": "18ba4303973e8bd3",
+    "extraido_en": "2026-12-27T10:06:26"
+  },
+  {
+    "fuente": "chilepropiedades",
+    "url": "https://chilepropiedades.cl/ver-publicacion/arriendo-mensual/nunoa/departamento/santa-julia-duble-almeyda/154714739",
+    "titulo": "Hermoso Departamento Nororiente. a Pasos de Plaza Ñuñoa",
+    "precio_clp": 870000,
+    "precio_original": "$ 870.000",
+    "gastos_comunes_clp": null,
+    "dormitorios": 2,
+    "banos": 2,
+    "superficie_m2": 60.0,
+    "direccion": "Hermoso Departamento Nororiente. a Pasos de Plaza Ñuñoa",
+    "comuna": "Ñuñoa",
+    "barrio": "",
+    "corredor": null,
+    "plazo_entrega": "",
+    "imagen": "https://chilepropiedades.cl/imagenes/publicacion/0/76333d8a-c059-4b7a-b262-0ee00cb6a810.jpeg",
+    "lat": null,
+    "lng": null,
+    "id": "6b72b417a2356a3d",
+    "extraido_en": "2026-12-27T10:06:26"
+  },
+  {
+    "fuente": "chilepropiedades",
+    "url": "https://chilepropiedades.cl/ver-publicacion/arriendo-mensual/nunoa/departamento/avenida-vicuna-mackenna/103994373",
+    "titulo": "Departamento en Metro Ñuble L6. 1 Dormitorio. 35 M2",
+    "precio_clp": 430000,
+    "precio_original": "$ 430.000",
+    "gastos_comunes_clp": null,
+    "dormitorios": 1,
+    "banos": 1,
+    "superficie_m2": 37.0,
+    "direccion": "Departamento en Metro Ñuble L6. 1 Dormitorio. 35 M2",
+    "comuna": "Ñuñoa",
+    "barrio": "",
+    "corredor": null,
+    "plazo_entrega": "",
+    "imagen": "https://chilepropiedades.cl/imagenes/publicacion/0/50b8f18d-7316-4f00-ae96-29fe01db4937-1798363272340.jpg",
+    "lat": null,
+    "lng": null,
+    "id": "37d72713a35f7ed5",
+    "extraido_en": "2026-12-27T10:06:26"
+  },
+  {
+    "fuente": "chilepropiedades",
+    "url": "https://chilepropiedades.cl/ver-publicacion/arriendo-mensual/nunoa/departamento/con-irarrazaval/154636708",
+    "titulo": "Con irarrazaval, Ñuñoa",
+    "precio_clp": 530000,
+    "precio_original": "$ 530.000",
+    "gastos_comunes_clp": null,
+    "dormitorios": 1,
+    "banos": 1,
+    "superficie_m2": 42.0,
+    "direccion": "Con irarrazaval, Ñuñoa",
+    "comuna": "Ñuñoa",
+    "barrio": "",
+    "corredor": null,
+    "plazo_entrega": "",
+    "imagen": "https://chilepropiedades.cl/imagenes/publicacion/0/0f2211ac-255b-4d66-9162-bbd5284a7299-1798302812721.jpg",
+    "lat": null,
+    "lng": null,
+    "id": "27e562c14fa3d212",
+    "extraido_en": "2026-12-27T10:06:29"
+  },
+  {
+    "fuente": "chilepropiedades",
+    "url": "https://chilepropiedades.cl/ver-publicacion/arriendo-mensual/nunoa/departamento/zanartu-1606/154632161",
+    "titulo": "Arriendo Departamento 2hab 1ba Ñuñoa",
+    "precio_clp": 600000,
+    "precio_original": "$ 600.000",
+    "gastos_comunes_clp": null,
+    "dormitorios": 2,
+    "banos": 1,
+    "superficie_m2": 49.0,
+    "direccion": "Arriendo Departamento 2hab 1ba Ñuñoa",
+    "comuna": "Ñuñoa",
+    "barrio": "",
+    "corredor": null,
+    "plazo_entrega": "",
+    "imagen": "https://chilepropiedades.cl/imagenes/publicacion/0/b3d866af-a0ae-4337-813f-fe3732dcd041-1798296544522.jpg",
+    "lat": null,
+    "lng": null,
+    "id": "947716ec62a9bcb8",
+    "extraido_en": "2026-12-27T10:06:29"
+  },
+  {
+    "fuente": "chilepropiedades",
+    "url": "https://chilepropiedades.cl/ver-publicacion/arriendo-mensual/nunoa/departamento/departamento-2-dormitorios-nunoa-71260/68681355",
+    "titulo": "En Ñuñoa",
+    "precio_clp": 750000,
+    "precio_original": "$ 750.000",
+    "gastos_comunes_clp": null,
+    "dormitorios": 2,
+    "banos": 2,
+    "superficie_m2": 70.0,
+    "direccion": "En Ñuñoa",
+    "comuna": "Ñuñoa",
+    "barrio": "",
+    "corredor": null,
+    "plazo_entrega": "",
+    "imagen": "https://chilepropiedades.cl/imagenes/publicacion/0/3c064291-69f7-4eaf-8686-8e7d5b4ff488-1798362030927.jpg",
+    "lat": null,
+    "lng": null,
+    "id": "e5b983ce51941aaf",
+    "extraido_en": "2026-12-27T10:06:29"
   },
   {
     "fuente": "chilepropiedades",
@@ -2454,7 +2601,7 @@
     "lat": null,
     "lng": null,
     "id": "f70a20f3c2908b79",
-    "extraido_en": "2026-12-26T10:10:22"
+    "extraido_en": "2026-12-27T10:06:29"
   },
   {
     "fuente": "chilepropiedades",
@@ -2475,7 +2622,7 @@
     "lat": null,
     "lng": null,
     "id": "bac3b4ba93f6f02c",
-    "extraido_en": "2026-12-26T10:10:22"
+    "extraido_en": "2026-12-27T10:06:29"
   },
   {
     "fuente": "chilepropiedades",
@@ -2496,7 +2643,7 @@
     "lat": null,
     "lng": null,
     "id": "7e7f5a487bcc48b7",
-    "extraido_en": "2026-12-26T10:10:22"
+    "extraido_en": "2026-12-27T10:06:29"
   },
   {
     "fuente": "chilepropiedades",
@@ -2517,7 +2664,7 @@
     "lat": null,
     "lng": null,
     "id": "dd9f833c01a628ca",
-    "extraido_en": "2026-12-26T10:10:22"
+    "extraido_en": "2026-12-27T10:06:29"
   },
   {
     "fuente": "chilepropiedades",
@@ -2534,11 +2681,11 @@
     "barrio": "",
     "corredor": null,
     "plazo_entrega": "",
-    "imagen": "https://chilepropiedades.cl/imagenes/publicacion/0/043d4ffe-dd1b-41ae-a9aa-9abe72580557-1798184506524.jpg",
+    "imagen": "https://chilepropiedades.cl/imagenes/publicacion/0/c32708c5-3f69-4e14-82b3-7aad19d67353-1798301508183.jpg",
     "lat": null,
     "lng": null,
     "id": "304a3d04fc2925d9",
-    "extraido_en": "2026-12-26T10:10:24"
+    "extraido_en": "2026-12-27T10:06:29"
   },
   {
     "fuente": "chilepropiedades",
@@ -2559,28 +2706,7 @@
     "lat": null,
     "lng": null,
     "id": "b3f8002e35f804df",
-    "extraido_en": "2026-12-26T10:10:24"
-  },
-  {
-    "fuente": "chilepropiedades",
-    "url": "https://chilepropiedades.cl/ver-publicacion/arriendo-mensual/nunoa/departamento/irarrazaval-2110/154474964",
-    "titulo": "Arriendo Departamento Irarrazaval Metro Nunoa",
-    "precio_clp": 830000,
-    "precio_original": "$ 830.000",
-    "gastos_comunes_clp": null,
-    "dormitorios": 2,
-    "banos": 2,
-    "superficie_m2": 69.0,
-    "direccion": "Arriendo Departamento Irarrazaval Metro Nunoa",
-    "comuna": "Ñuñoa",
-    "barrio": "",
-    "corredor": null,
-    "plazo_entrega": "",
-    "imagen": "https://chilepropiedades.cl/imagenes/publicacion/0/4a233d57-4b58-4dcf-862a-7d4a16fb0c11-1798142213705.jpg",
-    "lat": null,
-    "lng": null,
-    "id": "886a81d193db4afb",
-    "extraido_en": "2026-12-26T10:10:24"
+    "extraido_en": "2026-12-27T10:06:29"
   },
   {
     "fuente": "chilepropiedades",
@@ -2601,7 +2727,7 @@
     "lat": null,
     "lng": null,
     "id": "7d16a71415485298",
-    "extraido_en": "2026-12-26T10:10:24"
+    "extraido_en": "2026-12-27T10:06:29"
   },
   {
     "fuente": "chilepropiedades",
@@ -2622,7 +2748,7 @@
     "lat": null,
     "lng": null,
     "id": "e59f1dfbdeabadf4",
-    "extraido_en": "2026-12-26T10:10:24"
+    "extraido_en": "2026-12-27T10:06:32"
   },
   {
     "fuente": "chilepropiedades",
@@ -2643,7 +2769,7 @@
     "lat": null,
     "lng": null,
     "id": "90090d3b25e59d25",
-    "extraido_en": "2026-12-26T10:10:24"
+    "extraido_en": "2026-12-27T10:06:32"
   },
   {
     "fuente": "chilepropiedades",
@@ -2664,7 +2790,7 @@
     "lat": null,
     "lng": null,
     "id": "5b1d9e5a29fee8ae",
-    "extraido_en": "2026-12-26T10:10:24"
+    "extraido_en": "2026-12-27T10:06:32"
   },
   {
     "fuente": "chilepropiedades",
@@ -2685,7 +2811,7 @@
     "lat": null,
     "lng": null,
     "id": "92ceee9448e31c93",
-    "extraido_en": "2026-12-26T10:10:24"
+    "extraido_en": "2026-12-27T10:06:32"
   },
   {
     "fuente": "chilepropiedades",
@@ -2706,7 +2832,7 @@
     "lat": null,
     "lng": null,
     "id": "77cb4e75b2ea3352",
-    "extraido_en": "2026-12-26T10:10:24"
+    "extraido_en": "2026-12-27T10:06:32"
   },
   {
     "fuente": "chilepropiedades",
@@ -2727,7 +2853,7 @@
     "lat": null,
     "lng": null,
     "id": "da4e19079520fe43",
-    "extraido_en": "2026-12-26T10:10:24"
+    "extraido_en": "2026-12-27T10:06:32"
   },
   {
     "fuente": "chilepropiedades",
@@ -2748,7 +2874,7 @@
     "lat": null,
     "lng": null,
     "id": "5d7ef493be3afdcf",
-    "extraido_en": "2026-12-26T10:10:27"
+    "extraido_en": "2026-12-27T10:06:32"
   },
   {
     "fuente": "chilepropiedades",
@@ -2769,7 +2895,7 @@
     "lat": null,
     "lng": null,
     "id": "89f21198ae8b00c8",
-    "extraido_en": "2026-12-26T10:10:27"
+    "extraido_en": "2026-12-27T10:06:32"
   },
   {
     "fuente": "chilepropiedades",
@@ -2790,7 +2916,7 @@
     "lat": null,
     "lng": null,
     "id": "d3e9356c06a50834",
-    "extraido_en": "2026-12-26T10:10:27"
+    "extraido_en": "2026-12-27T10:06:32"
   },
   {
     "fuente": "chilepropiedades",
@@ -2811,7 +2937,7 @@
     "lat": null,
     "lng": null,
     "id": "1576eb26355871f9",
-    "extraido_en": "2026-12-26T10:10:27"
+    "extraido_en": "2026-12-27T10:06:32"
   },
   {
     "fuente": "chilepropiedades",
@@ -2832,7 +2958,7 @@
     "lat": null,
     "lng": null,
     "id": "b22e7749fcabd7f1",
-    "extraido_en": "2026-12-26T10:10:27"
+    "extraido_en": "2026-12-27T10:06:34"
   },
   {
     "fuente": "chilepropiedades",
@@ -2853,7 +2979,7 @@
     "lat": null,
     "lng": null,
     "id": "da9861a84cd2696d",
-    "extraido_en": "2026-12-26T10:10:27"
+    "extraido_en": "2026-12-27T10:06:34"
   },
   {
     "fuente": "chilepropiedades",
@@ -2874,7 +3000,7 @@
     "lat": null,
     "lng": null,
     "id": "9ff5a5a8e96ffbde",
-    "extraido_en": "2026-12-26T10:10:27"
+    "extraido_en": "2026-12-27T10:06:34"
   },
   {
     "fuente": "chilepropiedades",
@@ -2895,7 +3021,7 @@
     "lat": null,
     "lng": null,
     "id": "ddbd25e62c43f174",
-    "extraido_en": "2026-12-26T10:10:27"
+    "extraido_en": "2026-12-27T10:06:34"
   },
   {
     "fuente": "chilepropiedades",
@@ -2916,7 +3042,7 @@
     "lat": null,
     "lng": null,
     "id": "644317c6dc07cd49",
-    "extraido_en": "2026-12-26T10:10:27"
+    "extraido_en": "2026-12-27T10:06:34"
   },
   {
     "fuente": "chilepropiedades",
@@ -2937,7 +3063,7 @@
     "lat": null,
     "lng": null,
     "id": "15a21228c3b1f8c3",
-    "extraido_en": "2026-12-26T10:10:27"
+    "extraido_en": "2026-12-27T10:06:34"
   },
   {
     "fuente": "chilepropiedades",
@@ -2958,7 +3084,7 @@
     "lat": null,
     "lng": null,
     "id": "d4eef6cee835e63a",
-    "extraido_en": "2026-12-26T10:10:29"
+    "extraido_en": "2026-12-27T10:06:34"
   },
   {
     "fuente": "chilepropiedades",
@@ -2979,7 +3105,7 @@
     "lat": null,
     "lng": null,
     "id": "2a4c6a2362bc9f3a",
-    "extraido_en": "2026-12-26T10:10:29"
+    "extraido_en": "2026-12-27T10:06:34"
   },
   {
     "fuente": "chilepropiedades",
@@ -3000,7 +3126,7 @@
     "lat": null,
     "lng": null,
     "id": "88e9e5731edfb372",
-    "extraido_en": "2026-12-26T10:10:29"
+    "extraido_en": "2026-12-27T10:06:34"
   },
   {
     "fuente": "chilepropiedades",
@@ -3021,132 +3147,6 @@
     "lat": null,
     "lng": null,
     "id": "1ef24ad0357e4dc8",
-    "extraido_en": "2026-12-26T10:10:29"
-  },
-  {
-    "fuente": "chilepropiedades",
-    "url": "https://chilepropiedades.cl/ver-publicacion/arriendo-mensual/nunoa/departamento/zanartu/154271090",
-    "titulo": "Departamento en Plaza Zañartu. 1 Dormitorio. 30 M2",
-    "precio_clp": 400000,
-    "precio_original": "$ 400.000",
-    "gastos_comunes_clp": null,
-    "dormitorios": 1,
-    "banos": 1,
-    "superficie_m2": 32.0,
-    "direccion": "Departamento en Plaza Zañartu. 1 Dormitorio. 30 M2",
-    "comuna": "Ñuñoa",
-    "barrio": "",
-    "corredor": null,
-    "plazo_entrega": "",
-    "imagen": "https://chilepropiedades.cl/imagenes/publicacion/0/19b53134-775f-4893-a9af-7aad640fa8f5-1798057220148.jpg",
-    "lat": null,
-    "lng": null,
-    "id": "b57570cf8f19c23b",
-    "extraido_en": "2026-12-26T10:10:29"
-  },
-  {
-    "fuente": "chilepropiedades",
-    "url": "https://chilepropiedades.cl/ver-publicacion/arriendo-mensual/nunoa/departamento/chile-espana-451/154269918",
-    "titulo": "Arriendo 2 Dormitorios Mariposa 1 Estacionamiento Febrero",
-    "precio_clp": 671500,
-    "precio_original": "UF 17",
-    "gastos_comunes_clp": null,
-    "dormitorios": 2,
-    "banos": 2,
-    "superficie_m2": 52.0,
-    "direccion": "Arriendo 2 Dormitorios Mariposa 1 Estacionamiento Febrero",
-    "comuna": "Ñuñoa",
-    "barrio": "",
-    "corredor": null,
-    "plazo_entrega": "",
-    "imagen": "https://chilepropiedades.cl/imagenes/publicacion/0/a9917037-edc7-4ed6-92c4-d2ff10700652-1798055446465.jpg",
-    "lat": null,
-    "lng": null,
-    "id": "142f0158387dbfc0",
-    "extraido_en": "2026-12-26T10:10:29"
-  },
-  {
-    "fuente": "chilepropiedades",
-    "url": "https://chilepropiedades.cl/ver-publicacion/arriendo-mensual/nunoa/departamento/arriendo-depto-2d-1b-portal-nunoa-194439/154266992",
-    "titulo": "En Ñuñoa",
-    "precio_clp": 540000,
-    "precio_original": "$ 540.000",
-    "gastos_comunes_clp": null,
-    "dormitorios": 2,
-    "banos": 1,
-    "superficie_m2": 50.0,
-    "direccion": "En Ñuñoa",
-    "comuna": "Ñuñoa",
-    "barrio": "",
-    "corredor": null,
-    "plazo_entrega": "",
-    "imagen": "https://chilepropiedades.cl/imagenes/publicacion/0/c7663700-f1a3-4cc8-a63d-41ccb0d410f6-1798051253574.jpg",
-    "lat": null,
-    "lng": null,
-    "id": "2eda601b10735bd0",
-    "extraido_en": "2026-12-26T10:10:29"
-  },
-  {
-    "fuente": "chilepropiedades",
-    "url": "https://chilepropiedades.cl/ver-publicacion/arriendo-mensual/nunoa/departamento/tucapel-233/154265132",
-    "titulo": "Ñuñoa, Depto 2D2B Estilo Mariposa Semi-Amoblado Metro Irarrázaval",
-    "precio_clp": 620000,
-    "precio_original": "$ 620.000",
-    "gastos_comunes_clp": null,
-    "dormitorios": 2,
-    "banos": 2,
-    "superficie_m2": 53.0,
-    "direccion": "Ñuñoa, Depto 2D2B Estilo Mariposa Semi-Amoblado Metro Irarrázaval",
-    "comuna": "Ñuñoa",
-    "barrio": "",
-    "corredor": null,
-    "plazo_entrega": "",
-    "imagen": "https://chilepropiedades.cl/imagenes/publicacion/0/61d5b0f9-a847-4755-915b-fe3709cae0d5.jpeg",
-    "lat": null,
-    "lng": null,
-    "id": "8a8c309ac03d57f5",
-    "extraido_en": "2026-12-26T10:10:29"
-  },
-  {
-    "fuente": "chilepropiedades",
-    "url": "https://chilepropiedades.cl/ver-publicacion/arriendo-mensual/nunoa/departamento/marchant-pereira-3300-3400/154264894",
-    "titulo": "Arriendo 1D1B en Ñuñoa Metro L3 L6",
-    "precio_clp": 520000,
-    "precio_original": "$ 520.000",
-    "gastos_comunes_clp": null,
-    "dormitorios": 1,
-    "banos": 1,
-    "superficie_m2": 30.0,
-    "direccion": "Arriendo 1D1B en Ñuñoa Metro L3 L6",
-    "comuna": "Ñuñoa",
-    "barrio": "",
-    "corredor": null,
-    "plazo_entrega": "",
-    "imagen": "https://chilepropiedades.cl/imagenes/publicacion/0/c5dfc2dc-0fc2-44ac-99e8-9423ed31f1e0-1798048654818.jpg",
-    "lat": null,
-    "lng": null,
-    "id": "25e340f7cba344d5",
-    "extraido_en": "2026-12-26T10:10:29"
-  },
-  {
-    "fuente": "chilepropiedades",
-    "url": "https://chilepropiedades.cl/ver-publicacion/arriendo-mensual/nunoa/departamento/nunoa/154261777",
-    "titulo": "ñuñoa, Ñuñoa",
-    "precio_clp": 869000,
-    "precio_original": "UF 22",
-    "gastos_comunes_clp": null,
-    "dormitorios": 2,
-    "banos": 2,
-    "superficie_m2": 70.0,
-    "direccion": "ñuñoa, Ñuñoa",
-    "comuna": "Ñuñoa",
-    "barrio": "",
-    "corredor": null,
-    "plazo_entrega": "",
-    "imagen": "https://chilepropiedades.cl/imagenes/publicacion/0/9039819e-274a-4fd1-b041-9d3a2f76ab3e-1798044214283.jpg",
-    "lat": null,
-    "lng": null,
-    "id": "26d6cea00d42ab1e",
-    "extraido_en": "2026-12-26T10:10:29"
+    "extraido_en": "2026-12-27T10:06:34"
   }
 ]
