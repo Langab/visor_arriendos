@@ -1,3 +1,6 @@
-2026/12/27-15:23:27.075 ad6f9 Reusing MANIFEST /Users/langa/Proyectos_automaticos/visor_arriendos/mi_depto/data/camoufox_profile/Default/shared_proto_db/MANIFEST-000001
-2026/12/27-15:23:27.075 ad6f9 Recovering log #7
-2026/12/27-15:23:27.075 ad6f9 Reusing old log /Users/langa/Proyectos_automaticos/visor_arriendos/mi_depto/data/camoufox_profile/Default/shared_proto_db/000007.log 
+2026/12/27-16:10:01.208 bbb43 Reusing MANIFEST /Users/langa/Proyectos_automaticos/visor_arriendos/mi_depto/data/camoufox_profile/Default/shared_proto_db/MANIFEST-000001
+2026/12/27-16:10:01.208 bbb43 Recovering log #7
+2026/12/27-16:10:01.208 bbb43 Reusing old log /Users/langa/Proyectos_automaticos/visor_arriendos/mi_depto/data/camoufox_profile/Default/shared_proto_db/000007.log 
+2026/12/27-16:10:01.219 bbb37 Level-0 table #11: started
+2026/12/27-16:10:01.225 bbb37 Level-0 table #11: 67482 bytes OK
+2026/12/27-16:10:01.227 bbb37 Delete type=0 #7
