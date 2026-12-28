@@ -293,7 +293,7 @@
  },
  "68ed14123a12ddf0": {
   "estado": "activa",
-  "fecha": "2026-12-24"
+  "fecha": "2026-12-28"
  },
  "915ff974636005ca": {
   "estado": "activa",
@@ -346,5 +346,29 @@
  "024110d329c6565a": {
   "estado": "finalizada",
   "fecha": "2026-12-26"
+ },
+ "df9e7596762b0eaa": {
+  "estado": "finalizada",
+  "fecha": "2026-12-28"
+ },
+ "429fa1a136b5e341": {
+  "estado": "activa",
+  "fecha": "2026-12-28"
+ },
+ "643a6d4dc0c54a4c": {
+  "estado": "activa",
+  "fecha": "2026-12-28"
+ },
+ "b7c5d24fb688ca55": {
+  "estado": "activa",
+  "fecha": "2026-12-28"
+ },
+ "c3dd041156ea41a1": {
+  "estado": "activa",
+  "fecha": "2026-12-28"
+ },
+ "8605b8415457844b": {
+  "estado": "activa",
+  "fecha": "2026-12-28"
  }
 }

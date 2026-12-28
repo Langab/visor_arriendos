@@ -91183,5 +91183,48 @@
     "direccion_ficha": "Zañartu, 1606, Ñuñoa",
     "comuna_ficha": "Ñuñoa",
     "gastos_comunes_clp": 86000
+  },
+  "0cee05fdcbc23ae5": {
+    "gastos_comunes_clp": 160000,
+    "antiguedad_anios": 20,
+    "admite_mascotas": false,
+    "amoblado": false,
+    "estacionamientos": 1,
+    "bodegas": 1,
+    "piso": 17,
+    "orientacion": "O",
+    "superficie_util_m2": 55,
+    "superficie_total_m2": 50,
+    "corredor": true
+  },
+  "8e7f62b978c8bbf1": {
+    "gastos_comunes_clp": 80000,
+    "admite_mascotas": false,
+    "amoblado": true,
+    "estacionamientos": 0,
+    "bodegas": 0,
+    "piso": 4,
+    "orientacion": "O",
+    "superficie_util_m2": 69,
+    "superficie_total_m2": 75,
+    "corredor": true
+  },
+  "b04bc741f565cb4b": {
+    "cp_revisado": true,
+    "cp_v2": true,
+    "direccion_ficha": "Moderno Depto con Gran Conectividad (185625), Ñuñoa",
+    "comuna_ficha": "Ñuñoa",
+    "gastos_comunes_clp": 120000
+  },
+  "11f6a5f9559bb1f6": {
+    "gastos_comunes_clp": 120000,
+    "admite_mascotas": true,
+    "amoblado": false,
+    "estacionamientos": 1,
+    "bodegas": 1,
+    "orientacion": "N",
+    "superficie_util_m2": 55,
+    "superficie_total_m2": 55,
+    "corredor": true
   }
 }
