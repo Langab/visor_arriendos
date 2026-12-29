@@ -1074,5 +1074,97 @@
  "98ac38febfb51a92": {
   "gc": 70000,
   "incluidos": false
+ },
+ "420f8473592e79f3": {
+  "gc": null,
+  "incluidos": false
+ },
+ "bebd9ebc1e530ef0": {
+  "gc": null,
+  "incluidos": false
+ },
+ "06d451b87caa9698": {
+  "gc": null,
+  "incluidos": false
+ },
+ "14d4cdd61d3f950d": {
+  "gc": null,
+  "incluidos": false
+ },
+ "1bb0d06593ecc3d3": {
+  "gc": 90000,
+  "incluidos": false
+ },
+ "331de2b195629874": {
+  "gc": null,
+  "incluidos": true
+ },
+ "93614c90907c2c07": {
+  "gc": 310000,
+  "incluidos": false
+ },
+ "b3244c3e72ea4066": {
+  "gc": null,
+  "incluidos": false
+ },
+ "8f173bfb2ea2366d": {
+  "gc": null,
+  "incluidos": false
+ },
+ "2267e290891d5826": {
+  "gc": null,
+  "incluidos": false
+ },
+ "3b37fa8d892dd135": {
+  "gc": 200000,
+  "incluidos": false
+ },
+ "85092505d62f0a77": {
+  "gc": 120000,
+  "incluidos": false
+ },
+ "779c39797964767d": {
+  "gc": null,
+  "incluidos": false
+ },
+ "91e3ff9ff880763e": {
+  "gc": 110000,
+  "incluidos": false
+ },
+ "2ee1ce9d46f95bbb": {
+  "gc": 170000,
+  "incluidos": false
+ },
+ "168b62b09b3dd221": {
+  "gc": null,
+  "incluidos": false
+ },
+ "4a95105b95cb16b8": {
+  "gc": 155000,
+  "incluidos": false
+ },
+ "5e79a1c854c6db66": {
+  "gc": 150000,
+  "incluidos": false
+ },
+ "f5d0d90797a2894c": {
+  "gc": null,
+  "incluidos": false
+ },
+ "934e0fc1f000a90e": {
+  "gc": null,
+  "incluidos": false
+ },
+ "e0d700dce69948f9": {
+  "gc": 180000,
+  "incluidos": false
+ },
+ "97d907a93c282072": {
+  "gc": 200000,
+  "incluidos": false
+ },
+ "eb54637a1fa01049": {
+  "gc": null,
+  "incluidos": false
  }
 }
