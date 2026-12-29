@@ -86314,7 +86314,8 @@
   },
   "d58286a8cc3783f4": {
     "cp_revisado": true,
-    "gastos_comunes_clp": 100000
+    "gastos_comunes_clp": 100000,
+    "cp_v2": true
   },
   "68646461b7d01a34": {
     "cp_revisado": true
@@ -91274,6 +91275,131 @@
     "orientacion": "P",
     "superficie_util_m2": 50,
     "superficie_total_m2": 52,
+    "corredor": true
+  },
+  "2e12dec1dcd540e4": {
+    "gastos_comunes_clp": 70000,
+    "antiguedad_anios": 18,
+    "admite_mascotas": true,
+    "amoblado": false,
+    "estacionamientos": 0,
+    "bodegas": 0,
+    "piso": 11,
+    "orientacion": "O",
+    "superficie_util_m2": 62,
+    "superficie_total_m2": 65,
+    "corredor": true
+  },
+  "ee1fd59b2d21c8a0": {
+    "gastos_comunes_clp": 81000,
+    "antiguedad_anios": 25,
+    "admite_mascotas": true,
+    "amoblado": false,
+    "estacionamientos": 0,
+    "bodegas": 0,
+    "piso": 1,
+    "superficie_util_m2": 56,
+    "superficie_total_m2": 121,
+    "corredor": true
+  },
+  "2111e785486329a7": {
+    "gastos_comunes_clp": 120000,
+    "admite_mascotas": true,
+    "amoblado": false,
+    "estacionamientos": 1,
+    "bodegas": 1,
+    "superficie_util_m2": 70,
+    "superficie_total_m2": 70,
+    "corredor": true
+  },
+  "03a2f6f813577eed": {
+    "cp_revisado": true,
+    "cp_v2": true,
+    "direccion_ficha": "Dpto 2D 1B - Metro Parque Bustamante! (194900), Providencia",
+    "comuna_ficha": "Providencia",
+    "gastos_comunes_clp": 175000
+  },
+  "926a34898c74cae8": {
+    "cp_revisado": true,
+    "cp_v2": true,
+    "direccion_ficha": "Amplio dpto. 2D+2B -Ñuñoa (194876), Ñuñoa",
+    "comuna_ficha": "Ñuñoa",
+    "gastos_comunes_clp": 95000
+  },
+  "9b4d27c52741e75f": {
+    "cp_revisado": true,
+    "cp_v2": true,
+    "gastos_comunes_clp": 200000
+  },
+  "1d1a1d527bf841cb": {
+    "cp_revisado": true,
+    "cp_v2": true,
+    "direccion_ficha": "Arriendo Depto 2D 1B Portal Ñuñoa (194841), Ñuñoa",
+    "comuna_ficha": "Ñuñoa",
+    "gastos_comunes_clp": 95000
+  },
+  "fadad38bb19eaf33": {
+    "cp_revisado": true,
+    "cp_v2": true,
+    "direccion_ficha": "Arriendo depto 2d + 2b ñuñoa, Ñuñoa",
+    "comuna_ficha": "Ñuñoa",
+    "gastos_comunes_clp": 125000
+  },
+  "24d033b64214d225": {
+    "cp_revisado": true,
+    "cp_v2": true,
+    "direccion_ficha": "Avenida Vicuña Mackenna, 1433, Ñuñoa",
+    "comuna_ficha": "Ñuñoa"
+  },
+  "db927634a7713f47": {
+    "cp_revisado": true,
+    "cp_v2": true,
+    "direccion_ficha": "Suarez Mujica 2977, Ñuñoa",
+    "comuna_ficha": "Ñuñoa",
+    "gastos_comunes_clp": 210000
+  },
+  "3cb516774da5668b": {
+    "cp_revisado": true,
+    "cp_v2": true,
+    "direccion_ficha": "Zañartu 2650-2750, Ñuñoa",
+    "comuna_ficha": "Ñuñoa",
+    "gastos_comunes_clp": 150000
+  },
+  "ed155aa007a0f562": {
+    "gastos_comunes_clp": 0,
+    "antiguedad_anios": 69,
+    "admite_mascotas": true,
+    "amoblado": false,
+    "estacionamientos": 1,
+    "bodegas": 0,
+    "piso": 1,
+    "orientacion": "SP",
+    "superficie_util_m2": 57,
+    "superficie_total_m2": 57,
+    "corredor": true
+  },
+  "fe55112658094df0": {
+    "gastos_comunes_clp": 175000,
+    "antiguedad_anios": 44,
+    "admite_mascotas": true,
+    "amoblado": false,
+    "estacionamientos": 0,
+    "bodegas": 0,
+    "piso": 2,
+    "orientacion": "O",
+    "superficie_util_m2": 42,
+    "superficie_total_m2": 45,
+    "corredor": true
+  },
+  "04222432c6724181": {
+    "gastos_comunes_clp": 70000,
+    "admite_mascotas": true,
+    "amoblado": false,
+    "estacionamientos": 0,
+    "bodegas": 0,
+    "piso": 4,
+    "superficie_util_m2": 85,
+    "superficie_total_m2": 90,
     "corredor": true
   }
 }

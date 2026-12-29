@@ -1,27 +1,6 @@
 [
   {
     "fuente": "portalinmobiliario",
-    "url": "https://portalinmobiliario.com/MLC-2497716701-carlos-antunez-tobalaba-arrienda-dueno-sin-comision-_JM",
-    "titulo": "Carlos Antunez Tobalaba, Arrienda Dueño Sin Comisión",
-    "precio_clp": 500000,
-    "precio_original": "$ 500.000",
-    "gastos_comunes_clp": null,
-    "dormitorios": 1,
-    "banos": 1,
-    "superficie_m2": 50.0,
-    "direccion": "Las Orquídeas 830, Providencia, Las Lilas, Providencia",
-    "comuna": "Providencia",
-    "barrio": "",
-    "corredor": null,
-    "plazo_entrega": "",
-    "imagen": "https://http2.mlstatic.com/D_NQ_NP_2X_642646-MLC123694878043_122026-E-carlos-antunez-tobalaba-arrienda-dueno-sin-comision.webp",
-    "lat": null,
-    "lng": null,
-    "id": "fb16d963557524b4",
-    "extraido_en": "2026-12-28T16:08:58"
-  },
-  {
-    "fuente": "portalinmobiliario",
     "url": "https://portalinmobiliario.com/MLC-4639332538-se-arrienda-primer-piso-de-casa-solo-familias-_JM",
     "titulo": "Se Arrienda Primer Piso De Casa. Solo Familias",
     "precio_clp": 600000,
@@ -39,7 +18,7 @@
     "lat": null,
     "lng": null,
     "id": "9c12d48d559a8fef",
-    "extraido_en": "2026-12-28T16:09:20"
+    "extraido_en": "2026-12-29T10:29:33"
   },
   {
     "fuente": "portalinmobiliario",
@@ -60,7 +39,7 @@
     "lat": null,
     "lng": null,
     "id": "3b1675339fa0bc0e",
-    "extraido_en": "2026-12-28T16:09:20"
+    "extraido_en": "2026-12-29T10:29:33"
   },
   {
     "fuente": "portalinmobiliario",
@@ -81,7 +60,7 @@
     "lat": null,
     "lng": null,
     "id": "01e4c128982bdb6a",
-    "extraido_en": "2026-12-28T16:09:20"
+    "extraido_en": "2026-12-29T10:29:33"
   },
   {
     "fuente": "portalinmobiliario",
@@ -102,7 +81,7 @@
     "lat": null,
     "lng": null,
     "id": "322c4e89c3b2ad34",
-    "extraido_en": "2026-12-28T16:09:20"
+    "extraido_en": "2026-12-29T10:29:33"
   },
   {
     "fuente": "portalinmobiliario",
@@ -123,7 +102,7 @@
     "lat": null,
     "lng": null,
     "id": "8acbf2007db81b2e",
-    "extraido_en": "2026-12-28T16:09:20"
+    "extraido_en": "2026-12-29T10:29:33"
   },
   {
     "fuente": "portalinmobiliario",
@@ -144,7 +123,7 @@
     "lat": null,
     "lng": null,
     "id": "bd1540b6ed288525",
-    "extraido_en": "2026-12-28T16:09:20"
+    "extraido_en": "2026-12-29T10:29:33"
   },
   {
     "fuente": "portalinmobiliario",
@@ -165,7 +144,7 @@
     "lat": null,
     "lng": null,
     "id": "f08533e94dbe53f0",
-    "extraido_en": "2026-12-28T16:09:20"
+    "extraido_en": "2026-12-29T10:29:33"
   },
   {
     "fuente": "portalinmobiliario",
@@ -186,7 +165,7 @@
     "lat": null,
     "lng": null,
     "id": "10c175f8ba0d5170",
-    "extraido_en": "2026-12-28T16:09:20"
+    "extraido_en": "2026-12-29T10:29:33"
   },
   {
     "fuente": "portalinmobiliario",
@@ -207,7 +186,7 @@
     "lat": null,
     "lng": null,
     "id": "009ad2afbae3ad8e",
-    "extraido_en": "2026-12-28T16:09:20"
+    "extraido_en": "2026-12-29T10:29:33"
   },
   {
     "fuente": "portalinmobiliario",
@@ -228,7 +207,7 @@
     "lat": null,
     "lng": null,
     "id": "ff43fecf4cfd43ab",
-    "extraido_en": "2026-12-28T16:09:20"
+    "extraido_en": "2026-12-29T10:29:33"
   },
   {
     "fuente": "portalinmobiliario",
@@ -249,7 +228,7 @@
     "lat": null,
     "lng": null,
     "id": "344d0ab73303e3d7",
-    "extraido_en": "2026-12-28T16:09:20"
+    "extraido_en": "2026-12-29T10:29:33"
   },
   {
     "fuente": "portalinmobiliario",
@@ -270,7 +249,7 @@
     "lat": null,
     "lng": null,
     "id": "d53b570631fb1360",
-    "extraido_en": "2026-12-28T16:09:20"
+    "extraido_en": "2026-12-29T10:29:33"
   },
   {
     "fuente": "portalinmobiliario",
@@ -291,7 +270,7 @@
     "lat": null,
     "lng": null,
     "id": "f2e497ddf6b09329",
-    "extraido_en": "2026-12-28T16:09:20"
+    "extraido_en": "2026-12-29T10:29:33"
   },
   {
     "fuente": "portalinmobiliario",
@@ -312,7 +291,7 @@
     "lat": null,
     "lng": null,
     "id": "e02f0e7028cbe25a",
-    "extraido_en": "2026-12-28T16:09:20"
+    "extraido_en": "2026-12-29T10:29:33"
   },
   {
     "fuente": "portalinmobiliario",
@@ -333,7 +312,7 @@
     "lat": null,
     "lng": null,
     "id": "b4bed138388562b8",
-    "extraido_en": "2026-12-28T16:09:20"
+    "extraido_en": "2026-12-29T10:29:33"
   },
   {
     "fuente": "portalinmobiliario",
@@ -354,7 +333,7 @@
     "lat": null,
     "lng": null,
     "id": "635ebe5c7bd9b9dc",
-    "extraido_en": "2026-12-28T16:09:20"
+    "extraido_en": "2026-12-29T10:29:33"
   },
   {
     "fuente": "portalinmobiliario",
@@ -375,49 +354,7 @@
     "lat": null,
     "lng": null,
     "id": "6a9c4698fe195261",
-    "extraido_en": "2026-12-28T16:09:20"
-  },
-  {
-    "fuente": "portalinmobiliario",
-    "url": "https://portalinmobiliario.com/MLC-2351296633-arriendo-solo-para-uso-comercial-_JM",
-    "titulo": "Arriendo Solo Para Uso Comercial",
-    "precio_clp": 880000,
-    "precio_original": "$ 880.000",
-    "gastos_comunes_clp": null,
-    "dormitorios": 5,
-    "banos": 3,
-    "superficie_m2": 150.0,
-    "direccion": "Lira 1200 - 1500, Santiago, Bogotá - Sierra Bella, Santiago",
-    "comuna": "Santiago",
-    "barrio": "",
-    "corredor": null,
-    "plazo_entrega": "",
-    "imagen": "https://http2.mlstatic.com/D_NQ_NP_2X_876766-MLC119775426705_102026-E-arriendo-solo-para-uso-comercial.webp",
-    "lat": null,
-    "lng": null,
-    "id": "da4f9179719987fc",
-    "extraido_en": "2026-12-28T16:09:20"
-  },
-  {
-    "fuente": "portalinmobiliario",
-    "url": "https://portalinmobiliario.com/MLC-2308605883-depto-semi-amoblado-2d-2b-1e-full-electric-buena-ubicacion-_JM",
-    "titulo": "Depto. Semi Amoblado 2d 2b 1e Full Electric Buena Ubicación",
-    "precio_clp": 500000,
-    "precio_original": "$ 500.000",
-    "gastos_comunes_clp": null,
-    "dormitorios": 2,
-    "banos": 2,
-    "superficie_m2": 70.0,
-    "direccion": "Av. Sta. Rosa 634, Santiago, Barrio Diez De Julio, Santiago",
-    "comuna": "Santiago",
-    "barrio": "",
-    "corredor": null,
-    "plazo_entrega": "",
-    "imagen": "https://http2.mlstatic.com/D_NQ_NP_2X_965294-MLC114932860702_082026-E-depto-semi-amoblado-2d-2b-1e-full-electric-buena-ubicacion.webp",
-    "lat": null,
-    "lng": null,
-    "id": "3f439cff14284efe",
-    "extraido_en": "2026-12-28T16:09:20"
+    "extraido_en": "2026-12-29T10:29:33"
   },
   {
     "fuente": "portalinmobiliario",
@@ -438,7 +375,70 @@
     "lat": null,
     "lng": null,
     "id": "c372dc063c54b2f1",
-    "extraido_en": "2026-12-28T16:09:20"
+    "extraido_en": "2026-12-29T10:29:33"
+  },
+  {
+    "fuente": "portalinmobiliario",
+    "url": "https://portalinmobiliario.com/MLC-2351296633-arriendo-solo-para-uso-comercial-_JM",
+    "titulo": "Arriendo Solo Para Uso Comercial",
+    "precio_clp": 880000,
+    "precio_original": "$ 880.000",
+    "gastos_comunes_clp": null,
+    "dormitorios": 5,
+    "banos": 3,
+    "superficie_m2": 150.0,
+    "direccion": "Lira 1200 - 1500, Santiago, Bogotá - Sierra Bella, Santiago",
+    "comuna": "Santiago",
+    "barrio": "",
+    "corredor": null,
+    "plazo_entrega": "",
+    "imagen": "https://http2.mlstatic.com/D_NQ_NP_2X_876766-MLC119775426705_102026-E-arriendo-solo-para-uso-comercial.webp",
+    "lat": null,
+    "lng": null,
+    "id": "da4f9179719987fc",
+    "extraido_en": "2026-12-29T10:29:33"
+  },
+  {
+    "fuente": "portalinmobiliario",
+    "url": "https://portalinmobiliario.com/MLC-2308605883-depto-semi-amoblado-2d-2b-1e-full-electric-buena-ubicacion-_JM",
+    "titulo": "Depto. Semi Amoblado 2d 2b 1e Full Electric Buena Ubicación",
+    "precio_clp": 500000,
+    "precio_original": "$ 500.000",
+    "gastos_comunes_clp": null,
+    "dormitorios": 2,
+    "banos": 2,
+    "superficie_m2": 70.0,
+    "direccion": "Av. Sta. Rosa 634, Santiago, Barrio Diez De Julio, Santiago",
+    "comuna": "Santiago",
+    "barrio": "",
+    "corredor": null,
+    "plazo_entrega": "",
+    "imagen": "https://http2.mlstatic.com/D_NQ_NP_2X_965294-MLC114932860702_082026-E-depto-semi-amoblado-2d-2b-1e-full-electric-buena-ubicacion.webp",
+    "lat": null,
+    "lng": null,
+    "id": "3f439cff14284efe",
+    "extraido_en": "2026-12-29T10:29:33"
+  },
+  {
+    "fuente": "portalinmobiliario",
+    "url": "https://portalinmobiliario.com/MLC-2462276767-espectacular-casa-de-2-pisos-en-cite-barrio-franklin-_JM",
+    "titulo": "Espectacular Casa De 2 Pisos En Cité Barrio Franklin",
+    "precio_clp": 374958,
+    "precio_original": "UF 9",
+    "gastos_comunes_clp": null,
+    "dormitorios": 2,
+    "banos": 1,
+    "superficie_m2": 70.0,
+    "direccion": "Arauco 1030, Santiago, Franklin - Biobío, Santiago",
+    "comuna": "Santiago",
+    "barrio": "",
+    "corredor": null,
+    "plazo_entrega": "",
+    "imagen": "https://http2.mlstatic.com/D_NQ_NP_2X_763494-MLC118262221387_092026-E-espectacular-casa-de-2-pisos-en-cite-barrio-franklin.webp",
+    "lat": null,
+    "lng": null,
+    "id": "975014e88b19487c",
+    "extraido_en": "2026-12-29T10:29:34"
   },
   {
     "fuente": "portalinmobiliario",
@@ -459,28 +459,7 @@
     "lat": null,
     "lng": null,
     "id": "a5fa6e825bb4e950",
-    "extraido_en": "2026-12-28T16:09:20"
-  },
-  {
-    "fuente": "portalinmobiliario",
-    "url": "https://portalinmobiliario.com/MLC-2462276767-espectacular-casa-de-2-pisos-en-cite-barrio-franklin-_JM",
-    "titulo": "Espectacular Casa De 2 Pisos En Cité Barrio Franklin",
-    "precio_clp": 355500,
-    "precio_original": "UF 9",
-    "gastos_comunes_clp": null,
-    "dormitorios": 2,
-    "banos": 1,
-    "superficie_m2": 70.0,
-    "direccion": "Arauco 1030, Santiago, Franklin - Biobío, Santiago",
-    "comuna": "Santiago",
-    "barrio": "",
-    "corredor": null,
-    "plazo_entrega": "",
-    "imagen": "https://http2.mlstatic.com/D_NQ_NP_2X_763494-MLC118262221387_092026-E-espectacular-casa-de-2-pisos-en-cite-barrio-franklin.webp",
-    "lat": null,
-    "lng": null,
-    "id": "975014e88b19487c",
-    "extraido_en": "2026-12-28T16:09:21"
+    "extraido_en": "2026-12-29T10:29:34"
   },
   {
     "fuente": "portalinmobiliario",
@@ -501,13 +480,13 @@
     "lat": null,
     "lng": null,
     "id": "8d409ac0af40de14",
-    "extraido_en": "2026-12-28T16:09:21"
+    "extraido_en": "2026-12-29T10:29:34"
   },
   {
     "fuente": "portalinmobiliario",
     "url": "https://portalinmobiliario.com/MLC-4737282134-espectacular-casa-remodelada-club-hipico-blanco-encalada-_JM",
     "titulo": "Espectacular Casa Remodelada Club Hípico / Blanco Encalada",
-    "precio_clp": 355500,
+    "precio_clp": 374958,
     "precio_original": "UF 9",
     "gastos_comunes_clp": null,
     "dormitorios": 2,
@@ -522,7 +501,7 @@
     "lat": null,
     "lng": null,
     "id": "74d5c5e1e281596f",
-    "extraido_en": "2026-12-28T16:09:21"
+    "extraido_en": "2026-12-29T10:29:34"
   },
   {
     "fuente": "portalinmobiliario",
@@ -543,27 +522,6 @@
     "lat": null,
     "lng": null,
     "id": "117cf339aadc914e",
-    "extraido_en": "2026-12-28T16:09:21"
-  },
-  {
-    "fuente": "portalinmobiliario",
-    "url": "https://portalinmobiliario.com/MLC-4816975250-hermosa-casa-2-pisos-_JM",
-    "titulo": "Hermosa Casa 2 Pisos",
-    "precio_clp": 625000,
-    "precio_original": "$ 625.000",
-    "gastos_comunes_clp": null,
-    "dormitorios": 3,
-    "banos": 2,
-    "superficie_m2": 115.0,
-    "direccion": "COPIAPÓ/ LORD COCHRANE, Parque Almagro, Santiago",
-    "comuna": "Santiago",
-    "barrio": "",
-    "corredor": null,
-    "plazo_entrega": "",
-    "imagen": "https://http2.mlstatic.com/D_NQ_NP_2X_738365-MLC122338210868_122026-E-hermosa-casa-2-pisos.webp",
-    "lat": null,
-    "lng": null,
-    "id": "f7a49635f6cf970a",
-    "extraido_en": "2026-12-28T16:09:21"
+    "extraido_en": "2026-12-29T10:29:34"
   }
 ]

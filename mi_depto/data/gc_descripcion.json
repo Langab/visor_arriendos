@@ -1046,5 +1046,33 @@
  "413aea52dc42a8cf": {
   "gc": null,
   "incluidos": false
+ },
+ "fe55112658094df0": {
+  "gc": 175000,
+  "incluidos": false
+ },
+ "8ebdbef58585093e": {
+  "gc": 90000,
+  "incluidos": false
+ },
+ "a15aa81dbb72807b": {
+  "gc": null,
+  "incluidos": false
+ },
+ "50d6a7bae5c0e0be": {
+  "gc": 27000,
+  "incluidos": false
+ },
+ "ef11e501462baaa0": {
+  "gc": null,
+  "incluidos": false
+ },
+ "24ed9b85fc53edd4": {
+  "gc": 140000,
+  "incluidos": false
+ },
+ "98ac38febfb51a92": {
+  "gc": 70000,
+  "incluidos": false
  }
 }
