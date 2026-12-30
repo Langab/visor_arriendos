@@ -1166,5 +1166,57 @@
  "eb54637a1fa01049": {
   "gc": null,
   "incluidos": false
+ },
+ "22c3aa2c2aa411c0": {
+  "gc": 225000,
+  "incluidos": false
+ },
+ "b43226b9fe3f5450": {
+  "gc": 100000,
+  "incluidos": false
+ },
+ "b4d87157a7fc2de7": {
+  "gc": null,
+  "incluidos": false
+ },
+ "5458b2f99568247f": {
+  "gc": 160000,
+  "incluidos": false
+ },
+ "530d8da14d02b4b9": {
+  "gc": 110000,
+  "incluidos": false
+ },
+ "1fe33d51bd217480": {
+  "gc": null,
+  "incluidos": false
+ },
+ "f82c8fca18c02d84": {
+  "gc": 60000,
+  "incluidos": false
+ },
+ "7ef5c7aededf9b19": {
+  "gc": 195000,
+  "incluidos": false
+ },
+ "80de40db0e8f0ec7": {
+  "gc": 200000,
+  "incluidos": false
+ },
+ "647cd31ed1f816b2": {
+  "gc": 200000,
+  "incluidos": false
+ },
+ "25f89a26177e946d": {
+  "gc": 140000,
+  "incluidos": false
+ },
+ "75b8a83e8273549d": {
+  "gc": 150000,
+  "incluidos": false
+ },
+ "83aa78ea553281b3": {
+  "gc": null,
+  "incluidos": false
  }
 }
