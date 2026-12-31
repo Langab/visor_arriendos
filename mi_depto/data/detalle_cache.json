@@ -91529,5 +91529,127 @@
     "superficie_util_m2": 48,
     "superficie_total_m2": 48,
     "corredor": true
+  },
+  "09766c49192f819b": {
+    "gastos_comunes_clp": 110000,
+    "antiguedad_anios": 16,
+    "admite_mascotas": true,
+    "amoblado": false,
+    "estacionamientos": 0,
+    "bodegas": 0,
+    "piso": 6,
+    "orientacion": "NO",
+    "superficie_util_m2": 63,
+    "superficie_total_m2": 65,
+    "corredor": true
+  },
+  "66cde73ed959c04d": {
+    "gastos_comunes_clp": 98000,
+    "antiguedad_anios": 14,
+    "admite_mascotas": true,
+    "amoblado": false,
+    "estacionamientos": 0,
+    "bodegas": 1,
+    "piso": 11,
+    "orientacion": "N",
+    "superficie_util_m2": 39,
+    "superficie_total_m2": 39,
+    "corredor": true
+  },
+  "cdcaca0e8fe56957": {
+    "gastos_comunes_clp": 90000,
+    "antiguedad_anios": 20,
+    "admite_mascotas": false,
+    "amoblado": false,
+    "estacionamientos": 0,
+    "bodegas": 1,
+    "piso": 18,
+    "orientacion": "Y",
+    "superficie_util_m2": 45,
+    "superficie_total_m2": 49,
+    "corredor": true
+  },
+  "e486adc5a57e0b82": {
+    "gastos_comunes_clp": 100000,
+    "antiguedad_anios": 0,
+    "admite_mascotas": false,
+    "amoblado": false,
+    "estacionamientos": 0,
+    "bodegas": 0,
+    "piso": 9,
+    "orientacion": "NO",
+    "superficie_util_m2": 38,
+    "superficie_total_m2": 41,
+    "corredor": true
+  },
+  "a49c045ebffcdfe7": {
+    "gastos_comunes_clp": 100000,
+    "admite_mascotas": true,
+    "amoblado": false,
+    "estacionamientos": 0,
+    "bodegas": 1,
+    "piso": 2,
+    "orientacion": "S",
+    "superficie_util_m2": 45,
+    "superficie_total_m2": 45,
+    "corredor": true
+  },
+  "fd3bbff06b39f519": {
+    "cp_revisado": true,
+    "cp_v2": true,
+    "gastos_comunes_clp": 65000
+  },
+  "25d69f163898c1f8": {
+    "cp_revisado": true,
+    "cp_v2": true,
+    "direccion_ficha": "Avenida Presidente Balmaceda 2914, Santiago",
+    "comuna_ficha": "Santiago",
+    "gastos_comunes_clp": 120000
+  },
+  "ad1de9a484371b69": {
+    "cp_revisado": true,
+    "cp_v2": true,
+    "gastos_comunes_clp": 140000
+  },
+  "e6f6763e3329f3ed": {
+    "cp_revisado": true,
+    "cp_v2": true,
+    "gastos_comunes_clp": 120000
+  },
+  "d02a9d401693b8c0": {
+    "cp_revisado": true,
+    "cp_v2": true,
+    "direccion_ficha": "2D1B Ñuñoa | Cercano a Metro Ñuble y R. de Araya (181011), Ñuñoa",
+    "comuna_ficha": "Ñuñoa",
+    "gastos_comunes_clp": 100000
+  },
+  "40a49ef29966ac8a": {
+    "cp_revisado": true,
+    "cp_v2": true,
+    "direccion_ficha": "Rodrigo de araya 3010, Ñuñoa",
+    "comuna_ficha": "Ñuñoa",
+    "gastos_comunes_clp": 115000
+  },
+  "6c493e7afd58a09a": {
+    "cp_revisado": true,
+    "cp_v2": true,
+    "gastos_comunes_clp": 85000
+  },
+  "ad2dd5afbae78e47": {
+    "cp_revisado": true,
+    "cp_v2": true,
+    "gastos_comunes_clp": 140000
+  },
+  "86cc6ec115dc6426": {
+    "gastos_comunes_clp": 120000,
+    "admite_mascotas": true,
+    "amoblado": false,
+    "estacionamientos": 0,
+    "bodegas": 0,
+    "piso": 3,
+    "orientacion": "O",
+    "superficie_util_m2": 60,
+    "superficie_total_m2": 60,
+    "corredor": true
   }
 }
